@@ -1,6 +1,7 @@
 """
 Auto-fetch the latest KS2 production DB dump from the dev team's Google Drive,
-then rebuild + commit the offline stats data (balance.json / stats.db).
+then rebuild the offline stats data and commit balance.json / meta-history.json.
+(stats.db is rebuilt too but is NOT tracked in git — it ships via pack-local.sh.)
 
 The dev team uploads a fresh `*.sql.gz` pg_dump to a shared Drive folder every so
 often. This script is the unattended replacement for the manual download + rebuild:
@@ -9,7 +10,7 @@ often. This script is the unattended replacement for the manual download + rebui
   2. dedup against a local state file (Drive file id + mtime) — skip if nothing new
   3. `rclone copyto` it onto the default dump path the build scripts expect
   4. run build_balance.py + build_stats_db.py (they write absolute data/ paths)
-  5. if data/balance.json or data/stats.db changed, git add + commit (NO push —
+  5. if data/balance.json or data/meta-history.json changed, git add + commit (NO push —
      pushing / PR / deploy stays manual, per project convention)
 
 Idempotent: with no new dump it logs one line and exits 0, so it is safe to poll
@@ -44,7 +45,10 @@ STATE = os.path.join(TOOLS, '.fetch_state.json')   # remembers last-downloaded D
 DEST = r'D:\starcraft2\ks_prod_no_performance_stats.sql.gz'  # path the build scripts default to
 
 BUILD_SCRIPTS = ['build_balance.py', 'build_stats_db.py', 'build_meta.py']
-DATA_FILES = ['data/balance.json', 'data/stats.db', 'data/meta-history.json']
+# stats.db (~73MB, rebuilt on every refresh) is deliberately NOT tracked: storing each
+# version in Git LFS grew the repo by ~1GB/month. It lives only in the working tree and
+# is shipped to the server by pack-local.sh (data/ is packed as-is).
+DATA_FILES = ['data/balance.json', 'data/meta-history.json']
 
 
 def _load_config():

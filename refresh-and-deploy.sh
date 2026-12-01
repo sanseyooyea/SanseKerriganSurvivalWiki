@@ -3,6 +3,7 @@
 #
 #   fetch_dump.py  →  拉取官方最新 dump（Google Drive，走本地代理）
 #                     + 重建 data/{balance.json,stats.db,meta-history.json}
+#                       （stats.db 不进 git，只随 pack-local.sh 打包上线）
 #                     + 若数据有变化则提交【恰好一条】data commit（不 push）
 #   ↓  仅当本次产生了新提交才继续（数据无变化则到此为止，不折腾部署）
 #   git push       →  data commit 按项目约定直推 origin/main（无需 PR）
