@@ -211,7 +211,7 @@ Wiki 文章（`/wiki/[slug]`）的 Markdown 正文排版**未使用** `@tailwind
 │   ├── veterancy.json     # 军衔成长数据（由 build_veterancy 生成）
 │   ├── balance.json       # 英雄/阵营胜率（由 build_balance 从生产库转储生成）
 │   ├── meta-history.json  # 跨版本 Meta 走势（由 build_meta 生成）
-│   ├── stats.db           # 对局统计只读库：played_like / mmr_history / player_mmr_current（由 build_stats_db 生成）
+│   ├── stats.db           # 对局统计只读库：played_like / mmr_history / player_mmr_current（由 build_stats_db 生成），不进 git
 │   ├── skins.json         # 皮肤 → 部件清单（含 hero / unitId 跳转字段，由 enrich_skins.py 富化）
 │   ├── council-zh.json    # 钻石议会提案中文译文（translate_council.py 生成）
 │   ├── role-name-map.json / role-icon-map.json  # 英文 role_name → 中文名 / 图标（统计类页面用）

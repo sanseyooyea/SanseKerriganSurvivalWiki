@@ -98,8 +98,9 @@ python scripts/fetch_dump.py --no-commit
 python scripts/fetch_dump.py --force
 ```
 
-脚本**只 commit、不 push**：拉到新转储重建后会自动 `git add data/balance.json data/stats.db data/meta-history.json`
-并 commit（提交信息带 `dump_through` 日期）。提交前会尝试 fast-forward 到上游，分叉时只告警、在当前 HEAD 上继续。
+脚本**只 commit、不 push**：拉到新转储重建后会自动 `git add data/balance.json data/meta-history.json`
+并 commit（提交信息带 `dump_through` 日期）。`data/stats.db` 同样会重建，但**不进 git**（已在 .gitignore；
+每版约 73MB，放 Git LFS 时仓库每月涨约 1GB），只随 `pack-local.sh` 打包上线。提交前会尝试 fast-forward 到上游，分叉时只告警、在当前 HEAD 上继续。
 
 > 要一路走到推送 + 部署，用仓库根目录的 `refresh-and-deploy.sh`（见 [STATS_PIPELINE.md](./STATS_PIPELINE.md#刷新流程拿到新转储时)），它内部调用本脚本，数据无变化时整体跳过。
 
@@ -128,7 +129,7 @@ schtasks /Delete /TN KS2WikiFetchDump /F
 - **OAuth token 过期**：若 Google 项目处于「测试」发布状态，refresh token 约 7 天失效。
   现象是定时任务突然开始失败、日志报授权错误。处理同上 `config reconnect`。
   长期免维护可自建 client_id 并把项目设为「正式」发布（见下）。
-- **下载成功但没提交**：说明重建后 `data/balance.json` / `data/stats.db` / `data/meta-history.json` 内容没变化
+- **下载成功但没提交**：说明重建后 `data/balance.json` / `data/meta-history.json` 内容没变化
   （同一份转储或数据一致），属正常，日志会写 `data files unchanged — no commit`。
 - **查日志**：`D:\starcraft2\tools\fetch_dump.log`。
 
