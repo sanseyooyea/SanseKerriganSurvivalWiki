@@ -644,6 +644,10 @@
   "5e1b890a56a7e479eeb8d21388a93c0502541b47a7b61f92abbad266a4be038a": {
    "terrain": "duck_map",
    "seen": "2026-11-24"
+  },
+  "1f1089311dfc6e5bac6468543c938aaba7ebe7d5b6d737ed52163483c8722a64": {
+   "terrain": "ruins_of_imladoon",
+   "seen": "2026-12-01"
   }
  }
 }

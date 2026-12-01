@@ -29162,7 +29162,7 @@
         {
           "abil": "IzshaSummonCorruptedWall",
           "face": "BuildFortifiedBunker",
-          "nameZh": "被感染的地堡",
+          "nameZh": "部署感染地堡",
           "levels": [
             {
               "level": 1,
@@ -36952,7 +36952,7 @@
         {
           "abil": "DominatrixHero@KeepAnyEye",
           "face": "DominatrixHero@KeepAnEye",
-          "nameZh": "我盯住你了！",
+          "nameZh": "严密监视",
           "levels": [
             {
               "level": 1,
@@ -41322,11 +41322,22 @@
           ]
         },
         {
+          "from": "AewynHopeBlue",
+          "abil": "AewynHopeBuild",
+          "index": "Build6",
+          "kind": "build",
+          "time": 10,
+          "button": "AewynWarpInEtherealConduit",
+          "units": [
+            "AewynEtherealConduit"
+          ]
+        },
+        {
           "from": "AewynSpiritCaterpillar",
           "abil": "AewynSpiritCaterpillarHangar",
           "index": "Ammo1",
           "kind": "magazine",
-          "time": 5,
+          "time": 4.5,
           "requirements": "AewynSpiritCaterpillarArmScarab",
           "button": "AewynSpiritCaterpillarScarabs",
           "units": [
@@ -41356,6 +41367,28 @@
           ]
         },
         {
+          "from": "AewynHarmonyBlue",
+          "abil": "AewynHarmonyBuild",
+          "index": "Build1",
+          "kind": "build",
+          "time": 5,
+          "button": "AewynWarpInFoundation",
+          "units": [
+            "AewynFoundation"
+          ]
+        },
+        {
+          "from": "AewynHarmonyBlue",
+          "abil": "AewynHarmonyBuild",
+          "index": "Build6",
+          "kind": "build",
+          "time": 10,
+          "button": "AewynWarpInEtherealConduit",
+          "units": [
+            "AewynEtherealConduit"
+          ]
+        },
+        {
           "from": "AewynMiracleBlue",
           "abil": "AewynTrain",
           "index": "Train1",
@@ -41375,6 +41408,40 @@
           "kind": "merge",
           "units": [
             "AewynMiracleBlue"
+          ]
+        },
+        {
+          "from": "AewynMiracleBlue",
+          "abil": "AewynMiracleBuild",
+          "index": "Build1",
+          "kind": "build",
+          "time": 5,
+          "button": "AewynWarpInFoundation",
+          "units": [
+            "AewynFoundation"
+          ]
+        },
+        {
+          "from": "AewynMiracleBlue",
+          "abil": "AewynMiracleBuild",
+          "index": "Build2",
+          "kind": "build",
+          "time": 10,
+          "requirements": "AewynHaveFoundation",
+          "button": "AewynWarpInAetherTower",
+          "units": [
+            "AewynAetherTower"
+          ]
+        },
+        {
+          "from": "AewynMiracleBlue",
+          "abil": "AewynMiracleBuild",
+          "index": "Build6",
+          "kind": "build",
+          "time": 10,
+          "button": "AewynWarpInEtherealConduit",
+          "units": [
+            "AewynEtherealConduit"
           ]
         }
       ]
@@ -57595,7 +57662,7 @@
     },
     "ScientistMarine": {
       "id": "ScientistMarine",
-      "nameZh": "好兄弟",
+      "nameZh": "陆战队员",
       "team": "Survivor",
       "owners": [
         "Scientist"
@@ -57824,7 +57891,7 @@
         },
         {
           "family": "ScientistCombatShield",
-          "nameZh": "研究战斗盾牌",
+          "nameZh": "研究作战盾牌",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -58503,7 +58570,7 @@
     },
     "ScientistMarauder": {
       "id": "ScientistMarauder",
-      "nameZh": "光头哥",
+      "nameZh": "掠夺者",
       "team": "Survivor",
       "owners": [
         "Scientist"
@@ -59381,7 +59448,7 @@
         },
         {
           "family": "ScientistInfernalFlamethrower",
-          "nameZh": "研究地狱火焰喷射器",
+          "nameZh": "研究地狱火喷射器",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -59860,7 +59927,7 @@
         },
         {
           "family": "ScientistTerexAirSystems",
-          "nameZh": "研究特雷克斯空气系统",
+          "nameZh": "研究特雷克斯航空系统",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -59980,7 +60047,7 @@
     },
     "ScientistBunker": {
       "id": "ScientistBunker",
-      "nameZh": "麻将馆",
+      "nameZh": "地堡",
       "team": "Survivor",
       "owners": [
         "Scientist"
@@ -60022,7 +60089,7 @@
       "upgrades": [
         {
           "family": "ScientistNeosteelFrame",
-          "nameZh": "研究新型合金钢构架",
+          "nameZh": "研究新钢结构",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -61723,7 +61790,7 @@
         },
         {
           "family": "DarkTemplarResearchMeldedBlade",
-          "nameZh": "研究融合刀片",
+          "nameZh": "研究暗影融合之刃",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -61751,7 +61818,7 @@
         },
         {
           "family": "DarkTemplarResearchSwiftBlade",
-          "nameZh": "研究快速切片",
+          "nameZh": "研究迅捷之刃",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -62322,7 +62389,7 @@
     },
     "DTShieldBattery": {
       "id": "DTShieldBattery",
-      "nameZh": "护盾电池",
+      "nameZh": "护盾充能器",
       "team": "Survivor",
       "owners": [
         "Dark Templar"
@@ -68128,7 +68195,7 @@
         "radius": 1.5
       },
       "cost": {
-        "minerals": 250,
+        "minerals": 275,
         "gas": 1,
         "food": 0,
         "supplyProvided": 0
@@ -68798,7 +68865,7 @@
     },
     "ClassB": {
       "id": "ClassB",
-      "nameZh": "T55 (B级)",
+      "nameZh": "T55 (B级工人)",
       "team": "Survivor",
       "owners": [
         "Ares"
@@ -68860,7 +68927,7 @@
     },
     "ClassH": {
       "id": "ClassH",
-      "nameZh": "P35G (H级)",
+      "nameZh": "P35G (H级工人)",
       "team": "Survivor",
       "owners": [
         "Ares"
@@ -69215,7 +69282,7 @@
     },
     "AresMiningOutpost": {
       "id": "AresMiningOutpost",
-      "nameZh": "矿区",
+      "nameZh": "采矿哨站",
       "team": "Survivor",
       "owners": [
         "Ares"
@@ -69386,7 +69453,7 @@
     },
     "AresWorkerTunnel": {
       "id": "AresWorkerTunnel",
-      "nameZh": "工人通道",
+      "nameZh": "工人隧道",
       "team": "Survivor",
       "owners": [
         "Ares"
@@ -69772,7 +69839,7 @@
         },
         {
           "family": "ProphetLunarAmulet",
-          "nameZh": "升级月护身符",
+          "nameZh": "升级月之护身符",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -69896,7 +69963,7 @@
         },
         {
           "family": "PulsarBeamUpgrade",
-          "nameZh": "升级脉冲光束",
+          "nameZh": "升级脉冲星光束",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -70171,7 +70238,7 @@
         },
         {
           "family": "ProphetMasterSeer",
-          "nameZh": "研究大师级视野",
+          "nameZh": "研究洞察大师",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -71127,7 +71194,7 @@
         },
         {
           "family": "StukovIncreaseSupply",
-          "nameZh": "增加人口 1",
+          "nameZh": "增加补给 1",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -71198,7 +71265,7 @@
         },
         {
           "family": "StukovLongBolt",
-          "nameZh": "进化加长炮管",
+          "nameZh": "进化长程飞弹",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -71480,7 +71547,7 @@
         },
         {
           "family": "StukovDeepSight",
-          "nameZh": "进化远见",
+          "nameZh": "进化深邃视野",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -71508,7 +71575,7 @@
         },
         {
           "family": "StukovRobustConstitution",
-          "nameZh": "进化活力构筑",
+          "nameZh": "进化强健体质",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -71864,7 +71931,7 @@
     },
     "StukovNaktulBurrowed": {
       "id": "StukovNaktulBurrowed",
-      "nameZh": "纳克图尔（埋地）（看不见我看不见我）",
+      "nameZh": "纳克图尔（埋地）",
       "team": "Survivor",
       "owners": [
         "Stukov"
@@ -72502,7 +72569,7 @@
         },
         {
           "family": "StukovDeepSight",
-          "nameZh": "进化远见",
+          "nameZh": "进化深邃视野",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -72824,7 +72891,7 @@
         },
         {
           "family": "StukovDeepSight",
-          "nameZh": "进化远见",
+          "nameZh": "进化深邃视野",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -73111,7 +73178,7 @@
         },
         {
           "family": "StukovDeepSight",
-          "nameZh": "进化远见",
+          "nameZh": "进化深邃视野",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -73139,7 +73206,7 @@
         },
         {
           "family": "StukovThoracicLaunchers",
-          "nameZh": "进化的胸腔发射器",
+          "nameZh": "进化胸腔发射器",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -73429,7 +73496,7 @@
         },
         {
           "family": "StukovDeepSight",
-          "nameZh": "进化远见",
+          "nameZh": "进化深邃视野",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -73488,7 +73555,7 @@
         {
           "id": "StukovNaktulBurrowed",
           "label": "埋地",
-          "nameZh": "纳克图尔（埋地）（看不见我看不见我）"
+          "nameZh": "纳克图尔（埋地）"
         }
       ],
       "producedBy": [
@@ -75640,7 +75707,7 @@
     },
     "ArtanisReaver": {
       "id": "ArtanisReaver",
-      "nameZh": "掠夺者",
+      "nameZh": "金甲虫",
       "team": "Survivor",
       "owners": [
         "Artanis"
@@ -75681,7 +75748,7 @@
       "weapons": [
         {
           "id": "ArtanisReaverScarabsLaunch",
-          "nameZh": "金甲虫",
+          "nameZh": "圣甲虫",
           "period": 2,
           "range": 8,
           "minRange": null,
@@ -76093,7 +76160,7 @@
     },
     "ArtanisReaverScarab": {
       "id": "ArtanisReaverScarab",
-      "nameZh": "金甲虫",
+      "nameZh": "圣甲虫",
       "team": "Survivor",
       "owners": [
         "Artanis"
@@ -77456,7 +77523,7 @@
         },
         {
           "family": "ResearchDrillingClaws",
-          "nameZh": "研究激光利爪",
+          "nameZh": "研究钻地之爪",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -77487,7 +77554,7 @@
         {
           "id": "EngineerWidowMineBurrowed",
           "label": "埋地",
-          "nameZh": "寡妇雷（埋地小可爱）"
+          "nameZh": "寡妇雷"
         }
       ],
       "producedBy": [
@@ -78828,7 +78895,7 @@
     },
     "EngineerWidowMineBurrowed": {
       "id": "EngineerWidowMineBurrowed",
-      "nameZh": "寡妇雷（埋地小可爱）",
+      "nameZh": "寡妇雷",
       "team": "Survivor",
       "owners": [
         "Engineer"
@@ -79045,7 +79112,7 @@
       "upgrades": [
         {
           "family": "NovaAttackRangeUpgrade",
-          "nameZh": "升级武器范围",
+          "nameZh": "升级武器射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -79449,7 +79516,7 @@
       "upgrades": [
         {
           "family": "NovaAttackRangeUpgrade",
-          "nameZh": "升级武器范围",
+          "nameZh": "升级武器射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -79927,7 +79994,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -79955,7 +80022,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80092,7 +80159,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80120,7 +80187,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80264,7 +80331,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80292,7 +80359,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80441,7 +80508,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80469,7 +80536,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80618,7 +80685,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80646,7 +80713,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80795,7 +80862,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -80851,7 +80918,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -81028,7 +81095,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -81084,7 +81151,7 @@
         },
         {
           "family": "NovaMicrofilaments",
-          "nameZh": "研究治愈波纹",
+          "nameZh": "研究微丝",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -81124,7 +81191,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -81273,7 +81340,7 @@
         },
         {
           "family": "NovaHyperflexBoosters",
-          "nameZh": "研究无人机助推器",
+          "nameZh": "研究超弹性助推器",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -81301,7 +81368,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -81522,7 +81589,7 @@
     },
     "NovaPsiLinkLab": {
       "id": "NovaPsiLinkLab",
-      "nameZh": "无人机实验室",
+      "nameZh": "灵能链接实验室",
       "team": "Survivor",
       "owners": [
         "Team Nova"
@@ -81887,7 +81954,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -81995,7 +82062,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -82112,7 +82179,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -82232,7 +82299,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -82352,7 +82419,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -82534,7 +82601,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -82710,7 +82777,7 @@
         },
         {
           "family": "NovaMicrofilaments",
-          "nameZh": "研究治愈波纹",
+          "nameZh": "研究微丝",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -82750,7 +82817,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -82870,7 +82937,7 @@
         },
         {
           "family": "NovaUpgradeTinkerChassis",
-          "nameZh": "升级无人机机箱",
+          "nameZh": "升级无人机底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -83730,7 +83797,7 @@
         },
         {
           "family": "NomadTelescopicRadar",
-          "nameZh": "研究望远镜",
+          "nameZh": "研究望远镜雷达",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -85052,7 +85119,7 @@
     },
     "NomadMarine": {
       "id": "NomadMarine",
-      "nameZh": "海军陆战队员",
+      "nameZh": "陆战队员",
       "team": "Survivor",
       "owners": [
         "Nomad"
@@ -86570,7 +86637,7 @@
     },
     "NomadOrbitalCommand": {
       "id": "NomadOrbitalCommand",
-      "nameZh": "轨道控制基地",
+      "nameZh": "轨道指挥部",
       "team": "Survivor",
       "owners": [
         "Nomad"
@@ -87163,7 +87230,7 @@
         },
         {
           "family": "HeliosWindShift",
-          "nameZh": "研究风向",
+          "nameZh": "研究风向转换",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -88373,7 +88440,7 @@
       "upgrades": [
         {
           "family": "HeliosWindShift",
-          "nameZh": "研究风向",
+          "nameZh": "研究风向转换",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -88481,7 +88548,7 @@
       "upgrades": [
         {
           "family": "HeliosWindShift",
-          "nameZh": "研究风向",
+          "nameZh": "研究风向转换",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -89590,7 +89657,7 @@
       "upgrades": [
         {
           "family": "HeliosWindShift",
-          "nameZh": "研究风向",
+          "nameZh": "研究风向转换",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -89718,7 +89785,7 @@
     },
     "HeliosGate": {
       "id": "HeliosGate",
-      "nameZh": "门",
+      "nameZh": "传送门",
       "team": "Survivor",
       "owners": [
         "Helios"
@@ -90033,7 +90100,7 @@
     },
     "HeliosAdvancedRobotics": {
       "id": "HeliosAdvancedRobotics",
-      "nameZh": "高级机器人",
+      "nameZh": "高级机械台",
       "team": "Survivor",
       "owners": [
         "Helios"
@@ -90257,7 +90324,7 @@
       "upgrades": [
         {
           "family": "ResearchPlasmaFilaments",
-          "nameZh": "研究等离子纤体",
+          "nameZh": "研究等离子灯丝",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -90285,7 +90352,7 @@
         },
         {
           "family": "ResearchReinforcedMaterials",
-          "nameZh": "研究增强材料",
+          "nameZh": "研究强化材料",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -90879,7 +90946,7 @@
         },
         {
           "family": "SwannVisionGoggles",
-          "nameZh": "研究【多面视觉】",
+          "nameZh": "研究侦测护目镜",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -91119,7 +91186,7 @@
         },
         {
           "family": "SwannVisionGoggles",
-          "nameZh": "研究【多面视觉】",
+          "nameZh": "研究侦测护目镜",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -91265,7 +91332,7 @@
     },
     "SwannFissureMine": {
       "id": "SwannFissureMine",
-      "nameZh": "钻井",
+      "nameZh": "裂隙矿井",
       "team": "Survivor",
       "owners": [
         "Swann"
@@ -91724,7 +91791,7 @@
         },
         {
           "family": "SwannTurretWeapon",
-          "nameZh": "器械装备",
+          "nameZh": "炮塔武器",
           "category": "AttackBonus",
           "kind": "combat",
           "researchable": true,
@@ -91797,7 +91864,7 @@
         },
         {
           "family": "SwannAphorixBeam",
-          "nameZh": "研究【阿弗里克斯光柱】",
+          "nameZh": "研究阿弗里克斯光柱",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -92012,7 +92079,7 @@
         },
         {
           "family": "SwannTurretWeapon",
-          "nameZh": "器械装备",
+          "nameZh": "炮塔武器",
           "category": "AttackBonus",
           "kind": "combat",
           "researchable": true,
@@ -92347,7 +92414,7 @@
         },
         {
           "family": "SwannTurretWeapon",
-          "nameZh": "器械装备",
+          "nameZh": "炮塔武器",
           "category": "AttackBonus",
           "kind": "combat",
           "researchable": true,
@@ -92696,7 +92763,7 @@
         },
         {
           "family": "SwannVisionGoggles",
-          "nameZh": "研究【多面视觉】",
+          "nameZh": "研究侦测护目镜",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -92955,7 +93022,7 @@
     },
     "SwannStonePile": {
       "id": "SwannStonePile",
-      "nameZh": "碎石堆",
+      "nameZh": "石堆",
       "team": "Survivor",
       "owners": [
         "Swann"
@@ -93121,7 +93188,7 @@
     },
     "SwannDiamondHeap": {
       "id": "SwannDiamondHeap",
-      "nameZh": "金刚石堆",
+      "nameZh": "钻石堆",
       "team": "Survivor",
       "owners": [
         "Swann"
@@ -94277,7 +94344,7 @@
     },
     "ScionShieldBattery": {
       "id": "ScionShieldBattery",
-      "nameZh": "护盾电池",
+      "nameZh": "护盾充能器",
       "team": "Survivor",
       "owners": [
         "Warden",
@@ -95903,7 +95970,7 @@
         },
         {
           "family": "SelendisProbeToolkit",
-          "nameZh": "研究“探鸡工具包”",
+          "nameZh": "研究探机工具包",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -96311,7 +96378,7 @@
         },
         {
           "family": "SelendisProbeToolkit",
-          "nameZh": "研究“探鸡工具包”",
+          "nameZh": "研究探机工具包",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -96806,7 +96873,7 @@
       "upgrades": [
         {
           "family": "SelendisResearchPlasmaFilaments",
-          "nameZh": "研究等离子纤体",
+          "nameZh": "研究等离子灯丝",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -96834,7 +96901,7 @@
         },
         {
           "family": "SelendisResearchReinforcedMaterials",
-          "nameZh": "研究强化材质",
+          "nameZh": "研究强化材料",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -99049,7 +99116,7 @@
       "weapons": [
         {
           "id": "SelendisThermalLance",
-          "nameZh": "热枪",
+          "nameZh": "热能射线",
           "period": 1.65,
           "range": 7,
           "minRange": null,
@@ -99698,7 +99765,7 @@
       "upgrades": [
         {
           "family": "SelendisProbeToolkit",
-          "nameZh": "研究“探鸡工具包”",
+          "nameZh": "研究探机工具包",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -99839,7 +99906,7 @@
       "upgrades": [
         {
           "family": "SelendisProbeToolkit",
-          "nameZh": "研究“探鸡工具包”",
+          "nameZh": "研究探机工具包",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -99933,7 +100000,7 @@
       "upgrades": [
         {
           "family": "SelendisProbeToolkit",
-          "nameZh": "研究“探鸡工具包”",
+          "nameZh": "研究探机工具包",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -100050,7 +100117,7 @@
         },
         {
           "family": "SelendisProbeToolkit",
-          "nameZh": "研究“探鸡工具包”",
+          "nameZh": "研究探机工具包",
           "category": "SpellResearch",
           "kind": "option",
           "researchable": true,
@@ -101385,7 +101452,7 @@
       "weapons": [
         {
           "id": "MiraOutbackHunterHellfireFlamethrower",
-          "nameZh": "地狱火焰喷射器",
+          "nameZh": "地狱火喷射器",
           "period": 1.6,
           "range": 4,
           "minRange": null,
@@ -105447,7 +105514,7 @@
     },
     "ScionConservationBarrier": {
       "id": "ScionConservationBarrier",
-      "nameZh": "保护屏障",
+      "nameZh": "守护屏障",
       "team": "Survivor",
       "owners": [
         "Scion"
@@ -106372,7 +106439,7 @@
         },
         {
           "family": "ScionCelestialCore",
-          "nameZh": "研究「天空核心」",
+          "nameZh": "研究「天界核心」",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -106406,7 +106473,7 @@
         },
         {
           "family": "ScionFluxVanes",
-          "nameZh": "研究「璇流叶片」",
+          "nameZh": "研究「旋流叶片」",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -106861,7 +106928,7 @@
         },
         {
           "family": "ScionFluxVanes",
-          "nameZh": "研究「璇流叶片」",
+          "nameZh": "研究「旋流叶片」",
           "category": "Talents",
           "kind": "option",
           "researchable": true,
@@ -108033,7 +108100,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -109175,7 +109242,7 @@
     },
     "TechnicianEngineeringBay": {
       "id": "TechnicianEngineeringBay",
-      "nameZh": "工程舱",
+      "nameZh": "工程站",
       "team": "Survivor",
       "owners": [
         "Technician"
@@ -110150,7 +110217,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -110322,7 +110389,7 @@
       "weapons": [
         {
           "id": "DisintegrationRay",
-          "nameZh": "毁灭光束",
+          "nameZh": "崩解射线",
           "period": 2.5,
           "range": 7,
           "minRange": null,
@@ -110585,7 +110652,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -111150,7 +111217,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -111585,7 +111652,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -112098,7 +112165,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -112677,7 +112744,7 @@
     },
     "SuperiorLaserTower": {
       "id": "SuperiorLaserTower",
-      "nameZh": "灼烧激光塔",
+      "nameZh": "卓越激光塔",
       "team": "Survivor",
       "owners": [
         "Technician"
@@ -112719,7 +112786,7 @@
       "weapons": [
         {
           "id": "SuperiorLaserEmitter",
-          "nameZh": "高级激光发射器",
+          "nameZh": "卓越激光发射器",
           "period": 0.33,
           "range": 11,
           "minRange": null,
@@ -113119,7 +113186,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -113226,7 +113293,7 @@
     },
     "SuperiorRocketTower": {
       "id": "SuperiorRocketTower",
-      "nameZh": "爆裂火箭塔",
+      "nameZh": "卓越火箭塔",
       "team": "Survivor",
       "owners": [
         "Technician"
@@ -113268,7 +113335,7 @@
       "weapons": [
         {
           "id": "SuperiorRocketLauncher",
-          "nameZh": "高级火箭发射器",
+          "nameZh": "卓越火箭发射器",
           "period": 2,
           "range": 11,
           "minRange": null,
@@ -113661,7 +113728,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -113768,7 +113835,7 @@
     },
     "SuperiorShockingTower": {
       "id": "SuperiorShockingTower",
-      "nameZh": "瓦解震荡塔",
+      "nameZh": "卓越震荡塔",
       "team": "Survivor",
       "owners": [
         "Technician"
@@ -113810,7 +113877,7 @@
       "weapons": [
         {
           "id": "SuperiorShockBlaster",
-          "nameZh": "高级震荡爆破器",
+          "nameZh": "卓越震荡爆破器",
           "period": 1.5,
           "range": 11,
           "minRange": null,
@@ -114073,7 +114140,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -114180,7 +114247,7 @@
     },
     "SuperiorDisintegrationTower": {
       "id": "SuperiorDisintegrationTower",
-      "nameZh": "湮灭崩解塔",
+      "nameZh": "卓越崩解塔",
       "team": "Survivor",
       "owners": [
         "Technician"
@@ -114222,7 +114289,7 @@
       "weapons": [
         {
           "id": "SuperiorDisintegrationRay",
-          "nameZh": "高级毁灭光束",
+          "nameZh": "卓越崩解射线",
           "period": 1.5,
           "range": 11,
           "minRange": null,
@@ -114485,7 +114552,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -114592,7 +114659,7 @@
     },
     "SuperiorSiegeTower": {
       "id": "SuperiorSiegeTower",
-      "nameZh": "毁灭攻城塔",
+      "nameZh": "卓越攻城塔",
       "team": "Survivor",
       "owners": [
         "Technician"
@@ -114634,7 +114701,7 @@
       "weapons": [
         {
           "id": "SuperiorSiegeTowerCannons",
-          "nameZh": "高级攻城塔炮",
+          "nameZh": "卓越攻城塔炮",
           "period": 3,
           "range": 11,
           "minRange": null,
@@ -114975,7 +115042,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -115312,7 +115379,7 @@
       "weapons": [
         {
           "id": "AdvancedLaserEmitter",
-          "nameZh": "先进的激光发射器",
+          "nameZh": "先进激光发射器",
           "period": 0.4,
           "range": 9,
           "minRange": null,
@@ -115712,7 +115779,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -115892,7 +115959,7 @@
       "weapons": [
         {
           "id": "AdvancedDisintegrationRay",
-          "nameZh": "先进的毁灭光束",
+          "nameZh": "先进崩解射线",
           "period": 2.5,
           "range": 9,
           "minRange": null,
@@ -116155,7 +116222,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -116335,7 +116402,7 @@
       "weapons": [
         {
           "id": "AdvancedRocketLauncher",
-          "nameZh": "先进的火箭发射器",
+          "nameZh": "先进火箭发射器",
           "period": 2.5,
           "range": 9,
           "minRange": null,
@@ -116728,7 +116795,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -116908,7 +116975,7 @@
       "weapons": [
         {
           "id": "AdvancedShockBlaster",
-          "nameZh": "先进的震荡波",
+          "nameZh": "先进震荡爆破器",
           "period": 2,
           "range": 9,
           "minRange": null,
@@ -117171,7 +117238,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -117351,7 +117418,7 @@
       "weapons": [
         {
           "id": "AdvancedSiegeTowerCannons",
-          "nameZh": "先进的攻城榴弹炮",
+          "nameZh": "先进攻城塔炮",
           "period": 3,
           "range": 9,
           "minRange": null,
@@ -117692,7 +117759,7 @@
         },
         {
           "family": "TechnicianTowerRange",
-          "nameZh": "研究塔范围",
+          "nameZh": "研究炮塔射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -121351,7 +121418,7 @@
       "weapons": [
         {
           "id": "WarfieldYomommaCannon",
-          "nameZh": "加农炮",
+          "nameZh": "超级妈妈加农炮",
           "period": 2.2,
           "range": 6,
           "minRange": null,
@@ -123147,7 +123214,7 @@
         },
         {
           "family": "ChampionAdvancedLegImplements",
-          "nameZh": "研究强健的大腿",
+          "nameZh": "研究高级腿部组件",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -123558,7 +123625,7 @@
         },
         {
           "family": "ChampionSingularityCharge",
-          "nameZh": "研究奇点电荷",
+          "nameZh": "研究奇点充能",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -123969,7 +124036,7 @@
         },
         {
           "family": "ChampionSingularityCharge",
-          "nameZh": "研究奇点电荷",
+          "nameZh": "研究奇点充能",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -124378,7 +124445,7 @@
         },
         {
           "family": "ChampionGlidingPlane",
-          "nameZh": "研究滑翔机",
+          "nameZh": "研究灵能滑翔翼",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -125058,7 +125125,7 @@
         },
         {
           "family": "ChampionXelnagaPlating",
-          "nameZh": "研究石像铠甲",
+          "nameZh": "研究萨尔那加护板",
           "category": null,
           "kind": "combat",
           "researchable": true,
@@ -125634,7 +125701,7 @@
         },
         {
           "family": "ChampionAdvancedLegImplements",
-          "nameZh": "研究强健的大腿",
+          "nameZh": "研究高级腿部组件",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -125976,7 +126043,7 @@
         },
         {
           "family": "ChampionSingularityCharge",
-          "nameZh": "研究奇点电荷",
+          "nameZh": "研究奇点充能",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -126318,7 +126385,7 @@
         },
         {
           "family": "ChampionSingularityCharge",
-          "nameZh": "研究奇点电荷",
+          "nameZh": "研究奇点充能",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -126658,7 +126725,7 @@
         },
         {
           "family": "ChampionGlidingPlane",
-          "nameZh": "研究滑翔机",
+          "nameZh": "研究灵能滑翔翼",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -127263,7 +127330,7 @@
         },
         {
           "family": "ChampionXelnagaPlating",
-          "nameZh": "研究石像铠甲",
+          "nameZh": "研究萨尔那加护板",
           "category": null,
           "kind": "combat",
           "researchable": true,
@@ -128690,7 +128757,7 @@
     },
     "GlevigDeepTunnelPlacement": {
       "id": "GlevigDeepTunnelPlacement",
-      "nameZh": "深邃虫道放置目标",
+      "nameZh": "深层隧道放置目标",
       "team": "Kerrigan",
       "owners": [
         "Glevig"
@@ -134865,7 +134932,7 @@
     },
     "AlarakProbe": {
       "id": "AlarakProbe",
-      "nameZh": "探姬（红色小可爱限定）",
+      "nameZh": "探机",
       "team": "Survivor",
       "owners": [
         "Alarak"
@@ -138469,7 +138536,7 @@
       "weapons": [
         {
           "id": "MalusMembrumVirile",
-          "nameZh": "慧根（无歧义）",
+          "nameZh": "慧根",
           "period": 1,
           "range": 0.5,
           "minRange": null,
@@ -139333,7 +139400,7 @@
       "weapons": [
         {
           "id": "EnergizerZapWeapon",
-          "nameZh": "滋～啪！",
+          "nameZh": "电弧",
           "period": 1,
           "range": 2,
           "minRange": null,
@@ -140830,7 +140897,7 @@
       "weapons": [
         {
           "id": "EnergizerZapWeapon",
-          "nameZh": "滋～啪！",
+          "nameZh": "电弧",
           "period": 1,
           "range": 2,
           "minRange": null,
@@ -144488,7 +144555,7 @@
     },
     "AltarOfHeroes": {
       "id": "AltarOfHeroes",
-      "nameZh": "英雄之升",
+      "nameZh": "英雄祭坛",
       "team": "Survivor",
       "owners": [
         "Energizer"
@@ -148083,7 +148150,7 @@
       "weapons": [
         {
           "id": "ProbeZapWeapon",
-          "nameZh": "滋～啪！",
+          "nameZh": "电弧",
           "period": 1.5,
           "range": 1,
           "minRange": null,
@@ -151983,7 +152050,7 @@
     },
     "Carrier@Unit": {
       "id": "Carrier@Unit",
-      "nameZh": "母舰",
+      "nameZh": "航母",
       "team": "Survivor",
       "owners": [
         "Energizer"
@@ -153115,7 +153182,7 @@
       "weapons": [
         {
           "id": "ProbeZapWeaponTier2",
-          "nameZh": "滋～啪！",
+          "nameZh": "电弧",
           "period": 1.5,
           "range": 1,
           "minRange": null,
@@ -157169,7 +157236,7 @@
     },
     "CarrierTier2@Unit": {
       "id": "CarrierTier2@Unit",
-      "nameZh": "母舰",
+      "nameZh": "航母",
       "team": "Survivor",
       "owners": [
         "Energizer"
@@ -158381,7 +158448,7 @@
       "weapons": [
         {
           "id": "ProbeZapWeaponTier3",
-          "nameZh": "滋～啪！",
+          "nameZh": "电弧",
           "period": 1.5,
           "range": 1,
           "minRange": null,
@@ -162493,7 +162560,7 @@
     },
     "CarrierTier3@Unit": {
       "id": "CarrierTier3@Unit",
-      "nameZh": "母舰",
+      "nameZh": "航母",
       "team": "Survivor",
       "owners": [
         "Energizer"
@@ -163712,7 +163779,7 @@
       "weapons": [
         {
           "id": "ProbeZapWeaponHero",
-          "nameZh": "滋～啪！",
+          "nameZh": "电弧",
           "period": 1.5,
           "range": 1,
           "minRange": null,
@@ -171817,7 +171884,7 @@
     },
     "RattlesnakeDominionStarport4": {
       "id": "RattlesnakeDominionStarport4",
-      "nameZh": "核心星站 +4",
+      "nameZh": "帝国星港 +4",
       "team": "Survivor",
       "owners": [
         "Rattlesnake"
@@ -171931,7 +171998,7 @@
     },
     "RattlesnakeDominionStarport8": {
       "id": "RattlesnakeDominionStarport8",
-      "nameZh": "核心星站 +8",
+      "nameZh": "帝国星港 +8",
       "team": "Survivor",
       "owners": [
         "Rattlesnake"
@@ -172014,7 +172081,7 @@
     },
     "RattlesnakeDominionStarport16": {
       "id": "RattlesnakeDominionStarport16",
-      "nameZh": "核心星站 +16",
+      "nameZh": "帝国星港 +16",
       "team": "Survivor",
       "owners": [
         "Rattlesnake"
@@ -172103,7 +172170,7 @@
     },
     "RattlesnakeDominionStarport32": {
       "id": "RattlesnakeDominionStarport32",
-      "nameZh": "核心星站+32",
+      "nameZh": "帝国星港 +32",
       "team": "Survivor",
       "owners": [
         "Rattlesnake"
@@ -172413,7 +172480,7 @@
         },
         {
           "family": "TankRange",
-          "nameZh": "坦克范围",
+          "nameZh": "坦克射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -172790,7 +172857,7 @@
         },
         {
           "family": "TankRange",
-          "nameZh": "坦克范围",
+          "nameZh": "坦克射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -173002,7 +173069,7 @@
     },
     "SgtHammerArcliteTank": {
       "id": "SgtHammerArcliteTank",
-      "nameZh": "τόξο-弧光",
+      "nameZh": "弧光坦克",
       "team": "Survivor",
       "owners": [
         "SgtHammer"
@@ -173242,7 +173309,7 @@
         },
         {
           "family": "TankRange",
-          "nameZh": "坦克范围",
+          "nameZh": "坦克射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -173432,7 +173499,7 @@
     },
     "HammerCrucioTank": {
       "id": "HammerCrucioTank",
-      "nameZh": "βασάνισα-钻心",
+      "nameZh": "钻心坦克",
       "team": "Survivor",
       "owners": [
         "SgtHammer"
@@ -173680,7 +173747,7 @@
         },
         {
           "family": "TankRange",
-          "nameZh": "坦克范围",
+          "nameZh": "坦克射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -174120,7 +174187,7 @@
         },
         {
           "family": "TankRange",
-          "nameZh": "坦克范围",
+          "nameZh": "坦克射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -175258,7 +175325,7 @@
         },
         {
           "family": "MarauderMineSpeed",
-          "nameZh": "掠夺雷速度",
+          "nameZh": "掠夺者地雷速度",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -175365,7 +175432,7 @@
     },
     "SgtHammerAssaultViking": {
       "id": "SgtHammerAssaultViking",
-      "nameZh": "重锤维京战机",
+      "nameZh": "重锤维京",
       "team": "Survivor",
       "owners": [
         "SgtHammer"
@@ -175615,7 +175682,7 @@
         },
         {
           "family": "HammerVikingRange",
-          "nameZh": "黑锤维京范围",
+          "nameZh": "重锤维京射程",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -175643,7 +175710,7 @@
         },
         {
           "family": "HammerVikingSonarSystem",
-          "nameZh": "黑锤维京声纳系统",
+          "nameZh": "重锤维京声纳系统",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -176859,8 +176926,8 @@
       "forms": [
         {
           "id": "SgtHammerThorsonAP",
-          "label": "-δόρυ της αιωνιότητας-永恒之枪",
-          "nameZh": "雷神-δόρυ της αιωνιότητας-永恒之枪"
+          "label": "冈戈尼尔模式",
+          "nameZh": "雷神（冈戈尼尔模式）"
         }
       ],
       "producedBy": [
@@ -176937,7 +177004,7 @@
     },
     "SgtHammerThorsonAP": {
       "id": "SgtHammerThorsonAP",
-      "nameZh": "雷神-δόρυ της αιωνιότητας-永恒之枪",
+      "nameZh": "雷神（冈戈尼尔模式）",
       "team": "Survivor",
       "owners": [
         "SgtHammer"
@@ -176978,7 +177045,7 @@
       "weapons": [
         {
           "id": "SgtHammerThorsonGungnir",
-          "nameZh": "冈戈尼尔-δόρυ της αιωνιότητας-永恒之枪",
+          "nameZh": "冈戈尼尔",
           "period": 3.5,
           "range": 8,
           "minRange": 4,
@@ -177246,7 +177313,7 @@
         }
       ],
       "formOf": "SgtHammerThorson",
-      "formLabel": "-δόρυ της αιωνιότητας-永恒之枪",
+      "formLabel": "冈戈尼尔模式",
       "producedBy": [
         {
           "from": "SgtHammerArcliteTank",
@@ -177563,7 +177630,7 @@
         },
         {
           "family": "HammerVikingSonarSystem",
-          "nameZh": "黑锤维京声纳系统",
+          "nameZh": "重锤维京声纳系统",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -177826,7 +177893,7 @@
       "weapons": [
         {
           "id": "HammerCrucioShockCannon",
-          "nameZh": "锤子钻心震荡炮",
+          "nameZh": "重锤钻心震荡炮",
           "period": 2.5,
           "range": 17,
           "minRange": 2,
@@ -181399,7 +181466,7 @@
       "weapons": [
         {
           "id": "ChewbieGo",
-          "nameZh": "去吧秋比！",
+          "nameZh": "去吧秋伊小跟班！",
           "period": 2,
           "range": null,
           "minRange": 2,
@@ -183619,7 +183686,7 @@
     },
     "ChewbieThrower": {
       "id": "ChewbieThrower",
-      "nameZh": "秋伊投掷者",
+      "nameZh": "秋伊小跟班投掷者",
       "team": "Survivor",
       "owners": [
         "Chew"
@@ -184044,7 +184111,7 @@
     },
     "ChewbieMommy": {
       "id": "ChewbieMommy",
-      "nameZh": "秋伊妈妈",
+      "nameZh": "秋伊小跟班妈妈",
       "team": "Survivor",
       "owners": [
         "Chew"
@@ -184564,7 +184631,7 @@
         },
         {
           "family": "AewynResearchFleetingEnergy",
-          "nameZh": "研究脱离能量",
+          "nameZh": "研究瞬逝能量",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -184741,7 +184808,7 @@
         "radius": null
       },
       "cost": {
-        "minerals": 75,
+        "minerals": 100,
         "gas": 0,
         "food": 0.5,
         "supplyProvided": 0
@@ -184894,7 +184961,7 @@
         },
         {
           "family": "AewynResearchFleetingEnergy",
-          "nameZh": "研究脱离能量",
+          "nameZh": "研究瞬逝能量",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -185046,6 +185113,20 @@
           "index": "Build1",
           "kind": "build",
           "time": 5
+        },
+        {
+          "from": "AewynHarmonyBlue",
+          "abil": "AewynHarmonyBuild",
+          "index": "Build1",
+          "kind": "build",
+          "time": 5
+        },
+        {
+          "from": "AewynMiracleBlue",
+          "abil": "AewynMiracleBuild",
+          "index": "Build1",
+          "kind": "build",
+          "time": 5
         }
       ],
       "produces": [
@@ -185108,6 +185189,13 @@
         {
           "from": "AewynAewyn",
           "abil": "AewynBuild",
+          "index": "Build2",
+          "kind": "build",
+          "time": 10
+        },
+        {
+          "from": "AewynMiracleBlue",
+          "abil": "AewynMiracleBuild",
           "index": "Build2",
           "kind": "build",
           "time": 10
@@ -185352,6 +185440,27 @@
           "index": "Build6",
           "kind": "build",
           "time": 10
+        },
+        {
+          "from": "AewynHopeBlue",
+          "abil": "AewynHopeBuild",
+          "index": "Build6",
+          "kind": "build",
+          "time": 10
+        },
+        {
+          "from": "AewynHarmonyBlue",
+          "abil": "AewynHarmonyBuild",
+          "index": "Build6",
+          "kind": "build",
+          "time": 10
+        },
+        {
+          "from": "AewynMiracleBlue",
+          "abil": "AewynMiracleBuild",
+          "index": "Build6",
+          "kind": "build",
+          "time": 10
         }
       ],
       "produces": [
@@ -185437,7 +185546,7 @@
     },
     "AewynHopeBlue": {
       "id": "AewynHopeBlue",
-      "nameZh": "*希望*-蓝",
+      "nameZh": "希望-蓝",
       "team": "Survivor",
       "owners": [
         "Aewyn"
@@ -185460,24 +185569,24 @@
         "radius": 0.625
       },
       "cost": {
-        "minerals": 300,
-        "gas": 1,
+        "minerals": 350,
+        "gas": 3,
         "food": 0.5,
         "supplyProvided": 0,
         "listed": {
-          "minerals": 300,
-          "gas": 1
+          "minerals": 350,
+          "gas": 3
         },
         "acquire": {
-          "minerals": 300,
-          "gas": 1,
+          "minerals": 350,
+          "gas": 3,
           "steps": [
             {
               "kind": "train",
               "from": "AewynAewyn",
               "to": "AewynWhisperBlue",
               "abil": "AewynTrain",
-              "minerals": 75,
+              "minerals": 100,
               "gas": 0
             },
             {
@@ -185485,7 +185594,7 @@
               "from": "AewynAewyn",
               "to": "AewynWhisperBlue",
               "abil": "AewynTrain",
-              "minerals": 75,
+              "minerals": 100,
               "gas": 0
             },
             {
@@ -185494,7 +185603,7 @@
               "to": "AewynHopeBlue",
               "abil": "AewynWhisperMergeBlue",
               "minerals": 150,
-              "gas": 1
+              "gas": 3
             }
           ]
         }
@@ -185647,7 +185756,7 @@
         },
         {
           "family": "AewynResearchFleetingEnergy",
-          "nameZh": "研究脱离能量",
+          "nameZh": "研究瞬逝能量",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -185719,7 +185828,8 @@
       ],
       "produces": [
         "AewynWhisperBlue",
-        "AewynHarmonyBlue"
+        "AewynHarmonyBlue",
+        "AewynEtherealConduit"
       ],
       "iconCandidates": [
         "btn-upgrade-artanis-scarabsplashradius.png",
@@ -186409,8 +186519,8 @@
       ],
       "category": "troop",
       "stats": {
-        "hp": 200,
-        "shield": 150,
+        "hp": 175,
+        "shield": 125,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 0,
@@ -186458,7 +186568,7 @@
           "components": [
             {
               "effect": "AewynSpiritMegalithDamage",
-              "amount": 100,
+              "amount": 80,
               "armorReduction": 1,
               "hits": 1.0
             }
@@ -186498,12 +186608,12 @@
                 {
                   "ref": "Unit,AewynSpiritMegalith,LifeMax",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,LifeStart",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldArmor",
@@ -186513,12 +186623,12 @@
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldsMax",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldsStart",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 }
               ]
             },
@@ -186538,12 +186648,12 @@
                 {
                   "ref": "Unit,AewynSpiritMegalith,LifeMax",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,LifeStart",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldArmor",
@@ -186553,12 +186663,12 @@
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldsMax",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldsStart",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 }
               ]
             },
@@ -186578,12 +186688,12 @@
                 {
                   "ref": "Unit,AewynSpiritMegalith,LifeMax",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,LifeStart",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldArmor",
@@ -186593,12 +186703,12 @@
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldsMax",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 },
                 {
                   "ref": "Unit,AewynSpiritMegalith,ShieldsStart",
                   "op": "Add",
-                  "value": 20
+                  "value": 25
                 }
               ]
             }
@@ -186626,7 +186736,7 @@
                 {
                   "ref": "Effect,AewynSpiritMegalithDamage,Amount",
                   "op": "Add",
-                  "value": 15
+                  "value": 20
                 }
               ]
             },
@@ -186641,7 +186751,7 @@
                 {
                   "ref": "Effect,AewynSpiritMegalithDamage,Amount",
                   "op": "Add",
-                  "value": 15
+                  "value": 20
                 }
               ]
             },
@@ -186656,7 +186766,7 @@
                 {
                   "ref": "Effect,AewynSpiritMegalithDamage,Amount",
                   "op": "Add",
-                  "value": 15
+                  "value": 20
                 }
               ]
             }
@@ -186664,7 +186774,7 @@
         },
         {
           "family": "AewynResearchImperialChassis",
-          "nameZh": "研究皇权底盘",
+          "nameZh": "研究帝国底盘",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -186763,7 +186873,7 @@
         "radius": 1
       },
       "cost": {
-        "minerals": 1250,
+        "minerals": 1500,
         "gas": 10,
         "food": 6,
         "supplyProvided": 0
@@ -187076,7 +187186,7 @@
     },
     "AewynHarmonyBlue": {
       "id": "AewynHarmonyBlue",
-      "nameZh": "*调和*-蓝",
+      "nameZh": "调和-蓝",
       "team": "Survivor",
       "owners": [
         "Aewyn"
@@ -187099,8 +187209,8 @@
         "radius": 0.75
       },
       "cost": {
-        "minerals": 1300,
-        "gas": 5,
+        "minerals": 1350,
+        "gas": 15,
         "food": 0.5,
         "supplyProvided": 0
       },
@@ -187252,7 +187362,7 @@
         },
         {
           "family": "AewynResearchFleetingEnergy",
-          "nameZh": "研究脱离能量",
+          "nameZh": "研究瞬逝能量",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -187323,7 +187433,9 @@
       ],
       "produces": [
         "AewynWhisperBlue",
-        "AewynMiracleBlue"
+        "AewynMiracleBlue",
+        "AewynFoundation",
+        "AewynEtherealConduit"
       ],
       "iconCandidates": [
         "btn-upgrade-artanis-scarabsplashradius.png",
@@ -187332,7 +187444,7 @@
     },
     "AewynMiracleBlue": {
       "id": "AewynMiracleBlue",
-      "nameZh": "*奇迹*-蓝",
+      "nameZh": "奇迹-蓝",
       "team": "Survivor",
       "owners": [
         "Aewyn"
@@ -187355,8 +187467,8 @@
         "radius": 1
       },
       "cost": {
-        "minerals": 5800,
-        "gas": 25,
+        "minerals": 5350,
+        "gas": 75,
         "food": 1,
         "supplyProvided": 0
       },
@@ -187508,7 +187620,7 @@
         },
         {
           "family": "AewynResearchFleetingEnergy",
-          "nameZh": "研究脱离能量",
+          "nameZh": "研究瞬逝能量",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -187584,7 +187696,10 @@
       ],
       "produces": [
         "AewynWhisperBlue",
-        "AewynMiracleBlue"
+        "AewynMiracleBlue",
+        "AewynFoundation",
+        "AewynAetherTower",
+        "AewynEtherealConduit"
       ],
       "iconCandidates": [
         "btn-upgrade-artanis-scarabsplashradius.png",
@@ -187638,7 +187753,7 @@
       "weapons": [
         {
           "id": "AewynSpiritCaterpillarWeaponExplode",
-          "nameZh": "爆炸",
+          "nameZh": "爆破",
           "period": 0.833,
           "range": 0.125,
           "minRange": null,
@@ -187731,7 +187846,7 @@
           "abil": "AewynSpiritCaterpillarHangar",
           "index": "Ammo1",
           "kind": "magazine",
-          "time": 5
+          "time": 4.5
         }
       ],
       "iconCandidates": [
@@ -189519,7 +189634,7 @@
     },
     "CritterLordZerusianNeedler": {
       "id": "CritterLordZerusianNeedler",
-      "nameZh": "泽鲁斯针",
+      "nameZh": "泽鲁斯针刺者",
       "team": "Survivor",
       "owners": [
         "Critter Lord"
@@ -189585,7 +189700,7 @@
       "weapons": [
         {
           "id": "CritterLordZerusianNeedlerImpale",
-          "nameZh": "泽鲁斯针刺穿",
+          "nameZh": "泽鲁斯针刺者穿刺",
           "period": 1,
           "range": 2,
           "minRange": null,
@@ -189818,7 +189933,7 @@
         {
           "id": "CritterLordZerusianNeedlerRooted",
           "label": "扎根",
-          "nameZh": "泽鲁斯针-扎根"
+          "nameZh": "泽鲁斯针刺者（扎根）"
         }
       ],
       "producedBy": [
@@ -189845,7 +189960,7 @@
     },
     "CritterLordProbe": {
       "id": "CritterLordProbe",
-      "nameZh": "探姬",
+      "nameZh": "探机",
       "team": "Survivor",
       "owners": [
         "Critter Lord"
@@ -189959,7 +190074,7 @@
     },
     "CritterLordZerusianNeedlerRooted": {
       "id": "CritterLordZerusianNeedlerRooted",
-      "nameZh": "泽鲁斯针-扎根",
+      "nameZh": "泽鲁斯针刺者（扎根）",
       "team": "Survivor",
       "owners": [
         "Critter Lord"
@@ -191456,7 +191571,7 @@
         },
         {
           "family": "NightingaleFluxVanes",
-          "nameZh": "研究通量叶片",
+          "nameZh": "研究旋流叶片",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -196369,7 +196484,7 @@
     },
     "SophiaLaserSiegeTankUnsieged": {
       "id": "SophiaLaserSiegeTankUnsieged",
-      "nameZh": "激光攻城坦克（坦克模式）",
+      "nameZh": "镭射攻城坦克（坦克模式）",
       "team": "Survivor",
       "owners": [
         "Sophia"
@@ -196630,8 +196745,8 @@
       "forms": [
         {
           "id": "SophiaLaserSiegeTankSieged",
-          "label": "激光攻城坦克（攻城模式",
-          "nameZh": "激光攻城坦克（攻城模式）"
+          "label": "镭射攻城坦克（攻城模式",
+          "nameZh": "镭射攻城坦克（攻城模式）"
         }
       ],
       "producedBy": [
@@ -197802,7 +197917,7 @@
     },
     "SophiaLaserSiegeTankSieged": {
       "id": "SophiaLaserSiegeTankSieged",
-      "nameZh": "激光攻城坦克（攻城模式）",
+      "nameZh": "镭射攻城坦克（攻城模式）",
       "team": "Survivor",
       "owners": [
         "Sophia"
@@ -198061,7 +198176,7 @@
         }
       ],
       "formOf": "SophiaLaserSiegeTankUnsieged",
-      "formLabel": "激光攻城坦克（攻城模式",
+      "formLabel": "镭射攻城坦克（攻城模式",
       "producedBy": [
         {
           "from": "SophiaLaserSiegeTankUnsieged",
@@ -198209,7 +198324,7 @@
     },
     "SophiaBeaconwithCloak": {
       "id": "SophiaBeaconwithCloak",
-      "nameZh": "带斗篷的信标",
+      "nameZh": "隐形信标",
       "team": "Survivor",
       "owners": [
         "Sophia"
@@ -199204,7 +199319,7 @@
         },
         {
           "family": "JinaraBloodShields",
-          "nameZh": "研究血肉护盾",
+          "nameZh": "研究鲜血护盾",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -200101,7 +200216,7 @@
     },
     "JinaraAstralWindPrecursor": {
       "id": "JinaraAstralWindPrecursor",
-      "nameZh": "星界之风前兆",
+      "nameZh": "Astral Wind Precursor",
       "team": "Survivor",
       "owners": [
         "Jinara"
@@ -200620,7 +200735,7 @@
         },
         {
           "family": "JinaraBloodShields",
-          "nameZh": "研究血肉护盾",
+          "nameZh": "研究鲜血护盾",
           "category": null,
           "kind": "option",
           "researchable": true,
@@ -201366,7 +201481,7 @@
         },
         {
           "id": "SirRoachingtonVileMelee",
-          "nameZh": "邪恶针状脊刺",
+          "nameZh": "剧毒针状脊刺",
           "period": 2,
           "range": 1.5,
           "minRange": null,
@@ -201425,7 +201540,7 @@
         },
         {
           "id": "SirRoachingtonVileAcidSaliva",
-          "nameZh": "邪恶酸性唾液",
+          "nameZh": "剧毒酸性唾液",
           "period": 2,
           "range": 6,
           "minRange": null,
@@ -204648,7 +204763,7 @@
       "weapons": [
         {
           "id": "VisionaryHeroWeapon",
-          "nameZh": "灵能闪电",
+          "nameZh": "灵能飞弹",
           "period": 1.3,
           "range": null,
           "minRange": null,
@@ -206957,7 +207072,7 @@
       "weapons": [
         {
           "id": "VisionaryColossusWeapon",
-          "nameZh": "热枪",
+          "nameZh": "热能射线",
           "period": 1.5,
           "range": 8,
           "minRange": null,
@@ -208400,7 +208515,41 @@
       "flags": [],
       "icon": "btn-building-terran-barracks.png",
       "weapons": [],
-      "upgrades": [],
+      "upgrades": [
+        {
+          "family": "JunkerAerialLogistics",
+          "nameZh": "空中后勤",
+          "category": null,
+          "kind": "option",
+          "researchable": true,
+          "dimensions": [
+            "energy"
+          ],
+          "unmodeled": [],
+          "levels": [
+            {
+              "level": 1,
+              "upgrade": "JunkerAerialLogistics",
+              "minerals": 2500,
+              "gas": 10,
+              "time": 10,
+              "researchedBy": "JunkerMarketArmyResearch",
+              "effects": [
+                {
+                  "ref": "Unit,JunkerBarracks,EnergyMax",
+                  "op": "Set",
+                  "value": 200
+                },
+                {
+                  "ref": "Unit,JunkerBarracks,EnergyStart",
+                  "op": "Set",
+                  "value": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "producedBy": [
         {
           "from": "JunkerSCV",
@@ -208458,9 +208607,43 @@
         "Ground"
       ],
       "flags": [],
-      "icon": "btn-building-terran-factory-junker.png",
+      "icon": "btn-building-terran-factory.png",
       "weapons": [],
-      "upgrades": [],
+      "upgrades": [
+        {
+          "family": "JunkerAerialLogistics",
+          "nameZh": "空中后勤",
+          "category": null,
+          "kind": "option",
+          "researchable": true,
+          "dimensions": [
+            "energy"
+          ],
+          "unmodeled": [],
+          "levels": [
+            {
+              "level": 1,
+              "upgrade": "JunkerAerialLogistics",
+              "minerals": 2500,
+              "gas": 10,
+              "time": 10,
+              "researchedBy": "JunkerMarketArmyResearch",
+              "effects": [
+                {
+                  "ref": "Unit,JunkerFactory,EnergyMax",
+                  "op": "Set",
+                  "value": 200
+                },
+                {
+                  "ref": "Unit,JunkerFactory,EnergyStart",
+                  "op": "Set",
+                  "value": 200
+                }
+              ]
+            }
+          ]
+        }
+      ],
       "producedBy": [
         {
           "from": "JunkerSCV",
@@ -208476,7 +208659,7 @@
         "JunkerSCV"
       ],
       "iconCandidates": [
-        "btn-building-terran-factory-junker.png"
+        "btn-building-terran-factory.png"
       ]
     },
     "JunkerBlackMarket": {
@@ -208591,7 +208774,7 @@
     },
     "JunkerLightbulb": {
       "id": "JunkerLightbulb",
-      "nameZh": "灯球",
+      "nameZh": "探照灯",
       "team": "Survivor",
       "owners": [
         "Junker"
@@ -211334,7 +211517,7 @@
       "stats": {
         "hp": 150,
         "shield": 0,
-        "armor": 1,
+        "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 0,
         "shieldRegen": 0,

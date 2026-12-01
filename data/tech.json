@@ -23,7 +23,7 @@
       },
       {
         "id": "ScientistInfernalFlamethrower",
-        "nameZh": "研究地狱火焰喷射器",
+        "nameZh": "研究地狱火喷射器",
         "category": "Talents",
         "icon": "btn-upgrade-terran-infernalpreigniter.png",
         "levels": [
@@ -82,7 +82,7 @@
       },
       {
         "id": "ScientistNeosteelFrame",
-        "nameZh": "研究新型合金钢构架",
+        "nameZh": "研究新钢结构",
         "category": "Talents",
         "icon": "btn-upgrade-terran-neosteelframe.png",
         "levels": [
@@ -149,7 +149,7 @@
       },
       {
         "id": "ScientistCombatShield",
-        "nameZh": "研究战斗盾牌",
+        "nameZh": "研究作战盾牌",
         "category": "Talents",
         "icon": "btn-techupgrade-terran-combatshield-color.png",
         "levels": [
@@ -173,7 +173,7 @@
             "cost": 5000,
             "gasCost": 50,
             "time": 10,
-            "descZh": "将陆战队员、掠夺者、火蝠、幽灵、死神和医疗兵的视野半径设为5。"
+            "descZh": "将陆战队员、掠夺者、火蝠、幽灵、收割者和医疗兵的视野半径设为5。"
           }
         ]
       },
@@ -209,7 +209,7 @@
       },
       {
         "id": "ScientistTerexAirSystems",
-        "nameZh": "研究特雷克斯空气系统",
+        "nameZh": "研究特雷克斯航空系统",
         "category": "Talents",
         "icon": "btn-ability-terran-hercules-tacticaljump.png",
         "levels": [
@@ -249,7 +249,7 @@
     "upgrades": [
       {
         "id": "DarkTemplarLearnInitiation",
-        "nameZh": "创始",
+        "nameZh": "入门仪式",
         "category": "SpellResearch",
         "icon": "btn-ability-zeratul-avatarofessence-devolutionwave.png",
         "levels": [
@@ -309,7 +309,7 @@
       },
       {
         "id": "DarkTemplarLearnRightOfPassage",
-        "nameZh": "联通仪式",
+        "nameZh": "成年礼",
         "category": "SpellResearch",
         "icon": "btn-ability-zeratul-avatarofessence-devolutionwave.png",
         "levels": [
@@ -455,7 +455,7 @@
       },
       {
         "id": "DarkTemplarResearchSwiftBlade",
-        "nameZh": "研究快速切片",
+        "nameZh": "研究迅捷之刃",
         "category": "SpellResearch",
         "icon": "btn-ability-protoss-shadowblade.png",
         "levels": [
@@ -485,7 +485,7 @@
       },
       {
         "id": "DarkTemplarResearchAdvancedLegImpements",
-        "nameZh": "研究先进的腿部骨骼",
+        "nameZh": "研究进阶动力义肢",
         "category": "SpellResearch",
         "icon": "btn-ability-protoss-charge-color.png",
         "levels": [
@@ -605,7 +605,7 @@
       },
       {
         "id": "DarkTemplarResearchMeldedBlade",
-        "nameZh": "研究融合刀片",
+        "nameZh": "研究暗影融合之刃",
         "category": "SpellResearch",
         "icon": "btn-upgrade-nova-sword.png",
         "levels": [
@@ -713,21 +713,21 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "升级所有晋升者单位的护甲，生命和盾牌。"
+            "descZh": "提高所有晋升者单位的护甲、生命值和护盾。"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 15,
-            "descZh": "升级所有晋升者单位的护甲，生命和盾牌。"
+            "descZh": "提高所有晋升者单位的护甲、生命值和护盾。"
           },
           {
             "level": 3,
             "cost": 10000,
             "gasCost": 0,
             "time": 20,
-            "descZh": "升级所有晋升者单位的护甲，生命和盾牌。"
+            "descZh": "提高所有晋升者单位的护甲、生命值和护盾。"
           }
         ]
       },
@@ -1116,7 +1116,7 @@
             "cost": 2500,
             "gasCost": 15,
             "time": 10,
-            "descZh": "将矿区的载员上限提高至8名工人。不影响工人隧道。"
+            "descZh": "将采矿哨站的载员上限提高至8名工人。不影响工人隧道。"
           }
         ]
       },
@@ -1152,7 +1152,7 @@
       },
       {
         "id": "AresColossalHold",
-        "nameZh": "升级巨型仓库",
+        "nameZh": "升级巨型货舱",
         "category": "Talents",
         "icon": "btn-upgrade-terran-jumpjets.png",
         "levels": [
@@ -1191,7 +1191,7 @@
     "upgrades": [
       {
         "id": "PulsarBeamUpgrade1",
-        "nameZh": "升级脉冲光束",
+        "nameZh": "升级脉冲星光束",
         "category": null,
         "icon": "btn-upgrade-protoss-airweaponslevel1.png",
         "levels": [
@@ -1206,7 +1206,7 @@
       },
       {
         "id": "PulsarBeamUpgrade2",
-        "nameZh": "升级脉冲光束",
+        "nameZh": "升级脉冲星光束",
         "category": null,
         "icon": "btn-upgrade-protoss-airweaponslevel2.png",
         "levels": [
@@ -1221,7 +1221,7 @@
       },
       {
         "id": "PulsarBeamUpgrade3",
-        "nameZh": "升级脉冲光束",
+        "nameZh": "升级脉冲星光束",
         "category": null,
         "icon": "btn-upgrade-protoss-airweaponslevel3.png",
         "levels": [
@@ -1281,7 +1281,7 @@
       },
       {
         "id": "ProphetLunarAmulet",
-        "nameZh": "升级月护身符",
+        "nameZh": "升级月之护身符",
         "category": null,
         "icon": "btn-upgrade-protoss-khaydarinamulet.png",
         "levels": [
@@ -1395,13 +1395,13 @@
             "cost": 3000,
             "gasCost": 30,
             "time": 15,
-            "descZh": "人们常说：有钱不是万能的，但是没有钱一定是万万不能的。但在这里，有钱就是万能的！花费巨资加速你建筑和结界的建造时间！"
+            "descZh": "缩短所有结界和建筑的建造时间。"
           }
         ]
       },
       {
         "id": "ProphetAugmentedExtractors",
-        "nameZh": "研究增强提取",
+        "nameZh": "研究增强萃取器",
         "category": null,
         "icon": "btn-ability-protoss-prismaticbeam-color.png",
         "levels": [
@@ -1416,7 +1416,7 @@
       },
       {
         "id": "ProphetVolatileDetonators",
-        "nameZh": "研究扩散雷管",
+        "nameZh": "研究高爆雷管",
         "category": null,
         "icon": "btn-ability-protoss-targetlock.png",
         "levels": [
@@ -1461,7 +1461,7 @@
       },
       {
         "id": "PulsarBeamUpgrade4",
-        "nameZh": "升级脉冲光束",
+        "nameZh": "升级脉冲星光束",
         "category": null,
         "icon": "btn-upgrade-protoss-airweaponslevel3.png",
         "levels": [
@@ -1491,7 +1491,7 @@
       },
       {
         "id": "ProphetMasterSeer",
-        "nameZh": "研究大师级视野",
+        "nameZh": "研究洞察大师",
         "category": null,
         "icon": "btn-ability-protoss-invulnerabilityshield.png",
         "levels": [
@@ -1648,7 +1648,7 @@
       },
       {
         "id": "StukovIncreaseSupply1",
-        "nameZh": "增加人口 1",
+        "nameZh": "增加补给 1",
         "category": "Talents",
         "icon": "btn-upgrade-zerg-rapidincubation.png",
         "levels": [
@@ -1663,7 +1663,7 @@
       },
       {
         "id": "StukovIncreaseSupply2",
-        "nameZh": "增加人口 2",
+        "nameZh": "增加补给 2",
         "category": "Talents",
         "icon": "btn-upgrade-zerg-rapidincubation.png",
         "levels": [
@@ -1678,7 +1678,7 @@
       },
       {
         "id": "StukovDeepSight",
-        "nameZh": "进化远见",
+        "nameZh": "进化深邃视野",
         "category": "Talents",
         "icon": "btn-upgrade-zerg-swarmfrenzy.png",
         "levels": [
@@ -1687,7 +1687,7 @@
             "cost": 4000,
             "gasCost": 50,
             "time": 10,
-            "descZh": "使所有生成的单位的视野范围提高4。"
+            "descZh": "使所有生产的单位的视野范围提高4。"
           }
         ]
       },
@@ -1723,7 +1723,7 @@
       },
       {
         "id": "StukovRobustConstitution",
-        "nameZh": "进化活力构筑",
+        "nameZh": "进化强健体质",
         "category": "Talents",
         "icon": "btn-upgrade-zerg-organiccarapace.png",
         "levels": [
@@ -1747,7 +1747,7 @@
             "cost": 300,
             "gasCost": 5,
             "time": 10,
-            "descZh": "每次施放被感染的平民时，额外生成2名被感染的平民。"
+            "descZh": "每次施放被感染的平民时，额外生产2名被感染的平民。"
           }
         ]
       },
@@ -1768,7 +1768,7 @@
       },
       {
         "id": "StukovThoracicLaunchers",
-        "nameZh": "进化的胸腔发射器",
+        "nameZh": "进化胸腔发射器",
         "category": "Talents",
         "icon": "btn-upgrade-zerg-pressurizedglands.png",
         "levels": [
@@ -1783,7 +1783,7 @@
       },
       {
         "id": "StukovLongBolt",
-        "nameZh": "进化加长炮管",
+        "nameZh": "进化长程飞弹",
         "category": "Talents",
         "icon": "btn-upgrade-zerg-abathur-devourer-corrosivespray.png",
         "levels": [
@@ -1919,7 +1919,7 @@
             "cost": 2500,
             "gasCost": 50,
             "time": 15,
-            "descZh": "使掠夺者可携带的金甲虫炮弹最大数量翻倍。"
+            "descZh": "使金甲虫可携带的圣甲虫最大数量翻倍。"
           }
         ]
       },
@@ -1934,7 +1934,7 @@
             "cost": 2500,
             "gasCost": 30,
             "time": 15,
-            "descZh": "金甲虫炮弹的爆炸伤害提高100。"
+            "descZh": "金甲虫圣甲虫的爆炸伤害提高100。"
           }
         ]
       },
@@ -2084,7 +2084,7 @@
       },
       {
         "id": "ResearchAcceleratedReload",
-        "nameZh": "研究加速超载",
+        "nameZh": "研究加速装填",
         "category": "Talents",
         "icon": "btn-upgrade-terran-magfieldaccelerator.png",
         "levels": [
@@ -2114,7 +2114,7 @@
       },
       {
         "id": "ResearchDrillingClaws",
-        "nameZh": "研究激光利爪",
+        "nameZh": "研究钻地之爪",
         "category": "Talents",
         "icon": "btn-upgrade-terran-researchdrillingclaws.png",
         "levels": [
@@ -2289,7 +2289,7 @@
       },
       {
         "id": "NovaAttackRangeUpgrade",
-        "nameZh": "升级武器范围",
+        "nameZh": "升级武器射程",
         "category": null,
         "icon": "btn-upgrade-terran-hisecautotracking.png",
         "levels": [
@@ -2349,7 +2349,7 @@
       },
       {
         "id": "NovaHyperflexBoosters",
-        "nameZh": "研究无人机助推器",
+        "nameZh": "研究超弹性助推器",
         "category": null,
         "icon": "btn-upgrade-terran-jotunboosters.png",
         "levels": [
@@ -2439,7 +2439,7 @@
       },
       {
         "id": "NovaUpgradeTinkerChassis",
-        "nameZh": "升级无人机机箱",
+        "nameZh": "升级无人机底盘",
         "category": null,
         "icon": "btn-upgrade-terran-shipplatinglevel2.png",
         "levels": [
@@ -2499,7 +2499,7 @@
       },
       {
         "id": "NovaFocusedAccumulation",
-        "nameZh": "研究重点积累",
+        "nameZh": "研究专注收集",
         "category": null,
         "icon": "btn-upgrade-terran-plasmashot.png",
         "levels": [
@@ -2508,7 +2508,7 @@
             "cost": 500,
             "gasCost": 10,
             "time": 10,
-            "descZh": "增加累积力场半径"
+            "descZh": "增加收集力场半径。"
           }
         ]
       },
@@ -2529,7 +2529,7 @@
       },
       {
         "id": "NovaMicrofilaments",
-        "nameZh": "研究治愈波纹",
+        "nameZh": "研究微丝",
         "category": null,
         "icon": "btn-upgrade-raynor-phobosclassweaponssystem.png",
         "levels": [
@@ -2628,7 +2628,7 @@
             "cost": 1000,
             "gasCost": 15,
             "time": 10,
-            "descZh": "将修复无人机的能量恢复速度倍增2倍。"
+            "descZh": "将修复无人机的能量恢复速度乘以 2 倍。"
           }
         ]
       },
@@ -2776,7 +2776,7 @@
       },
       {
         "id": "NomadTelescopicRadar",
-        "nameZh": "研究望远镜",
+        "nameZh": "研究望远镜雷达",
         "category": "Talents",
         "icon": "btn-upgrade-terran-superstimppack.png",
         "levels": [
@@ -3003,13 +3003,13 @@
             "cost": 2500,
             "gasCost": 50,
             "time": 15,
-            "descZh": "增加所有召唤单位视野"
+            "descZh": "提高所有绑定单位的视野半径。"
           }
         ]
       },
       {
         "id": "HeliosThermalLances",
-        "nameZh": "研究长热能射线枪",
+        "nameZh": "研究热能射线",
         "category": null,
         "icon": "btn-upgrade-protoss-extendedthermallance.png",
         "levels": [
@@ -3018,7 +3018,7 @@
             "cost": 3000,
             "gasCost": 50,
             "time": 15,
-            "descZh": "巨像+2射程"
+            "descZh": "使巨像的射程提高2。"
           }
         ]
       },
@@ -3033,13 +3033,13 @@
             "cost": 1500,
             "gasCost": 25,
             "time": 10,
-            "descZh": "开启海盗船干扰网"
+            "descZh": "使海盗船能够使用干扰网。"
           }
         ]
       },
       {
         "id": "HeliosWindShift",
-        "nameZh": "研究风向",
+        "nameZh": "研究风向转换",
         "category": "SpellResearch",
         "icon": "btn-ability-protoss-energize.png",
         "levels": [
@@ -3048,13 +3048,13 @@
             "cost": 2000,
             "gasCost": 30,
             "time": 15,
-            "descZh": "保护者，圣徒，海文，赫利俄斯增加移动速度。"
+            "descZh": "提高赫利俄斯、保护者、圣徒和海文的移动速度。"
           }
         ]
       },
       {
         "id": "ResearchPlasmaFilaments",
-        "nameZh": "研究等离子纤体",
+        "nameZh": "研究等离子灯丝",
         "category": "SpellResearch",
         "icon": "btn-ability-protoss-chargedblast.png",
         "levels": [
@@ -3069,7 +3069,7 @@
       },
       {
         "id": "ResearchReinforcedMaterials",
-        "nameZh": "研究增强材料",
+        "nameZh": "研究强化材料",
         "category": "SpellResearch",
         "icon": "btn-ability-protoss-doubleshieldrecharge.png",
         "levels": [
@@ -3084,7 +3084,7 @@
       },
       {
         "id": "HeliosPreserverToolkit",
-        "nameZh": "研究保护者升级包",
+        "nameZh": "研究保护者工具包",
         "category": null,
         "icon": "btn-ability-concentratedbeam.png",
         "levels": [
@@ -3093,7 +3093,7 @@
             "cost": 1000,
             "gasCost": 10,
             "time": 10,
-            "descZh": "使保护者能够建造建筑物。"
+            "descZh": "使保护者能够建造建筑。研究此升级后，保护者无需处于折跃时间状态即可建造建筑。"
           }
         ]
       },
@@ -3132,13 +3132,13 @@
             "cost": 2500,
             "gasCost": 20,
             "time": 10,
-            "descZh": "提升斯旺的烈焰贝蒂伤害15。\n\n燃烧吧，宝贝，燃烧！"
+            "descZh": "提升斯旺的热辣贝蒂伤害15。\n\n燃烧吧，宝贝，燃烧！"
           }
         ]
       },
       {
         "id": "SwannVisionGoggles",
-        "nameZh": "研究【多面视觉】",
+        "nameZh": "研究侦测护目镜",
         "category": "Talents",
         "icon": "btn-ability-protoss-hallucination-color.png",
         "levels": [
@@ -3153,7 +3153,7 @@
       },
       {
         "id": "SwannAphorixBeam",
-        "nameZh": "研究【阿弗里克斯光柱】",
+        "nameZh": "研究阿弗里克斯光柱",
         "category": "SpellResearch",
         "icon": "btn-upgrade-swann-improvedburstlaser.png",
         "levels": [
@@ -3183,7 +3183,7 @@
       },
       {
         "id": "SwannUltracharge",
-        "nameZh": "研究【超过载】",
+        "nameZh": "研究极致超充能",
         "category": null,
         "icon": "btn-upgrade-terran-enhancedmunitions.png",
         "levels": [
@@ -3192,7 +3192,7 @@
             "cost": 1500,
             "gasCost": 20,
             "time": 10,
-            "descZh": "提升斯旺的超级充能效果。"
+            "descZh": "将斯旺的超充能效果提升。"
           }
         ]
       },
@@ -3252,7 +3252,7 @@
             "cost": 3000,
             "gasCost": 50,
             "time": 10,
-            "descZh": "垃圾堆、石堆和钻石堆的建造时间除以1.3。"
+            "descZh": "使垃圾堆、石堆和钻石堆的建造时间缩短为原来的 1/1.3。"
           }
         ]
       },
@@ -3273,7 +3273,7 @@
       },
       {
         "id": "SwannTurretWeapon",
-        "nameZh": "器械装备",
+        "nameZh": "炮塔武器",
         "category": "AttackBonus",
         "icon": "btn-upgrade-terran-infantryweaponslevel1.png",
         "levels": [
@@ -3347,14 +3347,14 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加三种障碍物的生命值和护甲。\n\n叮叮叮咚！你的垃圾被强化了！现在是*垃圾+13*！"
+            "descZh": "提高垃圾堆、石堆和钻石堆的生命值和护甲。\n\n等等，这些破烂居然变……结实了？"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加三种障碍物的生命值和护甲。\n\n叮叮叮咚！你的石头被强化了！现在是*真·石头*！"
+            "descZh": "提高垃圾堆、石堆和钻石堆的生命值和护甲。\n\n石头、石头、还是石头！"
           },
           {
             "level": 3,
@@ -3853,7 +3853,7 @@
             "cost": 600,
             "gasCost": 10,
             "time": 10,
-            "descZh": "允许圣堂武士们使用冲锋以便夺回艾尔。"
+            "descZh": "使狂热者能够使用冲锋。"
           }
         ]
       },
@@ -3868,7 +3868,7 @@
             "cost": 2500,
             "gasCost": 30,
             "time": 10,
-            "descZh": "增加所有关联单位的视野半径。"
+            "descZh": "提高军队单位的视野半径。"
           }
         ]
       },
@@ -3883,13 +3883,13 @@
             "cost": 1500,
             "gasCost": 15,
             "time": 10,
-            "descZh": "为巨像的四条腿穿上超级无敌增高鞋！所以她们大概能射的比原来远两码。"
+            "descZh": "使巨像的射程提高2。"
           }
         ]
       },
       {
         "id": "SelendisResearchPlasmaFilaments",
-        "nameZh": "研究等离子纤体",
+        "nameZh": "研究等离子灯丝",
         "category": "SpellResearch",
         "icon": "btn-ability-protoss-chargedblast.png",
         "levels": [
@@ -3904,7 +3904,7 @@
       },
       {
         "id": "SelendisResearchReinforcedMaterials",
-        "nameZh": "研究强化材质",
+        "nameZh": "研究强化材料",
         "category": "SpellResearch",
         "icon": "btn-ability-protoss-doubleshieldrecharge.png",
         "levels": [
@@ -3964,7 +3964,7 @@
       },
       {
         "id": "SelendisProbeToolkit",
-        "nameZh": "研究“探鸡工具包”",
+        "nameZh": "研究探机工具包",
         "category": "SpellResearch",
         "icon": "btn-upgrade-protoss-fluxvanes.png",
         "levels": [
@@ -3973,7 +3973,7 @@
             "cost": 2000,
             "gasCost": 50,
             "time": 10,
-            "descZh": "允许探鸡在采矿后不用返回星灵枢纽就可以获得晶体矿，探鸡不再需要人口供应并且增加50人口的补给\n\n正在返回途中的探鸡将会自动停止工作，直到你下一次命令他进行采矿"
+            "descZh": "使探机采矿后无需返回星灵枢纽。探机不再占用补给，且补给上限提高50。\n\n研究完成时正在返还资源的探机将自动停止采集，直到你再次命令其采集。"
           }
         ]
       }
@@ -4062,7 +4062,7 @@
       },
       {
         "id": "MiraHydrogenBomb",
-        "nameZh": "升级为大炸弹",
+        "nameZh": "研究氢弹",
         "category": null,
         "icon": "btn-ability-terran-nuclearstrike-color.png",
         "levels": [
@@ -4206,7 +4206,7 @@
             "cost": 1500,
             "gasCost": 10,
             "time": 10,
-            "descZh": "内陆猎手的火焰喷射器伤害提高10。"
+            "descZh": "内陆猎手的地狱火喷射器伤害提高10。"
           }
         ]
       },
@@ -4242,7 +4242,7 @@
       },
       {
         "id": "MiraCalldownPerimeter",
-        "nameZh": "研究召唤范围",
+        "nameZh": "研究呼叫范围",
         "category": null,
         "icon": "btn-upgrade-terran-medivacemergencythrusters.png",
         "levels": [
@@ -4251,7 +4251,7 @@
             "cost": 3000,
             "gasCost": 30,
             "time": 10,
-            "descZh": "使米拉单位的投放范围提高5。"
+            "descZh": "使米拉单位的呼叫范围提高5。"
           }
         ]
       },
@@ -4266,7 +4266,7 @@
             "cost": 3000,
             "gasCost": 25,
             "time": 10,
-            "descZh": "将米拉所有投放单位的最大充能次数提高至100。"
+            "descZh": "将米拉所有呼叫单位的最大充能次数提高至100。"
           }
         ]
       },
@@ -4302,7 +4302,7 @@
       },
       {
         "id": "MiraSiegeBreakerSmartServos",
-        "nameZh": "研究高级变形系统",
+        "nameZh": "研究智能伺服",
         "category": "Talents",
         "icon": "btn-upgrade-terran-transformationservos.png",
         "levels": [
@@ -4632,7 +4632,7 @@
       },
       {
         "id": "ScionCelestialCore",
-        "nameZh": "研究「天空核心」",
+        "nameZh": "研究「天界核心」",
         "category": "Talents",
         "icon": "btn-ability-protoss-invulnerabilityshield.png",
         "levels": [
@@ -4662,7 +4662,7 @@
       },
       {
         "id": "ScionFluxVanes",
-        "nameZh": "研究「璇流叶片」",
+        "nameZh": "研究「旋流叶片」",
         "category": "Talents",
         "icon": "btn-upgrade-protoss-fluxvanes.png",
         "levels": [
@@ -4808,7 +4808,7 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "激光塔 对英雄单位伤害提高5%\n火箭塔 100%/50%/25% 范围伤害 半径+0.1/0.1/0.1\n震荡塔 攻击速度 -1/1.5/2%\n攻城塔 攻击次数 +0.4"
+            "descZh": "激光塔对英雄单位的伤害提高5%\n火箭塔 100%/50%/25% 溅射半径 +0.1/0.1/0.1\n震荡塔攻击间隔缩短 1%/1.5%/2%\n攻城塔攻击次数 +0.4"
           }
         ]
       },
@@ -4823,7 +4823,7 @@
             "cost": 1500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "激光塔 对英雄单位伤害提高5%\n火箭塔 100%/50%/25% 范围伤害 半径+0.1/0.1/0.1\n震荡塔 攻击速度 -1/1.5/2%\n攻城塔 攻击次数 +0.4"
+            "descZh": "激光塔对英雄单位的伤害提高5%\n火箭塔 100%/50%/25% 溅射半径 +0.1/0.1/0.1\n震荡塔攻击间隔缩短 1%/1.5%/2%\n攻城塔攻击次数 +0.4"
           }
         ]
       },
@@ -4838,7 +4838,7 @@
             "cost": 5000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "激光塔 对英雄单位伤害提高5%\n火箭塔 100%/50%/25% 范围伤害 半径+0.1/0.1/0.1\n震荡塔 攻击速度 -1/1.5/2%\n攻城塔 攻击次数 +0.4"
+            "descZh": "激光塔对英雄单位的伤害提高5%\n火箭塔 100%/50%/25% 溅射半径 +0.1/0.1/0.1\n震荡塔攻击间隔缩短 1%/1.5%/2%\n攻城塔攻击次数 +0.4"
           }
         ]
       },
@@ -4853,7 +4853,7 @@
             "cost": 15000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "激光塔 对英雄单位伤害提高5%\n火箭塔 100%/50%/25% 范围伤害 半径+0.1/0.1/0.1\n震荡塔 攻击速度 -1/1.5/2%\n攻城塔 攻击次数 +0.4"
+            "descZh": "激光塔对英雄单位的伤害提高5%\n火箭塔 100%/50%/25% 溅射半径 +0.1/0.1/0.1\n震荡塔攻击间隔缩短 1%/1.5%/2%\n攻城塔攻击次数 +0.4"
           }
         ]
       },
@@ -4868,7 +4868,7 @@
             "cost": 50000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "激光塔 对英雄单位伤害提高5%\n火箭塔 100%/50%/25% 范围伤害 半径+0.1/0.1/0.1\n震荡塔 攻击速度 -1/1.5/2%\n攻城塔 攻击次数 +0.4"
+            "descZh": "激光塔对英雄单位的伤害提高5%\n火箭塔 100%/50%/25% 溅射半径 +0.1/0.1/0.1\n震荡塔攻击间隔缩短 1%/1.5%/2%\n攻城塔攻击次数 +0.4"
           }
         ]
       },
@@ -4889,7 +4889,7 @@
       },
       {
         "id": "TechnicianTechnologyArsenalCap",
-        "nameZh": "研究技术武库上限",
+        "nameZh": "研究科技军械库上限",
         "category": null,
         "icon": "btn-unit-terran-sabotagedroneblackops.png",
         "levels": [
@@ -4898,7 +4898,7 @@
             "cost": 200,
             "gasCost": 0,
             "time": 10,
-            "descZh": "技术武库的最大数量增加1。\n\n可以购买2次。"
+            "descZh": "科技军械库的最大数量增加1。\n\n可以购买2次。"
           }
         ]
       },
@@ -5069,7 +5069,7 @@
       },
       {
         "id": "TechnicianTowerRange1",
-        "nameZh": "研究塔范围",
+        "nameZh": "研究炮塔射程",
         "category": null,
         "icon": "btn-upgrade-protoss-fenix-scoutchampionrange.png",
         "levels": [
@@ -5078,13 +5078,13 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "所有塔楼的攻击范围增加1"
+            "descZh": "所有炮塔的攻击射程提高1"
           }
         ]
       },
       {
         "id": "TechnicianTowerRange2",
-        "nameZh": "研究塔范围",
+        "nameZh": "研究炮塔射程",
         "category": null,
         "icon": "btn-upgrade-protoss-fenix-scoutchampionrange.png",
         "levels": [
@@ -5093,13 +5093,13 @@
             "cost": 1500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "所有塔楼的攻击范围增加1"
+            "descZh": "所有炮塔的攻击射程提高1"
           }
         ]
       },
       {
         "id": "TechnicianTowerRange3",
-        "nameZh": "研究塔范围",
+        "nameZh": "研究炮塔射程",
         "category": null,
         "icon": "btn-upgrade-protoss-fenix-scoutchampionrange.png",
         "levels": [
@@ -5108,13 +5108,13 @@
             "cost": 5000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "所有塔楼的攻击范围增加1"
+            "descZh": "所有炮塔的攻击射程提高1"
           }
         ]
       },
       {
         "id": "TechnicianTowerRange4",
-        "nameZh": "研究塔范围",
+        "nameZh": "研究炮塔射程",
         "category": null,
         "icon": "btn-upgrade-protoss-fenix-scoutchampionrange.png",
         "levels": [
@@ -5123,13 +5123,13 @@
             "cost": 15000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "所有塔楼的攻击范围增加1"
+            "descZh": "所有炮塔的攻击射程提高1"
           }
         ]
       },
       {
         "id": "TechnicianTowerRange5",
-        "nameZh": "研究塔范围",
+        "nameZh": "研究炮塔射程",
         "category": null,
         "icon": "btn-upgrade-protoss-fenix-scoutchampionrange.png",
         "levels": [
@@ -5138,7 +5138,7 @@
             "cost": 50000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "所有塔楼的攻击范围增加1"
+            "descZh": "所有炮塔的攻击射程提高1"
           }
         ]
       },
@@ -5219,7 +5219,7 @@
       },
       {
         "id": "TechnicianArsenalBuff1",
-        "nameZh": "研究技术武库法术",
+        "nameZh": "研究科技军械库法术",
         "category": null,
         "icon": "btn-progression-mengsk-02-expandedarsenal.png",
         "levels": [
@@ -5228,13 +5228,13 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加技术武库法术的效果。\n\n持续时间：+2.5秒\n法术效果：x150%"
+            "descZh": "提高科技军械库法术的效果。\n\n持续时间：+2.5秒\n法术效果：x150%"
           }
         ]
       },
       {
         "id": "TechnicianArsenalBuff2",
-        "nameZh": "研究技术武库法术",
+        "nameZh": "研究科技军械库法术",
         "category": null,
         "icon": "btn-progression-mengsk-02-expandedarsenal.png",
         "levels": [
@@ -5243,7 +5243,7 @@
             "cost": 1000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加技术武库法术的效果。\n\n持续时间：+2.5秒\n法术效果：x150%"
+            "descZh": "提高科技军械库法术的效果。\n\n持续时间：+2.5秒\n法术效果：x150%"
           }
         ]
       }
@@ -5312,35 +5312,35 @@
             "cost": 400,
             "gasCost": 0,
             "time": 10,
-            "descZh": "升级沃菲尔德及其单位造成的伤害。"
+            "descZh": "升级沃菲尔德、其单位以及行星要塞造成的伤害。"
           },
           {
             "level": 2,
             "cost": 750,
             "gasCost": 0,
             "time": 10,
-            "descZh": "升级沃菲尔德及其单位造成的伤害。"
+            "descZh": "升级沃菲尔德、其单位以及行星要塞造成的伤害。"
           },
           {
             "level": 3,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "升级沃菲尔德及其单位造成的伤害。"
+            "descZh": "升级沃菲尔德、其单位以及行星要塞造成的伤害。"
           },
           {
             "level": 4,
             "cost": 6500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "升级沃菲尔德及其单位造成的伤害。"
+            "descZh": "升级沃菲尔德、其单位以及行星要塞造成的伤害。"
           },
           {
             "level": 5,
             "cost": 15000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "升级沃菲尔德及其单位造成的伤害。"
+            "descZh": "升级沃菲尔德、其单位以及行星要塞造成的伤害。"
           }
         ]
       },
@@ -5434,7 +5434,7 @@
       },
       {
         "id": "WarfieldResearchConcentratedDisruptors",
-        "nameZh": "研究集中破坏者",
+        "nameZh": "研究浓缩干扰器",
         "category": null,
         "icon": "btn-upgrade-tychus-ghost-neuraldisruptor.png",
         "levels": [
@@ -5443,7 +5443,7 @@
             "cost": 2000,
             "gasCost": 20,
             "time": 15,
-            "descZh": "增加灵体干扰器技能的伤害减免：近战敌人-15%，远程敌人-15%。增加冲击位置半径2.5。"
+            "descZh": "提高灵体干扰技能的伤害减免：近战敌人-15%，远程敌人-15%。冲击位置半径提高2.5。"
           }
         ]
       },
@@ -5458,7 +5458,7 @@
             "cost": 3750,
             "gasCost": 25,
             "time": 10,
-            "descZh": "提升最大人口上限50。"
+            "descZh": "使最大补给提高50。"
           }
         ]
       },
@@ -5473,7 +5473,7 @@
             "cost": 7500,
             "gasCost": 75,
             "time": 10,
-            "descZh": "提升最大人口上限50。"
+            "descZh": "使最大补给提高50。"
           }
         ]
       }
@@ -5578,7 +5578,7 @@
       },
       {
         "id": "ChampionStrengthMastery",
-        "nameZh": "力量掌握",
+        "nameZh": "力量精通",
         "category": null,
         "icon": "btn-ability-terran-superconcussive.png",
         "levels": [
@@ -5593,7 +5593,7 @@
       },
       {
         "id": "ChampionAgilityMastery",
-        "nameZh": "敏捷掌握",
+        "nameZh": "敏捷精通",
         "category": null,
         "icon": "btn-upgrade-karax-energyregen200.png",
         "levels": [
@@ -5608,7 +5608,7 @@
       },
       {
         "id": "ChampionIntelligenceMastery",
-        "nameZh": "精通情报",
+        "nameZh": "智力精通",
         "category": null,
         "icon": "btn-ability-tychus-medic-restorativeburst.png",
         "levels": [
@@ -5623,7 +5623,7 @@
       },
       {
         "id": "ChampionAdvancedLegImplements",
-        "nameZh": "研究强健的大腿",
+        "nameZh": "研究高级腿部组件",
         "category": null,
         "icon": "btn-ability-protoss-charge-color.png",
         "levels": [
@@ -5653,7 +5653,7 @@
       },
       {
         "id": "ChampionGlidingPlane",
-        "nameZh": "研究滑翔机",
+        "nameZh": "研究灵能滑翔翼",
         "category": null,
         "icon": "btn-ability-protoss-barrier-upgraded.png",
         "levels": [
@@ -5668,7 +5668,7 @@
       },
       {
         "id": "ChampionSingularityCharge",
-        "nameZh": "研究奇点电荷",
+        "nameZh": "研究奇点充能",
         "category": null,
         "icon": "btn-ability-protoss-blinkshieldrestore.png",
         "levels": [
@@ -5683,7 +5683,7 @@
       },
       {
         "id": "ChampionXelnagaPlating",
-        "nameZh": "研究石像铠甲",
+        "nameZh": "研究萨尔那加护板",
         "category": null,
         "icon": "btn-ability-protoss-forceofwill.png",
         "levels": [
@@ -6047,7 +6047,7 @@
             "cost": 10,
             "gasCost": 3,
             "time": 0,
-            "descZh": "[等级  / 5]\n丢弃的冰元素球获得额外生命值，并嘲讽附近的非英雄敌人。现在在受伤和死亡时都会施加减速。\n\n生命值：每个冰元素球15（）  + 每个冰元素球专精50（） =\n\n每个天赋点也会增加冰元素球投放的消耗25晶体矿\n\n当你有3个冰元素球处于激活状态时，你的普通攻击现在消耗5点能量，并使目标减速 0.3秒\n\n减速：每个冰元素球1%（）  + 每个冰元素球专精2%（） ="
+            "descZh": "[等级  / 5]\n投放的冰元素球获得额外生命值，并嘲讽附近的非英雄敌人。现在在受伤和死亡时都会施加减速。\n\n生命值：每个冰元素球 15（）  + 每个冰元素球专精 50（） =\n\n每个天赋点也会增加冰元素球投放的消耗 25 晶体矿\n\n当你有 3 个冰元素球处于激活状态时，你的普通攻击现在消耗 5 点能量，并使目标减速 0.3 秒\n\n减速：每个冰元素球 1%（）  + 每个冰元素球专精 2%（） ="
           }
         ]
       },
@@ -6062,7 +6062,7 @@
             "cost": 10,
             "gasCost": 3,
             "time": 0,
-            "descZh": "[等级  / 5]\n丢弃的雷元素球现在会对其视野范围内至多 [ / 5] 个非英雄敌人施放启示。\n\n每个天赋点也会增加雷元素球投放的消耗25晶体矿\n\n拥有3个雷元素球激活时，您的普通攻击消耗3点能量并提高您的移动速度，持续 3s，可叠加5次。\n受到伤害后4秒内该效果失效。\n\n速度增益：每个雷元素球0.01（）  + 每个雷元素球专精0.02（） ="
+            "descZh": "[等级  / 5]\n投放的雷元素球现在会对其视野范围内至多 [ / 5] 个非英雄敌人施放启示。\n\n每个天赋点也会增加雷元素球投放的消耗 25 晶体矿\n\n拥有 3 个雷元素球激活时，你的普通攻击消耗 3 点能量并提高你的移动速度，持续 3 秒，可叠加 5 次。\n受到伤害后 4 秒内该效果失效。\n\n速度增益：每个雷元素球 0.01（）  + 每个雷元素球专精 0.02（） ="
           }
         ]
       },
@@ -6077,7 +6077,7 @@
             "cost": 10,
             "gasCost": 3,
             "time": 0,
-            "descZh": "[等级  / 5]\n丢弃的火元素球现在在死亡时对附近敌人施加持续伤害效果。\n总伤害：每个火元素球45 ()  + 每个火元素球专精200 () =\n\n每个天赋点也会增加火元素球投放的消耗25晶体矿\n\n当您有3个火元素球激活时，您的普通攻击消耗5点能量并有几率在目标附近生成一个火元素球。\n仅对敌人有效。\n\n几率：每个火元素球0.35% ()  + 每个火元素球专精1% () = 0\n生成元素球的资源消耗等同于火元素球投放"
+            "descZh": "[等级  / 5]\n投放的火元素球现在在死亡时对附近敌人施加持续伤害效果。\n总伤害：每个火元素球45 ()  + 每个火元素球专精200 () =\n\n每个天赋点也会增加火元素球投放的消耗25晶体矿\n\n当您有3个火元素球激活时，您的普通攻击消耗5点能量并有几率在目标附近生成一个火元素球。\n仅对敌人有效。\n\n几率：每个火元素球0.35% ()  + 每个火元素球专精1% () = 0\n生成元素球的资源消耗等同于火元素球投放"
           }
         ]
       },
@@ -6092,7 +6092,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "等级 /11\n\n每个激活的冰元素球都会为元素使提供：\n每个冰元素球等级 + 伤害减免 =\n每个冰元素球等级 + 护盾回复 =\n每个冰元素球等级 + 生命回复 =\n每个冰元素球等级 + 护甲 =\n\n冰元素球的每个等级也会强化元素使的法术，无论冰元素球是否处于激活状态\n\n霜冻领域\n减速： + 每个冰元素球（） =\n对英雄减速： + 每个冰元素球（） =\n每秒伤害：20 + 每个冰元素球 3（） =\n\n幻影\n幻影复制的冰元素球等级+1\n\n催眠\n持续时间：3 + 每个冰元素球 0.5（） = 3秒\n\n滚雪球\n生命值：150 + 每个冰元素球 50（） = 150\n伤害： + 每个冰元素球 （） = 10\n\n亡魂诅咒光环\n无敌持续时间：0.7 + 每个冰元素球 0.1（） + 每级次级效果倍率 0.3（1） = 1秒\n\n陨石术\n强化： 每个冰元素球（） ="
+            "descZh": "等级 /11\n\n每个激活的冰元素球都会为元素使提供：\n每个冰元素球等级 + 伤害减免 =\n每个冰元素球等级 + 护盾回复 =\n每个冰元素球等级 + 生命回复 =\n每个冰元素球等级 + 护甲 =\n\n冰元素球的每个等级也会强化元素使的法术，无论冰元素球是否处于激活状态\n\n霜冻领域\n减速： + 每个冰元素球（） =\n对英雄减速： + 每个冰元素球（） =\n每秒伤害：20 + 每个冰元素球 3（） =\n\n影分身\n影分身复制的冰元素球等级 +1\n\n催眠\n持续时间：3 + 每个冰元素球 0.5（） = 3秒\n\n滚雪球\n生命值：150 + 每个冰元素球 50（） = 150\n伤害： + 每个冰元素球 （） = 10\n\n亡魂诅咒光环\n无敌持续时间：0.7 + 每个冰元素球 0.1（） + 每次级效果倍增器 0.3（1） = 1秒\n\n陨石术\n强化： 每个冰元素球（） ="
           }
         ]
       },
@@ -6107,7 +6107,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "等级 /11\n\n每个激活的雷元素球都会为元素使提供：\n每个雷元素球等级 + 攻击速度 =\n每个雷元素球等级 + 移动速度 =\n\n雷元素球的每个等级也会强化元素使的法术，无论雷元素球是否处于激活状态\n\n霜冻领域\n速度： + 每个雷元素球 （） =\n\n幻影\n幻影复制的雷元素球等级+1\n\n火焰风暴\n速度：3 + 每个雷元素球 0.2（） = 3\n\n闪电风暴\n伤害： + 每个雷元素球 （） = 20\n\n亡魂诅咒光环\n额外移动速度：0.38 + 每个雷元素球 0.02（） =\n持续时间： + 每个雷元素球 （） = 秒\n\n传送标记\n施法距离：2 + 每个雷元素球 1（） ="
+            "descZh": "等级 /11\n\n每个激活的雷元素球都会为元素使提供：\n每个雷元素球等级 + 攻击速度 =\n每个雷元素球等级 + 移动速度 =\n\n雷元素球的每个等级也会强化元素使的法术，无论雷元素球是否处于激活状态\n\n霜冻领域\n速度： + 每个雷元素球 （） =\n\n影分身\n影分身复制的雷元素球等级 +1\n\n火焰风暴\n速度：3 + 每个雷元素球 0.2（） = 3\n\n闪电风暴\n伤害： + 每个雷元素球 （） = 20\n\n亡魂诅咒光环\n额外移动速度：0.38 + 每个雷元素球 0.02（） =\n持续时间： + 每个雷元素球 （） = 秒\n\n传送标记\n施法距离：2 + 每个雷元素球 1（） ="
           }
         ]
       },
@@ -6122,7 +6122,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "等级 /11\n\n每个激活的火元素球都会为元素使提供：\n每个火元素球等级 + 武器伤害 =\n\n火元素球的每个等级都会强化元素使的法术，无论火元素球是否处于激活状态\n\n火球术\n伤害： + 每个火元素球 （） = 25\n\n幻影\n幻影复制的火元素球等级+1\n\n催眠\n半径：2.8 + 每个火元素球 0.2（） =\n\n火焰风暴\n每秒伤害： + 每个火元素球 （） =\n\n传送标记\n伤害： + 每个火元素球 （） = 30\n\n流星\n每跳伤害： + 每个火元素球 （） = 10"
+            "descZh": "等级 /11\n\n每个激活的火元素球都会为元素使提供：\n每个火元素球等级 + 武器伤害 =\n\n火元素球的每个等级都会强化元素使的法术，无论火元素球是否处于激活状态\n\n火球术\n伤害： + 每个火元素球 （） = 25\n\n影分身\n影分身复制的火元素球等级 +1\n\n催眠\n半径：2.8 + 每个火元素球 0.2（） =\n\n火焰风暴\n每秒伤害： + 每个火元素球 （） =\n\n传送标记\n伤害： + 每个火元素球 （） = 30\n\n陨石术\n每跳伤害： + 每个火元素球 （） = 10"
           }
         ]
       },
@@ -6137,7 +6137,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "等级 /11\n\n每个激活的冰元素球都会为元素使提供：\n每个冰元素球等级 + 伤害减免 =\n每个冰元素球等级 + 护盾回复 =\n每个冰元素球等级 + 生命回复 =\n每个冰元素球等级 + 护甲 =\n\n冰元素球的每个等级也会强化元素使的法术，无论冰元素球是否处于激活状态\n\n霜冻领域\n减速： + 每个冰元素球（） =\n对英雄减速： + 每个冰元素球（） =\n每秒伤害：20 + 每个冰元素球 3（） =\n\n幻影\n幻影复制的冰元素球等级+1\n\n催眠\n持续时间：3 + 每个冰元素球 0.5（） = 3秒\n\n滚雪球\n生命值：150 + 每个冰元素球 50（） = 150\n伤害： + 每个冰元素球 （） = 10\n\n亡魂诅咒光环\n无敌持续时间：0.7 + 每个冰元素球 0.1（） + 每级次级效果倍率 0.3（1） = 1秒\n\n陨石术\n强化： 每个冰元素球（） ="
+            "descZh": "等级 /11\n\n每个激活的冰元素球都会为元素使提供：\n每个冰元素球等级 + 伤害减免 =\n每个冰元素球等级 + 护盾回复 =\n每个冰元素球等级 + 生命回复 =\n每个冰元素球等级 + 护甲 =\n\n冰元素球的每个等级也会强化元素使的法术，无论冰元素球是否处于激活状态\n\n霜冻领域\n减速： + 每个冰元素球（） =\n对英雄减速： + 每个冰元素球（） =\n每秒伤害：20 + 每个冰元素球 3（） =\n\n影分身\n影分身复制的冰元素球等级 +1\n\n催眠\n持续时间：3 + 每个冰元素球 0.5（） = 3秒\n\n滚雪球\n生命值：150 + 每个冰元素球 50（） = 150\n伤害： + 每个冰元素球 （） = 10\n\n亡魂诅咒光环\n无敌持续时间：0.7 + 每个冰元素球 0.1（） + 每次级效果倍增器 0.3（1） = 1秒\n\n陨石术\n强化： 每个冰元素球（） ="
           }
         ]
       },
@@ -6152,7 +6152,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "等级 /11\n\n每个激活的雷元素球都会为元素使提供：\n每个雷元素球等级 + 攻击速度 =\n每个雷元素球等级 + 移动速度 =\n\n雷元素球的每个等级也会强化元素使的法术，无论雷元素球是否处于激活状态\n\n霜冻领域\n速度： + 每个雷元素球 （） =\n\n幻影\n幻影复制的雷元素球等级+1\n\n火焰风暴\n速度：3 + 每个雷元素球 0.2（） = 3\n\n闪电风暴\n伤害： + 每个雷元素球 （） = 20\n\n亡魂诅咒光环\n额外移动速度：0.38 + 每个雷元素球 0.02（） =\n持续时间： + 每个雷元素球 （） = 秒\n\n传送标记\n施法距离：2 + 每个雷元素球 1（） ="
+            "descZh": "等级 /11\n\n每个激活的雷元素球都会为元素使提供：\n每个雷元素球等级 + 攻击速度 =\n每个雷元素球等级 + 移动速度 =\n\n雷元素球的每个等级也会强化元素使的法术，无论雷元素球是否处于激活状态\n\n霜冻领域\n速度： + 每个雷元素球 （） =\n\n影分身\n影分身复制的雷元素球等级 +1\n\n火焰风暴\n速度：3 + 每个雷元素球 0.2（） = 3\n\n闪电风暴\n伤害： + 每个雷元素球 （） = 20\n\n亡魂诅咒光环\n额外移动速度：0.38 + 每个雷元素球 0.02（） =\n持续时间： + 每个雷元素球 （） = 秒\n\n传送标记\n施法距离：2 + 每个雷元素球 1（） ="
           }
         ]
       },
@@ -6167,7 +6167,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "等级 /11\n\n每个激活的火元素球都会为元素使提供：\n每个火元素球等级 + 武器伤害 =\n\n火元素球的每个等级都会强化元素使的法术，无论火元素球是否处于激活状态\n\n火球术\n伤害： + 每个火元素球 （） = 25\n\n幻影\n幻影复制的火元素球等级+1\n\n催眠\n半径：2.8 + 每个火元素球 0.2（） =\n\n火焰风暴\n每秒伤害： + 每个火元素球 （） =\n\n传送标记\n伤害： + 每个火元素球 （） = 30\n\n流星\n每跳伤害： + 每个火元素球 （） = 10"
+            "descZh": "等级 /11\n\n每个激活的火元素球都会为元素使提供：\n每个火元素球等级 + 武器伤害 =\n\n火元素球的每个等级都会强化元素使的法术，无论火元素球是否处于激活状态\n\n火球术\n伤害： + 每个火元素球 （） = 25\n\n影分身\n影分身复制的火元素球等级 +1\n\n催眠\n半径：2.8 + 每个火元素球 0.2（） =\n\n火焰风暴\n每秒伤害： + 每个火元素球 （） =\n\n传送标记\n伤害： + 每个火元素球 （） = 30\n\n陨石术\n每跳伤害： + 每个火元素球 （） = 10"
           }
         ]
       },
@@ -6272,7 +6272,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级 / 5]\n\n使用普通攻击对敌方单位造成伤害或者击杀 将在持续2秒内获得他的视野。 (当前 s)"
+            "descZh": "[等级 / 5]\n\n使用普通攻击对敌方单位造成伤害或击杀将在持续 2 秒内获得其视野。（当前  秒）"
           }
         ]
       },
@@ -6317,7 +6317,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级  / 5]\n丢弃的火元素球现在在死亡时对附近敌人施加持续伤害效果。\n总伤害：每个火元素球45 ()  + 每个火元素球专精200 () =\n\n每个天赋点也会增加火元素球投放的消耗25晶体矿\n\n当您有3个火元素球激活时，您的普通攻击消耗5点能量并有几率在目标附近生成一个火元素球。\n仅对敌人有效。\n\n几率：每个火元素球0.35% ()  + 每个火元素球专精1% () = 0\n生成元素球的资源消耗等同于火元素球投放"
+            "descZh": "[等级  / 5]\n投放的火元素球现在在死亡时对附近敌人施加持续伤害效果。\n总伤害：每个火元素球45 ()  + 每个火元素球专精200 () =\n\n每个天赋点也会增加火元素球投放的消耗25晶体矿\n\n当您有3个火元素球激活时，您的普通攻击消耗5点能量并有几率在目标附近生成一个火元素球。\n仅对敌人有效。\n\n几率：每个火元素球0.35% ()  + 每个火元素球专精1% () = 0\n生成元素球的资源消耗等同于火元素球投放"
           }
         ]
       },
@@ -6332,7 +6332,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级  / 5]\n丢弃的雷元素球现在会对其视野范围内至多 [ / 5] 个非英雄敌人施放启示。\n\n每个天赋点也会增加雷元素球投放的消耗25晶体矿\n\n拥有3个雷元素球激活时，您的普通攻击消耗3点能量并提高您的移动速度，持续 3s，可叠加5次。\n受到伤害后4秒内该效果失效。\n\n速度增益：每个雷元素球0.01（）  + 每个雷元素球专精0.02（） ="
+            "descZh": "[等级  / 5]\n投放的雷元素球现在会对其视野范围内至多 [ / 5] 个非英雄敌人施放启示。\n\n每个天赋点也会增加雷元素球投放的消耗 25 晶体矿\n\n拥有 3 个雷元素球激活时，你的普通攻击消耗 3 点能量并提高你的移动速度，持续 3 秒，可叠加 5 次。\n受到伤害后 4 秒内该效果失效。\n\n速度增益：每个雷元素球 0.01（）  + 每个雷元素球专精 0.02（） ="
           }
         ]
       },
@@ -6347,7 +6347,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级  / 5]\n丢弃的冰元素球获得额外生命值，并嘲讽附近的非英雄敌人。现在在受伤和死亡时都会施加减速。\n\n生命值：每个冰元素球15（）  + 每个冰元素球专精50（） =\n\n每个天赋点也会增加冰元素球投放的消耗25晶体矿\n\n当你有3个冰元素球处于激活状态时，你的普通攻击现在消耗5点能量，并使目标减速 0.3秒\n\n减速：每个冰元素球1%（）  + 每个冰元素球专精2%（） ="
+            "descZh": "[等级  / 5]\n投放的冰元素球获得额外生命值，并嘲讽附近的非英雄敌人。现在在受伤和死亡时都会施加减速。\n\n生命值：每个冰元素球 15（）  + 每个冰元素球专精 50（） =\n\n每个天赋点也会增加冰元素球投放的消耗 25 晶体矿\n\n当你有 3 个冰元素球处于激活状态时，你的普通攻击现在消耗 5 点能量，并使目标减速 0.3 秒\n\n减速：每个冰元素球 1%（）  + 每个冰元素球专精 2%（） ="
           }
         ]
       },
@@ -6362,7 +6362,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级 / 5]\n\n增加你技能给予的视野半径2。（当前 ）\n\n“原地防御”现在允许你静止不动。\n\n在一段时间“原地防御”后你获得高地视野，并且每2s增加1点视野范围，最多+10。\n等待时间 = 12s - 2s *该技能等级 =12s"
+            "descZh": "[等级  / 5]\n\n使技能提供的视野半径提高 2。（当前 ）\n\n“原地防御”现在允许你保持静止。\n\n在原地防御一段时间后你会获得高地视野，并且每 2 秒增加 1 点视野范围，最多 +10。\n等待时间 = 12 秒 - 2 秒 * 该技能等级 = 12 秒"
           }
         ]
       },
@@ -6392,7 +6392,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级  / 5]\n\n降低1点倍增器升级的瓦斯消耗 (当前  瓦斯)"
+            "descZh": "[等级  / 5]\n\n使提升和降低倍增器的瓦斯消耗均减少 1 点 （当前  瓦斯）"
           }
         ]
       },
@@ -6422,7 +6422,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级  / 5]\n\n施放以雷为主的法术后，你会获得风暴光环，移动速度提高 0.5，持续时间 +0.5 秒 (当前 s)\n\n当你的以雷为主的法术结束后，你获得 +30% 移动速度加成。持续时间 +0.5 秒 (当前 s)"
+            "descZh": "[等级  / 5]\n\n施放以雷为主的法术后，你会获得风暴光环，移动速度提高 0.5，持续时间 +0.5 秒 （当前  秒）\n\n当你的以雷为主的法术结束后，你获得 +30% 移动速度加成。持续时间 +0.5 秒 （当前  秒）"
           }
         ]
       },
@@ -6437,7 +6437,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级  / 5]\n\n使用火系为主的法术会使你获得献祭光环，在2范围内每秒造成+20点伤害，持续3秒。（当前  dps）\n\n被你的火系法术或天赋击杀的单位会爆炸2次，每次间隔1秒，在小范围内造成+10点伤害（当前  dmg）"
+            "descZh": "[等级  / 5]\n\n施放以火为主的法术会使你获得献祭光环，在 2 范围内每秒造成 +20 点伤害，持续 3 秒。（当前每秒伤害  点）\n\n被你的火系法术或天赋击杀的单位会爆炸 2 次，每次间隔 1 秒，在小范围内造成 +10 点伤害（当前每次  点伤害）"
           }
         ]
       },
@@ -6452,7 +6452,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "[等级  / 5]\n\n丢弃的元素球现在基于元素球专精天赋为附近单位提供额外效果：\n\n冰元素球：每个冰元素球专精1点护甲 () =\n雷元素球：每个雷元素球专精0.1移动速度 () =\n火元素球：每个火元素球专精5%额外伤害 () =\n\n光环半径：2 + 天赋等级 =\n\n当所有元素球都是同一种类时，普通攻击现在提供额外效果：\n冰元素球：每等级0.05秒减速持续时间 () =\n雷元素球：每等级0.5秒速度增益持续时间 () =\n火元素球：每等级0.5%额外几率 () ="
+            "descZh": "[等级  / 5]\n\n投放的元素球现在基于元素球专精天赋为附近单位提供额外效果：\n\n冰元素球：每个冰元素球专精1点护甲 () =\n雷元素球：每个雷元素球专精0.1移动速度 () =\n火元素球：每个火元素球专精5%额外伤害 () =\n\n光环半径：2 + 天赋等级 =\n\n当所有元素球都是同一种类时，普通攻击现在提供额外效果：\n冰元素球：每等级0.05秒减速持续时间 () =\n雷元素球：每等级0.5秒速度增益持续时间 () =\n火元素球：每等级0.5%额外几率 () ="
           }
         ]
       },
@@ -6488,7 +6488,7 @@
       },
       {
         "id": "DropNextOrb",
-        "nameZh": "放下下一个元素球",
+        "nameZh": "投放下一个元素球",
         "category": null,
         "icon": "btn-ability-zeratul-topbar-directlegions.png",
         "levels": [
@@ -6684,7 +6684,7 @@
             "cost": 1250,
             "gasCost": 15,
             "time": 10,
-            "descZh": "在防御模式下， 增加解放者的射程4."
+            "descZh": "在防卫模式下，使解放者的射程提高 4。"
           }
         ]
       },
@@ -6699,7 +6699,7 @@
             "cost": 1000,
             "gasCost": 10,
             "time": 10,
-            "descZh": "增加女妖的射程2."
+            "descZh": "使女妖的射程提高 2。"
           }
         ]
       },
@@ -6714,7 +6714,7 @@
             "cost": 2500,
             "gasCost": 30,
             "time": 10,
-            "descZh": "增加大天使的攻击距离 2."
+            "descZh": "使大天使的攻击射程提高 2。"
           }
         ]
       },
@@ -7012,7 +7012,7 @@
       },
       {
         "id": "AlarakConvergedConduit",
-        "nameZh": "研究融合管道",
+        "nameZh": "研究聚能传导",
         "category": null,
         "icon": "btn-upgrade-protoss-researchbosoniccore.png",
         "levels": [
@@ -7141,7 +7141,7 @@
             "cost": 0,
             "gasCost": 200,
             "time": 10,
-            "descZh": "高阶领主之怒的持续时间提高至18s。总技能伤害提高+25%。"
+            "descZh": "高阶领主之怒的持续时间提高至18秒。总技能伤害提高+25%。"
           }
         ]
       },
@@ -7421,7 +7421,7 @@
             "cost": 500,
             "gasCost": 5,
             "time": 15,
-            "descZh": "使战斗平台和研究所能够生产贰阶单位。"
+            "descZh": "使战斗平台和学术研究所能够直接生产贰阶单位"
           }
         ]
       },
@@ -7436,7 +7436,7 @@
             "cost": 1000,
             "gasCost": 10,
             "time": 15,
-            "descZh": "使战斗平台和研究所能够生产叁阶单位。"
+            "descZh": "使战斗平台和学术研究所能够直接生产叁阶单位"
           }
         ]
       },
@@ -7811,7 +7811,7 @@
             "cost": 10,
             "gasCost": 5,
             "time": 15,
-            "descZh": "减少你从建筑中训练单位所需的时间 1s。"
+            "descZh": "使你的单位训练时间和建筑建造时间缩短1秒。"
           }
         ]
       },
@@ -7826,7 +7826,7 @@
             "cost": 200,
             "gasCost": 10,
             "time": 15,
-            "descZh": "减少你从建筑中训练单位所需的时间 1s。"
+            "descZh": "使你的单位训练时间和建筑建造时间缩短1秒。"
           }
         ]
       },
@@ -7841,7 +7841,7 @@
             "cost": 300,
             "gasCost": 15,
             "time": 15,
-            "descZh": "减少你从建筑中训练单位所需的时间 1s。"
+            "descZh": "使你的单位训练时间和建筑建造时间缩短1秒。"
           }
         ]
       },
@@ -7856,7 +7856,7 @@
             "cost": 400,
             "gasCost": 20,
             "time": 15,
-            "descZh": "减少你从建筑中训练单位所需的时间 1s。"
+            "descZh": "使你的单位训练时间和建筑建造时间缩短1秒。"
           }
         ]
       }
@@ -7910,21 +7910,21 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加亚顿自己和亚顿的单位的生命和护盾值。"
+            "descZh": "提升亚顿及其单位的生命值和护盾。"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加亚顿自己和亚顿的单位的生命和护盾值。"
+            "descZh": "提升亚顿及其单位的生命值和护盾。"
           },
           {
             "level": 3,
             "cost": 10000,
             "gasCost": 0,
             "time": 20,
-            "descZh": "增加亚顿自己和亚顿的单位的生命和护盾值。"
+            "descZh": "提升亚顿及其单位的生命值和护盾。"
           }
         ]
       },
@@ -7969,7 +7969,7 @@
             "cost": 1000,
             "gasCost": 15,
             "time": 15,
-            "descZh": "增加萨尔那加执行者的攻击范围5点。"
+            "descZh": "使萨尔那加执行者的射程提高5。"
           }
         ]
       },
@@ -8044,7 +8044,7 @@
             "cost": 5000,
             "gasCost": 50,
             "time": 10,
-            "descZh": "研究击退和萨尔那加执行者的对空锁定能力"
+            "descZh": "为萨尔那加执行者研究击退效果并使其能够攻击空中目标。"
           }
         ]
       },
@@ -8083,7 +8083,7 @@
             "cost": 1000,
             "gasCost": 15,
             "time": 10,
-            "descZh": "你的蹦迪灯球获得“整场演出”技能 (等级 1)。"
+            "descZh": "你的蹦迪灯球获得“演出一员”（等级1）。"
           }
         ]
       },
@@ -8248,7 +8248,7 @@
             "cost": 300,
             "gasCost": 5,
             "time": 10,
-            "descZh": "允许调停者使用“渐入”。"
+            "descZh": "允许调停者使用“隐匿融入”。"
           }
         ]
       },
@@ -8263,7 +8263,7 @@
             "cost": 3000,
             "gasCost": 50,
             "time": 10,
-            "descZh": "受到\"演出的一部分\"影响的单位获得5点额外视野范围"
+            "descZh": "受到“演出一员”影响的单位获得5点额外视野范围"
           }
         ]
       },
@@ -8308,7 +8308,7 @@
     "upgrades": [
       {
         "id": "RattlesnakeHammerMunitions",
-        "nameZh": "购买重锤军械",
+        "nameZh": "购买重锤弹药",
         "category": "Talents",
         "icon": "btn-upgrade-tychus-marauder-hammermunitions.png",
         "levels": [
@@ -8317,7 +8317,7 @@
             "cost": 2500,
             "gasCost": 30,
             "time": 5,
-            "descZh": "解锁重锤子弹能力。"
+            "descZh": "解锁重锤弹药技能。"
           }
         ]
       },
@@ -8332,7 +8332,7 @@
             "cost": 1500,
             "gasCost": 10,
             "time": 5,
-            "descZh": "增加响尾蛇的恢复器的治疗效果100%."
+            "descZh": "使响尾蛇的恢复器的治疗效率提高 100%。"
           }
         ]
       },
@@ -8398,7 +8398,7 @@
       },
       {
         "id": "RattlesnakeArmor3",
-        "nameZh": "升级至护甲",
+        "nameZh": "升级护甲",
         "category": null,
         "icon": "btn-ability-hornerhan-mechbioarmorupgrades-c.png",
         "levels": [
@@ -8407,7 +8407,7 @@
             "cost": 10000,
             "gasCost": 0,
             "time": 5,
-            "descZh": "凯文的最强护甲。"
+            "descZh": "进一步全面提升凯文的护甲。"
           }
         ]
       },
@@ -8452,7 +8452,7 @@
             "cost": 10000,
             "gasCost": 0,
             "time": 5,
-            "descZh": "凯文的最强武器。"
+            "descZh": "进一步全面提升凯文造成的伤害。"
           }
         ]
       },
@@ -8488,7 +8488,7 @@
       },
       {
         "id": "RattlesnakeArmor4",
-        "nameZh": "升级护甲 4",
+        "nameZh": "升级护甲",
         "category": null,
         "icon": "btn-ability-hornerhan-mechbioarmorupgrades-c.png",
         "levels": [
@@ -8497,13 +8497,13 @@
             "cost": 25000,
             "gasCost": 0,
             "time": 5,
-            "descZh": "最大化凯文的护甲。"
+            "descZh": "大幅提升凯文的护甲（4 级）。"
           }
         ]
       },
       {
         "id": "RattlesnakeAttack4",
-        "nameZh": "升级武器 4",
+        "nameZh": "升级武器",
         "category": null,
         "icon": "btn-ability-hornerhan-mechbioweaponupgrades-c.png",
         "levels": [
@@ -8512,7 +8512,7 @@
             "cost": 25000,
             "gasCost": 0,
             "time": 5,
-            "descZh": "最大化凯文的伤害。"
+            "descZh": "大幅提升凯文的伤害（4 级）。"
           }
         ]
       },
@@ -8557,7 +8557,7 @@
             "cost": 500,
             "gasCost": 10,
             "time": 5,
-            "descZh": "重装的子弹从4颗增加到8颗。\n同时增加子弹地狱和隐秘储藏的持续时间至10。"
+            "descZh": "需要装弹的射击次数从 4 次增加到 8 次。\n同时将重锤弹药和秘密储藏兴奋剂的持续时间提高至 10 秒。"
           }
         ]
       },
@@ -8587,7 +8587,7 @@
             "cost": 75000,
             "gasCost": 0,
             "time": 5,
-            "descZh": "最大化凯文的护甲。"
+            "descZh": "将凯文的护甲提升至最高等级。"
           }
         ]
       },
@@ -8602,7 +8602,7 @@
             "cost": 75000,
             "gasCost": 0,
             "time": 5,
-            "descZh": "最大化凯文的伤害。"
+            "descZh": "将凯文的伤害提升至最高等级。"
           }
         ]
       },
@@ -8761,7 +8761,7 @@
             "cost": 500,
             "gasCost": 5,
             "time": 15,
-            "descZh": "升级灯泡的视野，提供更大的视野范围和侦测范围。"
+            "descZh": "升级灯球的视野照明弹，提供更大的视野和侦测范围。"
           }
         ]
       },
@@ -8827,7 +8827,7 @@
       },
       {
         "id": "MarauderMineSpeed",
-        "nameZh": "掠夺雷速度",
+        "nameZh": "掠夺者地雷速度",
         "category": null,
         "icon": "btn-ability-hornerhan-widowmine-attackrange.png",
         "levels": [
@@ -8881,7 +8881,7 @@
             "cost": 800,
             "gasCost": 8,
             "time": 15,
-            "descZh": "给恶蝠每个武器周期额外攻击一次并获得10%攻击生命偷取。"
+            "descZh": "使重锤恶蝠每次武器攻击周期额外攻击一次，并获得10%攻击吸血。"
           }
         ]
       },
@@ -8902,7 +8902,7 @@
       },
       {
         "id": "SgtHammerThorsonShieldSvalinn",
-        "nameZh": "斯梵林之盾-Ασπίδα Σβάλιν",
+        "nameZh": "斯梵林之盾",
         "category": null,
         "icon": "btn-upgrade-terran-nova-personaldefensivematrix.png",
         "levels": [
@@ -8911,13 +8911,13 @@
             "cost": 5000,
             "gasCost": 50,
             "time": 15,
-            "descZh": "解锁 斯梵林之盾-Ασπίδα Σβάλιν, 在15 秒内可以保护雷神，增加  护盾， 护盾护甲"
+            "descZh": "解锁斯梵林之盾，在15 秒内为雷神提供  点护盾，拥有 点护盾护甲。"
           }
         ]
       },
       {
         "id": "HammerVikingRange",
-        "nameZh": "黑锤维京范围",
+        "nameZh": "重锤维京射程",
         "category": null,
         "icon": "btn-upgrade-raynor-phobosclassweaponssystem.png",
         "levels": [
@@ -8926,13 +8926,13 @@
             "cost": 300,
             "gasCost": 3,
             "time": 15,
-            "descZh": "增加重锤维京战机地面武器的的射程1。"
+            "descZh": "使重锤维京地面武器的射程提高1。"
           }
         ]
       },
       {
         "id": "HammerVikingSonarSystem",
-        "nameZh": "黑锤维京声纳系统",
+        "nameZh": "重锤维京声纳系统",
         "category": null,
         "icon": "btn-ability-hornerhan-raven-radar.png",
         "levels": [
@@ -8962,7 +8962,7 @@
       },
       {
         "id": "TankRange",
-        "nameZh": "坦克范围",
+        "nameZh": "坦克射程",
         "category": null,
         "icon": "btn-upgrade-mengsk-engineeringbay-improvedartilleryrange.png",
         "levels": [
@@ -9031,7 +9031,7 @@
             "cost": 1000,
             "gasCost": 0,
             "time": 2,
-            "descZh": "提升锤击坦克冲锋速度增益1。"
+            "descZh": "使重锤坦克冲锋的移动速度加成提高1。"
           }
         ]
       }
@@ -9056,35 +9056,35 @@
             "cost": 550,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋比！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋比！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋伊小跟班！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 2,
             "cost": 1100,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋比！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋比！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋伊小跟班！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 3,
             "cost": 2250,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋比！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋比！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋伊小跟班！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 4,
             "cost": 5400,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋比！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋比！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋伊小跟班！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 5,
             "cost": 16650,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋比！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋比！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊和秋伊小跟班的攻击伤害提高10点，小气鬼伤害提高30点。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，使秋伊的秋伊小跟班攻击伤害提高1，使小气鬼和抱脸跳伤害提高25，并使去吧秋伊小跟班！的最低花费提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           }
         ]
       },
@@ -9099,35 +9099,35 @@
             "cost": 550,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋比！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 2,
             "cost": 1100,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋比！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 3,
             "cost": 2250,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋比！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 4,
             "cost": 5400,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋比！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           },
           {
             "level": 5,
             "cost": 16650,
             "gasCost": 0,
             "time": 10,
-            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋比！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
+            "descZh": "秋伊生命值提高35%，秋伊小跟班生命值提高25%，护甲提高3/2，每秒生命回复提高2/1。\n每级使去吧秋伊小跟班！的晶体矿消耗提高5，最低花费提高1，并使秋伊的秋伊小跟班攻击的晶体矿消耗提高1。\n秋伊小跟班赏金获得2点经验值和0.15瓦斯。"
           }
         ]
       },
@@ -9142,41 +9142,41 @@
             "cost": 400,
             "gasCost": 3,
             "time": 10,
-            "descZh": "第1、3、5级使“去吧秋比！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋比！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
+            "descZh": "第1、3、5级使“去吧秋伊小跟班！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋伊小跟班！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊小跟班妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
           },
           {
             "level": 2,
             "cost": 800,
             "gasCost": 5,
             "time": 10,
-            "descZh": "第1、3、5级使“去吧秋比！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋比！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
+            "descZh": "第1、3、5级使“去吧秋伊小跟班！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋伊小跟班！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊小跟班妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
           },
           {
             "level": 3,
             "cost": 1600,
             "gasCost": 10,
             "time": 10,
-            "descZh": "第1、3、5级使“去吧秋比！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋比！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
+            "descZh": "第1、3、5级使“去吧秋伊小跟班！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋伊小跟班！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊小跟班妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
           },
           {
             "level": 4,
             "cost": 3000,
             "gasCost": 15,
             "time": 10,
-            "descZh": "第1、3、5级使“去吧秋比！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋比！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
+            "descZh": "第1、3、5级使“去吧秋伊小跟班！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋伊小跟班！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊小跟班妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
           },
           {
             "level": 5,
             "cost": 5000,
             "gasCost": 20,
             "time": 10,
-            "descZh": "第1、3、5级使“去吧秋比！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋比！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
+            "descZh": "第1、3、5级使“去吧秋伊小跟班！”的最大充能次数+1。第2、4级使其增加2次，并使每次施放最多投出的秋伊小跟班数量+1，最高可达8次充能、每次施放3只秋伊小跟班。\n每个等级使充能时间缩短0.1秒，使“去吧秋伊小跟班！”每只秋伊小跟班的矿物消耗增加5，最低消耗增加1。\n秋伊小跟班妈妈的“生产秋伊小跟班”在第2、4级时最大充能次数+1，最高可达3次；每个等级使充能速度加快0.5秒，最低降至5秒。"
           }
         ]
       },
       {
         "id": "ChewbieGoDiscount",
-        "nameZh": "去吧秋比折扣",
+        "nameZh": "去吧秋伊小跟班折扣",
         "category": null,
         "icon": "btn-upgrade-terran-hisecautotracking.png",
         "levels": [
@@ -9185,70 +9185,70 @@
             "cost": 300,
             "gasCost": 15,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 2,
             "cost": 300,
             "gasCost": 30,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 3,
             "cost": 300,
             "gasCost": 45,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 4,
             "cost": 300,
             "gasCost": 60,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 5,
             "cost": 300,
             "gasCost": 75,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 6,
             "cost": 300,
             "gasCost": 90,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 7,
             "cost": 300,
             "gasCost": 105,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 8,
             "cost": 300,
             "gasCost": 120,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 9,
             "cost": 300,
             "gasCost": 135,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           },
           {
             "level": 10,
             "cost": 300,
             "gasCost": 150,
             "time": 10,
-            "descZh": "减少去吧秋比！的晶体矿消耗3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
+            "descZh": "使去吧秋伊小跟班！的晶体矿消耗降低3点。\n最低花费：10，每研究一级攻击、防御或储备则提高1。超出的减免会被储存，用于抵消之后的花费提高。\n不会降低秋伊的秋伊小跟班攻击花费。"
           }
         ]
       },
@@ -9330,7 +9330,7 @@
             "cost": 3000,
             "gasCost": 20,
             "time": 10,
-            "descZh": "使去吧秋比！、秋伊的秋伊小跟班攻击和秋伊小跟班投掷者的射程提高2。"
+            "descZh": "使去吧秋伊小跟班！、秋伊的秋伊小跟班攻击和秋伊小跟班投掷者的射程提高2。"
           }
         ]
       },
@@ -9561,21 +9561,21 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加所有艾尔文单位造成的伤害。包括诅咒和爆炸。"
+            "descZh": "提升所有艾尔文单位的武器及伤害，同时提高诅咒和爆破的伤害。"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加所有艾尔文单位造成的伤害。包括诅咒和爆炸。"
+            "descZh": "提升所有艾尔文单位的武器及伤害，同时提高诅咒和爆破的伤害。"
           },
           {
             "level": 3,
             "cost": 10000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加所有艾尔文单位造成的伤害。包括诅咒和爆炸。"
+            "descZh": "提升所有艾尔文单位的武器及伤害，同时提高诅咒和爆破的伤害。"
           }
         ]
       },
@@ -9590,21 +9590,21 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加艾尔文单位的生命值，护盾和护甲。"
+            "descZh": "提升所有艾尔文单位及火花的护甲、生命值和护盾。"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加艾尔文单位的生命值，护盾和护甲。"
+            "descZh": "提升所有艾尔文单位及火花的护甲、生命值和护盾。"
           },
           {
             "level": 3,
             "cost": 10000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "增加艾尔文单位的生命值，护盾和护甲。"
+            "descZh": "提升所有艾尔文单位及火花的护甲、生命值和护盾。"
           }
         ]
       },
@@ -9664,13 +9664,13 @@
             "cost": 1500,
             "gasCost": 15,
             "time": 10,
-            "descZh": "增加灵魂之虫的攻击速度并减少重载时间。灵魂之虫的攻击速度和重载速度增加33%。"
+            "descZh": "提升灵魂之虫的攻击速度并缩短装填时间。灵魂之虫的攻击和装填速度提高33%。"
           }
         ]
       },
       {
         "id": "AewynResearchImperialChassis",
-        "nameZh": "研究皇权底盘",
+        "nameZh": "研究帝国底盘",
         "category": null,
         "icon": "btn-ability-protoss-stasistrap.png",
         "levels": [
@@ -9700,7 +9700,7 @@
       },
       {
         "id": "AewynResearchFleetingEnergy",
-        "nameZh": "研究脱离能量",
+        "nameZh": "研究瞬逝能量",
         "category": null,
         "icon": "btn-ability-protoss-shadowblade.png",
         "levels": [
@@ -9859,7 +9859,7 @@
       },
       {
         "id": "CritterLordPteragantuaStun",
-        "nameZh": "研究翼手龙猛击",
+        "nameZh": "研究翼手龙击晕",
         "category": null,
         "icon": "btn-upgrade-terran-nova-hellfiremissiles.png",
         "levels": [
@@ -9868,7 +9868,7 @@
             "cost": 3500,
             "gasCost": 20,
             "time": 15,
-            "descZh": "允许翼手龙攻击并且击晕非英雄非巨型单位。"
+            "descZh": "允许翼手龙击晕非英雄且非巨型单位。"
           }
         ]
       },
@@ -9927,21 +9927,21 @@
             "cost": 2500,
             "gasCost": 0,
             "time": 15,
-            "descZh": "升级小动物主宰单位的生命值。"
+            "descZh": "提高小动物主宰单位及小动物主宰自身的生命值。"
           },
           {
             "level": 2,
             "cost": 10000,
             "gasCost": 0,
             "time": 20,
-            "descZh": "升级小动物主宰单位的生命值。"
+            "descZh": "提高小动物主宰单位及小动物主宰自身的生命值。"
           },
           {
             "level": 3,
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "升级小动物主宰单位的生命值。"
+            "descZh": "提高小动物主宰单位及小动物主宰自身的生命值。"
           }
         ]
       },
@@ -10038,7 +10038,7 @@
             "cost": 1000,
             "gasCost": 15,
             "time": 10,
-            "descZh": "增加闪光弹、爆发和火花的激活范围"
+            "descZh": "增加照明弹、爆破点和火花的激活范围。"
           }
         ]
       },
@@ -10059,7 +10059,7 @@
       },
       {
         "id": "NightingaleFluxVanes",
-        "nameZh": "研究通量叶片",
+        "nameZh": "研究旋流叶片",
         "category": null,
         "icon": "btn-upgrade-protoss-fluxvanes.png",
         "levels": [
@@ -10083,13 +10083,13 @@
             "cost": 1500,
             "gasCost": 20,
             "time": 10,
-            "descZh": "延长闪光和火花效果在自身和南丁格尔身上的持续时间50%。不会减少闪光或火花激活的冷却时间。"
+            "descZh": "使照明弹和火花效果在自身及南丁格尔身上的持续时间延长 50%。不会缩短照明弹或火花激活的冷却时间。"
           }
         ]
       },
       {
         "id": "NightingaleExtraFlare",
-        "nameZh": "研究额外闪光",
+        "nameZh": "研究额外照明弹",
         "category": null,
         "icon": "btn-upgrade-karax-turretattackspeed.png",
         "levels": [
@@ -10098,7 +10098,7 @@
             "cost": 2000,
             "gasCost": 25,
             "time": 10,
-            "descZh": "使闪光及其对南丁格尔的视野提升效果提高 50%。\n同时使闪光的建造时间增加 1 秒。"
+            "descZh": "使照明弹及其对南丁格尔的视野提升效果提高 50%。\n同时使照明弹的建造时间增加 1 秒。"
           }
         ]
       },
@@ -10113,7 +10113,7 @@
             "cost": 3000,
             "gasCost": 25,
             "time": 10,
-            "descZh": "增加火花的时间加速效果及其对南丁格尔的效果50%。"
+            "descZh": "使火花及其对南丁格尔的时空加速效果提高 50%。"
           }
         ]
       },
@@ -10308,7 +10308,7 @@
             "cost": 3500,
             "gasCost": 35,
             "time": 15,
-            "descZh": "使合成的半径和能量消耗提高50%."
+            "descZh": "使合成的半径和能量消耗提高 50%。"
           }
         ]
       }
@@ -10425,7 +10425,7 @@
       },
       {
         "id": "SjlerkBlinkDamageTargetAmount",
-        "nameZh": "闪现伤害的锁敌数量",
+        "nameZh": "闪现伤害目标数量",
         "category": null,
         "icon": "btn-ability-zeratul-stalker-predectiveblink.png",
         "levels": [
@@ -10434,13 +10434,13 @@
             "cost": 1500,
             "gasCost": 20,
             "time": 15,
-            "descZh": "增加闪现的索敌个数1\n并且使其能同时击中敌人两次。"
+            "descZh": "使闪现的伤害目标数量增加 1\n仍可命中同一目标两次。"
           }
         ]
       },
       {
         "id": "SjlerkChainReactionDamage1",
-        "nameZh": "链式反应 1",
+        "nameZh": "链式反应升级 1",
         "category": null,
         "icon": "btn-ability-swarm-kerrigan-chainreaction.png",
         "levels": [
@@ -10449,13 +10449,13 @@
             "cost": 250,
             "gasCost": 0,
             "time": 15,
-            "descZh": "升级闪电链使第一次弹跳的伤害跟与初始伤害相同。"
+            "descZh": "升级链式反应，使第一次弹跳的伤害与初始命中相同。"
           }
         ]
       },
       {
         "id": "SjlerkChainReactionDamage2",
-        "nameZh": "链式反应 2",
+        "nameZh": "链式反应升级 2",
         "category": null,
         "icon": "btn-ability-swarm-kerrigan-chainreaction.png",
         "levels": [
@@ -10464,13 +10464,13 @@
             "cost": 500,
             "gasCost": 10,
             "time": 15,
-            "descZh": "升级闪电链使第二次弹跳的伤害跟与初始伤害相同。"
+            "descZh": "升级链式反应，使第二次弹跳的伤害与初始命中相同。"
           }
         ]
       },
       {
         "id": "SjlerkChainReactionDamage3",
-        "nameZh": "链式反应 3",
+        "nameZh": "链式反应升级 3",
         "category": null,
         "icon": "btn-ability-swarm-kerrigan-chainreaction.png",
         "levels": [
@@ -10479,13 +10479,13 @@
             "cost": 1500,
             "gasCost": 15,
             "time": 15,
-            "descZh": "升级闪电链使第三次弹跳的伤害跟与初始伤害相同。"
+            "descZh": "升级链式反应，使第三次弹跳的伤害与初始命中相同。"
           }
         ]
       },
       {
         "id": "SjlerkChainReactionDamage4",
-        "nameZh": "链式反应 4",
+        "nameZh": "链式反应升级 4",
         "category": null,
         "icon": "btn-ability-swarm-kerrigan-chainreaction.png",
         "levels": [
@@ -10494,7 +10494,7 @@
             "cost": 5000,
             "gasCost": 20,
             "time": 15,
-            "descZh": "升级闪电链使第四次弹跳的伤害跟与初始伤害相同。"
+            "descZh": "升级链式反应，使第四次弹跳的伤害与初始命中相同。"
           }
         ]
       },
@@ -10696,7 +10696,7 @@
             "cost": 5000,
             "gasCost": 50,
             "time": 15,
-            "descZh": "无论建筑如何，召唤次数增加2次，充能冷却时间减半"
+            "descZh": "无论建筑如何，呼叫次数增加2次，充能冷却时间减半"
           }
         ]
       },
@@ -10711,7 +10711,7 @@
             "cost": 5000,
             "gasCost": 75,
             "time": 15,
-            "descZh": "移除单位召唤的建筑需求。"
+            "descZh": "移除单位呼叫的建筑需求。"
           }
         ]
       },
@@ -10756,7 +10756,7 @@
             "cost": 5000,
             "gasCost": 30,
             "time": 15,
-            "descZh": "增加雷神武器的射程和范围1点。"
+            "descZh": "使雷神武器的射程和溅射半径提高1。"
           }
         ]
       },
@@ -10891,7 +10891,7 @@
       },
       {
         "id": "JinaraBloodShields",
-        "nameZh": "研究血肉护盾",
+        "nameZh": "研究鲜血护盾",
         "category": null,
         "icon": "btn-upgrade-protoss-alarak-supplicantarmor.png",
         "levels": [
@@ -10930,7 +10930,7 @@
             "cost": 1500,
             "gasCost": 15,
             "time": 3,
-            "descZh": "杀戮者受到攻击时承受减少的伤害，并在受到攻击后的1秒内持续此效果。每秒最多触发一次。"
+            "descZh": "杀戮者受到攻击时伤害降低，并在受击后的1秒内持续获得此减伤效果。每秒最多触发一次。"
           }
         ]
       },
@@ -11476,7 +11476,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "选择此合约后统计共享收割者击杀数。\n\n每5次共享收割者击杀使拾荒者获得+1固定武器伤害和+1点每秒能量恢复。\n\n每5次共享收割者击杀使已训练收割者获得+1对轻甲伤害，最多+20。\n\n每40次共享收割者击杀使拾荒者获得+1普通攻击和导弹齐射射程，最多增加+3射程。\n\n每个单位分别训练。此前的合约击杀也会计入；英雄伤害和能量恢复奖励没有上限。\n\n训练：每单位10晶矿。\n这些是固定加成，不会随英雄等级提高。\n\n选择一个合约。此档位的其他选项将永久锁定。"
+            "descZh": "选择此合约后统计共享收割者击杀数。\n\n每5次共享收割者击杀使拾荒者获得+1固定武器伤害和+1点每秒能量恢复。\n\n每5次共享收割者击杀使已训练收割者获得+1对轻甲伤害，最多+20。\n\n每40次共享收割者击杀使拾荒者获得+1普通攻击和导弹齐射射程，最多增加+3射程。\n\n每个单位分别训练。此前的合约击杀也会计入；英雄伤害和能量恢复奖励没有上限。\n\n训练：每单位10晶体矿。\n这些是固定加成，不会随英雄等级提高。\n\n选择一个合约。此档位的其他选项将永久锁定。"
           }
         ]
       },
@@ -11491,7 +11491,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "选择此合约后统计共享陆战队员击杀数。\n\n每次共享陆战队员击杀使拾荒者获得+1最大生命值。\n\n每10次共享陆战队员击杀使已训练陆战队员获得+1武器伤害和+1最大生命值，分别上限为+10伤害和+40生命值。\n\n每个单位分别训练。此前的合约击杀也会计入；英雄奖励没有上限。\n\n训练：每单位10晶矿。\n这些是固定加成，不会随英雄等级提高。\n\n选择一个合约。此档位的其他选项将永久锁定。"
+            "descZh": "选择此合约后统计共享陆战队员击杀数。\n\n每次共享陆战队员击杀使拾荒者获得+1最大生命值。\n\n每10次共享陆战队员击杀使已训练陆战队员获得+1武器伤害和+1最大生命值，分别上限为+10伤害和+40生命值。\n\n每个单位分别训练。此前的合约击杀也会计入；英雄奖励没有上限。\n\n训练：每单位10晶体矿。\n这些是固定加成，不会随英雄等级提高。\n\n选择一个合约。此档位的其他选项将永久锁定。"
           }
         ]
       },
@@ -11521,7 +11521,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "收割者可以购买殉爆装药，死亡时对附近敌人造成100点伤害。拾荒者可以购买永久性的核裂变保险装置，死亡时造成1,000点伤害。\n\n爆炸半径：3（收割者）/ 5（拾荒者）\n\n购买：收割者：100晶体矿。拾荒者：250晶体矿，5瓦斯。\n\n该攻击在命中前会提前2秒发出警告。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "收割者可以购买殉爆装药，死亡时对附近敌人造成100点伤害。拾荒者可以购买永久性的殉爆核弹，死亡时造成1,000点伤害。\n\n爆炸半径：3（收割者）/ 5（拾荒者）\n\n购买：收割者：100晶体矿。拾荒者：250晶体矿，5瓦斯。\n\n该攻击在命中前会提前2秒发出警告。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11581,7 +11581,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "维京死亡时会留下火焰，使敌方地面单位每秒受到40 点伤害。\n\n持续时间：4 秒\n半径：2\n\n购买：每个维京 150 矿物。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "维京死亡时会留下火焰，使敌方地面单位每秒受到40 点伤害。\n\n持续时间：4 秒\n半径：2\n\n购买：每个维京 150 晶体矿。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11626,7 +11626,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "兴奋剂使这名陆战队员的移动和攻击速度提高50%，持续15秒。\n\n生命值消耗：最大生命值\n冷却时间：15秒\n\n购买：每个陆战队员75晶体矿。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "兴奋剂使这名陆战队员的移动和攻击速度提高50%，持续15秒。\n\n生命值消耗：最大生命值\n冷却时间：15秒\n\n购买：每个陆战队员75晶体矿。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11641,7 +11641,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "飓风每第三次基础攻击会向至多2 个额外敌方地面单位发射普通导弹。\n\n射程：8\n额外射击不会推进攻击计数器。\n\n购买：每个飓风 150 矿物。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "飓风每第三次基础攻击会向至多2 个额外敌方地面单位发射普通导弹。\n\n射程：8\n额外射击不会推进攻击计数器。\n\n购买：每个飓风 150 晶体矿。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11686,7 +11686,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "飓风获得临时200 点护盾和5 点护甲，持续15 秒。屏障结束时，未使用的护盾也会消失。\n\n冷却时间：45 秒\n\n购买：每个飓风 200 矿物。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "飓风获得临时200 点护盾和5 点护甲，持续15 秒。屏障结束时，未使用的护盾也会消失。\n\n冷却时间：45 秒\n\n购买：每个飓风 200 晶体矿。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11701,13 +11701,13 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "永久使该陆战队员的 最大生命值提高至2.5倍，并使武器伤害提高至2倍。使视觉模型大小和碰撞半径增加 20%。可享受军队研究和陆战队员合约的加成。\n\n购买： 每个陆战队员需250晶矿、10瓦斯。\n\n每个档位选择一个合约。其他选项将永久锁定。"
+            "descZh": "永久使该陆战队员的 最大生命值提高至2.5倍，并使武器伤害提高至2倍。使视觉模型大小和碰撞半径增加 20%。可享受军队研究和陆战队员合约的加成。\n\n购买： 每个陆战队员需250晶体矿、10瓦斯。\n\n每个档位选择一个合约。其他选项将永久锁定。"
           }
         ]
       },
       {
         "id": "JunkerKDCharges",
-        "nameZh": "KD集束炸药",
+        "nameZh": "KD8炸弹",
         "category": null,
         "icon": "btn-ability-terran-d8charge.png",
         "levels": [
@@ -11731,7 +11731,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "飓风对同一敌人的主要攻击每次使武器伤害提高10%，最多提高至100%。切换主要目标或在10 秒内未进行攻击时重置。额外射击不会叠加层数。\n\n购买：每个飓风 350 矿物，3 瓦斯。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "飓风对同一敌人的主要攻击每次使武器伤害提高10%，最多提高至100%。切换主要目标或在10 秒内未进行攻击时重置。额外射击不会叠加层数。\n\n购买：每个飓风 350 晶体矿，3 瓦斯。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11746,7 +11746,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "为SCV解锁救援站。只要一座已完成的救援站存活，致死伤害会使拾荒者保留1点生命值。一架无敌的医疗运输机会以1点生命值将其送回救援站。触发撤离时，拾荒者将获得5秒无敌。接到拾荒者后，医疗运输机会调整速度，在2秒内飞回救援站。已购买的殉爆核弹会在接回前引爆。\n\n购买：救援站：10,000晶体矿，100瓦斯。\n\n撤离冷却时间：分钟。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "为SCV解锁救援站。只要一座已完成的救援站存活，致死伤害会使拾荒者保留1点生命值。一架无敌的医疗运输机会以1点生命值将其送回救援站。触发撤离时，拾荒者将获得5秒无敌。接到拾荒者后，医疗运输机会调整速度，在2秒内飞回救援站。已购买的殉爆核弹会在接回前引爆。\n\n购买：救援站：10,000晶体矿，100瓦斯。\n\n撤离冷却时间：分钟。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11761,7 +11761,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "飓风部署一个类似解放者的防御区域。在原地保持位置，攻击进入标记区域的敌方地面单位，持续20秒。攻击使用普通武器伤害和已购买的升级，并带有半径1的溅射。\n\n区域半径：4\n施法距离：8\n冷却时间：60秒\n\n购买：每个飓风500晶体矿。\n\n可提前取消。取消不会重置冷却时间。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "飓风部署一个类似解放者的防御区域。在原地保持位置，攻击进入标记区域的敌方地面单位，持续20秒。攻击使用普通武器伤害和已购买的升级，并带有半径1的溅射。\n\n区域半径：4\n施法距离：8\n冷却时间：60秒\n\n购买：每个飓风500晶体矿。\n\n可提前取消。取消不会重置冷却时间。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11776,7 +11776,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "维京的起飞和降落时间缩短至0.25 秒。降落时获得相当于最大生命值的 100%的护盾，护盾会在5 秒内衰减，并在相同持续时间内获得20% 的武器伤害加成。\n\n购买：每个维京 500 矿物。\n\n每个等级只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "维京的起飞和降落时间缩短至0.25 秒。降落时获得相当于最大生命值的 100%的护盾，护盾会在5 秒内衰减，并在相同持续时间内获得20% 的武器伤害加成。\n\n购买：每个维京 500 晶体矿。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11821,7 +11821,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "无敌的医疗运输机会将拾荒者运送到虫族防御者英雄标记的位置。地面核弹警告会倒计时3秒，医疗运输机会调整速度以准时抵达投放位置。卸载时释放一枚小型核弹。\n\n伤害： 1\n半径：\n冷却时间： 秒\n\n不会伤害拾荒者或盟友。\n\n每个层级选择一项契约。其他选项将永久锁定。"
+            "descZh": "无敌的医疗运输机会将拾荒者运送到虫族防御者英雄标记的位置。地面核弹警告会倒计时3秒，医疗运输机会调整速度以准时抵达投放位置。卸载时释放一枚小型核弹。\n\n伤害： 1\n半径：\n冷却时间： 秒\n\n不会伤害拾荒者或盟友。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11836,7 +11836,7 @@
             "cost": 250,
             "gasCost": 5,
             "time": 0,
-            "descZh": "永久为拾荒者装配核能保险。\n\n死亡时释放爆炸，对半径5内的敌人造成1000点伤害。英雄复活后效果仍会持续。\n\n需要“爆破契约”合约。\n\n打击命中前会有2秒预警。"
+            "descZh": "永久为拾荒者装配殉爆核弹。\n\n死亡时释放爆炸，对半径5内的敌人造成1000点伤害。英雄复活后效果仍会持续。\n\n需要爆破合约。\n\n打击命中前会有2秒预警。"
           }
         ]
       },
@@ -11851,21 +11851,21 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、死神、飓风和维京战机的武器伤害。\n\n武器等级1。"
+            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级1。"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、死神、飓风和维京战机的武器伤害。\n\n武器等级2。"
+            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级2。"
           },
           {
             "level": 3,
             "cost": 10000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、死神、飓风和维京战机的武器伤害。\n\n武器等级3。"
+            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级3。"
           }
         ]
       },
@@ -11880,21 +11880,21 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、死神、飓风和维京战机的生命值与护甲。\n\n护甲等级1。"
+            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的生命值与护甲。\n\n护甲等级1。"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、死神、飓风和维京战机的生命值与护甲。\n\n护甲等级2。"
+            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的生命值与护甲。\n\n护甲等级2。"
           },
           {
             "level": 3,
             "cost": 10000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、死神、飓风和维京战机的生命值与护甲。\n\n护甲等级3。"
+            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的生命值与护甲。\n\n护甲等级3。"
           }
         ]
       },
@@ -11910,6 +11910,21 @@
             "gasCost": 50,
             "time": 10,
             "descZh": "提高拾荒者军队单位和炮塔的视野半径4。英雄、SCV和建筑不受影响。"
+          }
+        ]
+      },
+      {
+        "id": "JunkerAerialLogistics",
+        "nameZh": "空中后勤",
+        "category": null,
+        "icon": "btn-ability-terran-liftoff.png",
+        "levels": [
+          {
+            "level": 1,
+            "cost": 2500,
+            "gasCost": 10,
+            "time": 10,
+            "descZh": "允许兵营起飞，并将兵营和工厂的最大能量提高至200。研究完成时，将已有建筑的能量补充至200。"
           }
         ]
       }
@@ -11979,7 +11994,7 @@
             "cost": 1500,
             "gasCost": 10,
             "time": 5,
-            "descZh": "将 DMD 的能量消耗提高至原来的  倍"
+            "descZh": "将防御矩阵的能量消耗乘以0.5。"
           }
         ]
       },
@@ -12234,7 +12249,7 @@
             "cost": 2500,
             "gasCost": 25,
             "time": 10,
-            "descZh": "使霍纳和渡鸦的移动速度提高0.2。"
+            "descZh": "提高霍纳和渡鸦的移动速度0.25。"
           }
         ]
       },
@@ -12249,7 +12264,7 @@
             "cost": 2500,
             "gasCost": 25,
             "time": 10,
-            "descZh": "提高霍纳和渡鸦的能量上限和能量回复速度。"
+            "descZh": "提高霍纳和渡鸦的能量上限100点，并提高能量回复速率1点。"
           }
         ]
       },
@@ -12279,7 +12294,7 @@
             "cost": 2500,
             "gasCost": 25,
             "time": 10,
-            "descZh": "提高霍纳大和炮的充能速度和充能次数。"
+            "descZh": "使霍纳的大和炮充能速度和最大充能次数翻倍。"
           }
         ]
       },
