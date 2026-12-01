@@ -81,14 +81,14 @@
 "static":"building"
 },
 "AewynHarmonyBlack":{
-"nameZh":"*调和*-黑",
+"nameZh":"调和-黑",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynHarmonyBlue":{
-"nameZh":"*调和*-蓝",
+"nameZh":"调和-蓝",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png",
@@ -96,35 +96,35 @@
 ]
 },
 "AewynHarmonyGreen":{
-"nameZh":"*调和*-绿",
+"nameZh":"调和-绿",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynHarmonyPurple":{
-"nameZh":"*调和*-紫",
+"nameZh":"调和-紫",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynHarmonyYellow":{
-"nameZh":"*调和*-黄",
+"nameZh":"调和-黄",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynHopeBlack":{
-"nameZh":"*希望*-黑",
+"nameZh":"希望-黑",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynHopeBlue":{
-"nameZh":"*希望*-蓝",
+"nameZh":"希望-蓝",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png",
@@ -132,21 +132,21 @@
 ]
 },
 "AewynHopeGreen":{
-"nameZh":"*希望*-绿",
+"nameZh":"希望-绿",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynHopePurple":{
-"nameZh":"*希望*-紫",
+"nameZh":"希望-紫",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynHopeYellow":{
-"nameZh":"*希望*-黄",
+"nameZh":"希望-黄",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
@@ -162,14 +162,14 @@
 "static":"building"
 },
 "AewynMiracleBlack":{
-"nameZh":"*奇迹*-黑",
+"nameZh":"奇迹-黑",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynMiracleBlue":{
-"nameZh":"*奇迹*-蓝",
+"nameZh":"奇迹-蓝",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png",
@@ -177,28 +177,28 @@
 ]
 },
 "AewynMiracleGreen":{
-"nameZh":"*奇迹*-绿",
+"nameZh":"奇迹-绿",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynMiraclePurple":{
-"nameZh":"*奇迹*-紫",
+"nameZh":"奇迹-紫",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynMiracleYellow":{
-"nameZh":"*奇迹*-黄",
+"nameZh":"奇迹-黄",
 "icon":"btn-upgrade-artanis-scarabsplashradius.png",
 "iconCandidates":[
 "btn-upgrade-artanis-scarabsplashradius.png"
 ]
 },
 "AewynPhaseDisruptorWeapon":{
-"nameZh":"相位干扰器",
+"nameZh":"相位干扰炮",
 "icon":null,
 "iconCandidates":[]
 },
@@ -401,7 +401,7 @@
 "static":"building"
 },
 "AlarakProbe":{
-"nameZh":"探姬（红色小可爱限定）",
+"nameZh":"探机",
 "icon":"btn-unit-protoss-probe.png",
 "iconCandidates":[
 "btn-unit-protoss-probe.png",
@@ -513,7 +513,7 @@
 "iconCandidates":[]
 },
 "AltarOfHeroes":{
-"nameZh":"英雄之升",
+"nameZh":"英雄祭坛",
 "icon":"btn-ability-protoss-purifierstasis.png",
 "iconCandidates":[
 "btn-ability-protoss-purifierstasis.png"
@@ -616,7 +616,7 @@
 "iconCandidates":[]
 },
 "AndorPointDefenseDroneReleaseWeapon2":{
-"nameZh":"定点防御无人机释放",
+"nameZh":"释放定点防御无人机",
 "icon":null,
 "iconCandidates":[]
 },
@@ -628,7 +628,7 @@
 ]
 },
 "AndorSeekerWeapon":{
-"nameZh":"探索者",
+"nameZh":"猎杀飞弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -705,7 +705,7 @@
 ]
 },
 "AresGoliath":{
-"nameZh":"歌利亚武装机器人",
+"nameZh":"歌利亚",
 "icon":"btn-unit-terran-goliath.png",
 "iconCandidates":[
 "btn-unit-terran-goliath.png"
@@ -717,7 +717,7 @@
 "iconCandidates":[]
 },
 "AresMiningOutpost":{
-"nameZh":"矿区",
+"nameZh":"采矿哨站",
 "icon":"btn-building-terran-ghostacademy.png",
 "iconCandidates":[
 "btn-building-terran-ghostacademy.png"
@@ -779,7 +779,7 @@
 "static":"building"
 },
 "AresWorkerTunnel":{
-"nameZh":"工人通道",
+"nameZh":"工人隧道",
 "icon":"btn-building-terran-sigmaprojector.png",
 "iconCandidates":[
 "btn-building-terran-sigmaprojector.png"
@@ -885,19 +885,19 @@
 "static":"building"
 },
 "ArtanisReaver":{
-"nameZh":"掠夺者",
+"nameZh":"金甲虫",
 "icon":"btn-unit-protoss-reaver.png",
 "iconCandidates":[
 "btn-unit-protoss-reaver.png"
 ]
 },
 "ArtanisReaverScarab":{
-"nameZh":"金甲虫",
+"nameZh":"圣甲虫",
 "icon":null,
 "iconCandidates":[]
 },
 "ArtanisReaverScarabWeapon":{
-"nameZh":"金甲虫武器",
+"nameZh":"圣甲虫武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -966,7 +966,7 @@
 ]
 },
 "AscendantCloudWarpspaceCannonMissile":{
-"nameZh":"斥力炮导弹",
+"nameZh":"相位光炮导弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -1235,32 +1235,32 @@
 ]
 },
 "BifrostMissile":{
-"nameZh":"彩虹桥",
+"nameZh":"彩虹桥导弹",
 "icon":null,
 "iconCandidates":[]
 },
 "BifrostMissile2":{
-"nameZh":"彩虹桥2",
+"nameZh":"彩虹桥导弹 2",
 "icon":null,
 "iconCandidates":[]
 },
 "BifrostMissile3":{
-"nameZh":"彩虹桥",
+"nameZh":"彩虹桥导弹 3",
 "icon":null,
 "iconCandidates":[]
 },
 "BifrostMissile4":{
-"nameZh":"彩虹桥",
+"nameZh":"彩虹桥导弹 4",
 "icon":null,
 "iconCandidates":[]
 },
 "BifrostMissile5":{
-"nameZh":"彩虹桥5",
+"nameZh":"彩虹桥导弹 5",
 "icon":null,
 "iconCandidates":[]
 },
 "BifrostMissile6":{
-"nameZh":"彩虹桥",
+"nameZh":"彩虹桥导弹 6",
 "icon":null,
 "iconCandidates":[]
 },
@@ -1326,21 +1326,21 @@
 ]
 },
 "Carrier@Unit":{
-"nameZh":"母舰",
+"nameZh":"航母",
 "icon":"btn-unit-collection-purifier-carrier.png",
 "iconCandidates":[
 "btn-unit-collection-purifier-carrier.png"
 ]
 },
 "CarrierTier2@Unit":{
-"nameZh":"母舰",
+"nameZh":"航母",
 "icon":"btn-unit-collection-purifier-carrier.png",
 "iconCandidates":[
 "btn-unit-collection-purifier-carrier.png"
 ]
 },
 "CarrierTier3@Unit":{
-"nameZh":"母舰",
+"nameZh":"航母",
 "icon":"btn-unit-collection-purifier-carrier.png",
 "iconCandidates":[
 "btn-unit-collection-purifier-carrier.png"
@@ -1604,7 +1604,7 @@
 ]
 },
 "ChewFlexMissile":{
-"nameZh":null,
+"nameZh":"大显熊威投射物",
 "icon":null,
 "iconCandidates":[]
 },
@@ -1691,21 +1691,21 @@
 ]
 },
 "ChewbieEssence":{
-"nameZh":"秋比精华",
+"nameZh":"秋伊小跟班精华",
 "icon":"wireframe-pickup-dna.png",
 "iconCandidates":[
 "wireframe-pickup-dna.png"
 ]
 },
 "ChewbieMommy":{
-"nameZh":"秋伊妈妈",
+"nameZh":"秋伊小跟班妈妈",
 "icon":"wireframe-critter-matriarchsnowbeast.png",
 "iconCandidates":[
 "wireframe-critter-matriarchsnowbeast.png"
 ]
 },
 "ChewbieThrower":{
-"nameZh":"秋伊投掷者",
+"nameZh":"秋伊小跟班投掷者",
 "icon":"wireframe-critter-matriarchsnowbeast.png",
 "iconCandidates":[
 "wireframe-critter-matriarchsnowbeast.png"
@@ -1719,14 +1719,14 @@
 ]
 },
 "ClassB":{
-"nameZh":"T55 (B级)",
+"nameZh":"T55 (B级工人)",
 "icon":"btn-unit-terran-mule.png",
 "iconCandidates":[
 "btn-unit-terran-mule.png"
 ]
 },
 "ClassH":{
-"nameZh":"P35G (H级)",
+"nameZh":"P35G (H级工人)",
 "icon":"wireframe-critter-utilitybot.png",
 "iconCandidates":[
 "wireframe-critter-utilitybot.png",
@@ -2023,7 +2023,7 @@
 "static":"building"
 },
 "CritterLordProbe":{
-"nameZh":"探姬",
+"nameZh":"探机",
 "icon":"btn-unit-protoss-blizzcon17-probe.png",
 "iconCandidates":[
 "btn-unit-protoss-blizzcon17-probe.png",
@@ -2064,7 +2064,7 @@
 ]
 },
 "CritterLordZerusianNeedler":{
-"nameZh":"泽鲁斯针",
+"nameZh":"泽鲁斯针刺者",
 "icon":"wireframe-zerg-zerusalientreeviper.png",
 "iconCandidates":[
 "wireframe-zerg-zerusalientreeviper.png",
@@ -2072,7 +2072,7 @@
 ]
 },
 "CritterLordZerusianNeedlerRooted":{
-"nameZh":"泽鲁斯针-扎根",
+"nameZh":"泽鲁斯针刺者（扎根）",
 "icon":"btn-building-zerg-spinecrawler.png",
 "iconCandidates":[
 "btn-building-zerg-spinecrawler.png",
@@ -2338,7 +2338,7 @@
 ]
 },
 "DSLiberatorAGMissile":{
-"nameZh":"AG火箭",
+"nameZh":"对地火箭",
 "icon":null,
 "iconCandidates":[]
 },
@@ -2402,7 +2402,7 @@
 "static":"building"
 },
 "DSYamatoWeapon":{
-"nameZh":"大河武器",
+"nameZh":"大和武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -2474,7 +2474,7 @@
 ]
 },
 "DTPhotonCannonWeapon":{
-"nameZh":"量子光炮",
+"nameZh":"光子炮台",
 "icon":null,
 "iconCandidates":[]
 },
@@ -2487,7 +2487,7 @@
 "static":"building"
 },
 "DTShieldBattery":{
-"nameZh":"护盾电池",
+"nameZh":"护盾充能器",
 "icon":"btn-building-protoss-shieldbattery.png",
 "iconCandidates":[
 "btn-building-protoss-shieldbattery.png"
@@ -2503,7 +2503,7 @@
 "static":"building"
 },
 "DainsleifMissile":{
-"nameZh":"丹斯莱夫",
+"nameZh":"丹斯莱夫导弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -2805,7 +2805,7 @@
 ]
 },
 "DropIceOrbWeapon":{
-"nameZh":"放下冰元素球武器",
+"nameZh":"投放冰元素球武器",
 "icon":"btn-research-terran-orbitalstrikerally.png",
 "iconCandidates":[
 "btn-research-terran-orbitalstrikerally.png"
@@ -2955,7 +2955,7 @@
 "static":"building"
 },
 "EngineerFactoryFlying":{
-"nameZh":"工厂",
+"nameZh":"重工厂",
 "icon":"btn-building-terran-factory.png",
 "iconCandidates":[
 "btn-building-terran-factory.png"
@@ -3027,7 +3027,7 @@
 "iconCandidates":[]
 },
 "EngineerWidowMineBurrowed":{
-"nameZh":"寡妇雷（埋地小可爱）",
+"nameZh":"寡妇雷",
 "icon":"btn-unit-terran-widowmine.png",
 "iconCandidates":[
 "btn-unit-terran-widowmine.png"
@@ -3046,12 +3046,12 @@
 ]
 },
 "EngineerWraithAirWeaponLeft":{
-"nameZh":"怨灵左弦武器",
+"nameZh":"怨灵战机左舷武器",
 "icon":null,
 "iconCandidates":[]
 },
 "EngineerWraithAirWeaponRight":{
-"nameZh":"怨灵右弦武器",
+"nameZh":"怨灵战机右舷武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -3144,7 +3144,7 @@
 ]
 },
 "GhostBloodHunter":{
-"nameZh":"猎人",
+"nameZh":"鲜血猎手",
 "icon":"btn-unit-protoss-darktemplar-taldarim.png",
 "iconCandidates":[
 "btn-unit-protoss-darktemplar-taldarim.png"
@@ -3312,7 +3312,7 @@
 ]
 },
 "GhostPhxIonCannonsWeapon":{
-"nameZh":"离子光束",
+"nameZh":"离子炮",
 "icon":null,
 "iconCandidates":[]
 },
@@ -3370,17 +3370,17 @@
 "static":"building"
 },
 "GlevigCorrosiveBileAoeMissile":{
-"nameZh":"腐蚀打击范围伤害",
+"nameZh":"腐蚀胆汁范围导弹",
 "icon":null,
 "iconCandidates":[]
 },
 "GlevigCorrosiveBileVision":{
-"nameZh":"腐蚀打击视野",
+"nameZh":"腐蚀胆汁视野",
 "icon":null,
 "iconCandidates":[]
 },
 "GlevigDeepTunnelPlacement":{
-"nameZh":"深邃虫道放置目标",
+"nameZh":"深层隧道放置目标",
 "icon":"btn-ability-zerg-dehaka-deeptunnelunlocked.png",
 "iconCandidates":[
 "btn-ability-zerg-dehaka-deeptunnelunlocked.png"
@@ -3446,14 +3446,14 @@
 ]
 },
 "HammerCrucioTank":{
-"nameZh":"βασάνισα-钻心",
+"nameZh":"钻心坦克",
 "icon":"btn-unit-terran-siegetank.png",
 "iconCandidates":[
 "btn-unit-terran-siegetank.png"
 ]
 },
 "HammerCrucioTankSieged":{
-"nameZh":"βασάνισα-钻心",
+"nameZh":"钻心坦克",
 "icon":"btn-unit-terran-siegetanksiegemode.png",
 "iconCandidates":[
 "btn-unit-terran-siegetanksiegemode.png",
@@ -3486,7 +3486,7 @@
 "iconCandidates":[]
 },
 "HammerJunkerSiegeTankAxe":{
-"nameZh":"ἀστροπελέκι-星斧",
+"nameZh":"星斧",
 "icon":"btn-unit-terran-siegetank.png",
 "iconCandidates":[
 "btn-unit-terran-siegetank.png",
@@ -3494,7 +3494,7 @@
 ]
 },
 "HammerJunkerSiegeTankHammer":{
-"nameZh":"Ἥφαιστος σφυρί-匠锤",
+"nameZh":"重锤",
 "icon":"btn-unit-terran-siegetank.png",
 "iconCandidates":[
 "btn-unit-terran-siegetank.png"
@@ -3639,7 +3639,7 @@
 "iconCandidates":[]
 },
 "HeliosAdvancedRobotics":{
-"nameZh":"高级机器人",
+"nameZh":"高级机械台",
 "icon":"btn-building-protoss-roboticsfacility.png",
 "iconCandidates":[
 "btn-building-protoss-roboticsfacility.png"
@@ -3688,7 +3688,7 @@
 ]
 },
 "HeliosGate":{
-"nameZh":"门",
+"nameZh":"传送门",
 "icon":"btn-building-protoss-gateway.png",
 "iconCandidates":[
 "btn-building-protoss-gateway.png"
@@ -3719,12 +3719,12 @@
 ]
 },
 "HeliosPhaseDisruptorWeaponMissle":{
-"nameZh":"相位碎裂炮",
+"nameZh":"Phase Disruptor Weapon",
 "icon":null,
 "iconCandidates":[]
 },
 "HeliosPhotonCannonWeapon":{
-"nameZh":"光子炮台武器",
+"nameZh":"Photon Cannon Weapon",
 "icon":null,
 "iconCandidates":[]
 },
@@ -4357,7 +4357,7 @@
 ]
 },
 "IzshaSprayCreepSpreadUnit":{
-"nameZh":"散播菌毯，蔓延触手",
+"nameZh":"散播菌毯触手",
 "icon":null,
 "iconCandidates":[],
 "static":"building"
@@ -4415,12 +4415,12 @@
 "static":"building"
 },
 "JinaraAstralWindLandingPrecursor":{
-"nameZh":"星界之风着陆前兆",
+"nameZh":"Astral Wind Landing Precursor",
 "icon":null,
 "iconCandidates":[]
 },
 "JinaraAstralWindPrecursor":{
-"nameZh":"星界之风前兆",
+"nameZh":"Astral Wind Precursor",
 "icon":null,
 "iconCandidates":[]
 },
@@ -4492,7 +4492,7 @@
 ]
 },
 "JinaraPsiOrbMissile":{
-"nameZh":"灵能球弹",
+"nameZh":"心灵宝珠弹体",
 "icon":null,
 "iconCandidates":[]
 },
@@ -4522,7 +4522,7 @@
 "iconCandidates":[]
 },
 "JinaraSupplicantWarpinDummy":{
-"nameZh":"死徒折跃傀儡",
+"nameZh":"SupplicantWarpinDummy",
 "icon":"btn-unit-protoss-alarak-taldarim-supplicant.png",
 "iconCandidates":[
 "btn-unit-protoss-alarak-taldarim-supplicant.png"
@@ -4569,6 +4569,13 @@
 ],
 "static":"building"
 },
+"JunkerBarracksFlying":{
+"nameZh":"兵营（飞行模式）",
+"icon":"btn-building-terran-barracks.png",
+"iconCandidates":[
+"btn-building-terran-barracks.png"
+]
+},
 "JunkerBlackMarket":{
 "nameZh":"黑市",
 "icon":"btn-building-terran-merccompound.png",
@@ -4586,17 +4593,17 @@
 },
 "JunkerFactory":{
 "nameZh":"拾荒者重工厂",
-"icon":"btn-building-terran-factory-junker.png",
+"icon":"btn-building-terran-factory.png",
 "iconCandidates":[
-"btn-building-terran-factory-junker.png"
+"btn-building-terran-factory.png"
 ],
 "static":"building"
 },
 "JunkerFactoryFlying":{
 "nameZh":"拾荒者重工厂（飞行模式）",
-"icon":"btn-building-terran-factory-junker.png",
+"icon":"btn-building-terran-factory.png",
 "iconCandidates":[
-"btn-building-terran-factory-junker.png"
+"btn-building-terran-factory.png"
 ]
 },
 "JunkerGalleonMissile":{
@@ -4632,7 +4639,7 @@
 "static":"building"
 },
 "JunkerLightbulb":{
-"nameZh":"灯球",
+"nameZh":"探照灯",
 "icon":"btn-building-terran-sensordome.png",
 "iconCandidates":[
 "btn-building-terran-sensordome.png"
@@ -4654,7 +4661,7 @@
 ]
 },
 "JunkerReaperKDChargeMissile":{
-"nameZh":"KD集束炸药弹体",
+"nameZh":"KD8炸弹弹体",
 "icon":null,
 "iconCandidates":[]
 },
@@ -4822,7 +4829,7 @@
 "iconCandidates":[]
 },
 "KraithSpineVolleyMissle":{
-"nameZh":"尖刺导弹",
+"nameZh":"脊刺齐射飞刺",
 "icon":null,
 "iconCandidates":[]
 },
@@ -4889,7 +4896,7 @@
 "iconCandidates":[]
 },
 "MaldusBroodling":{
-"nameZh":"马吕斯幼虫",
+"nameZh":"马吕斯巢虫",
 "icon":"btn-unit-zerg-symbiote.png",
 "iconCandidates":[
 "btn-unit-zerg-symbiote.png"
@@ -4953,7 +4960,7 @@
 ]
 },
 "MalusMembrumVirile":{
-"nameZh":"慧根（无歧义）",
+"nameZh":"慧根",
 "icon":null,
 "iconCandidates":[]
 },
@@ -4963,12 +4970,12 @@
 "iconCandidates":[]
 },
 "MechaChewbieAmmo":{
-"nameZh":"机甲啃啮者弹药",
+"nameZh":"机甲秋伊小跟班弹药",
 "icon":null,
 "iconCandidates":[]
 },
 "MechaChewbieThrowerAmmo":{
-"nameZh":"机甲啃啮者投掷者弹药",
+"nameZh":"机甲秋伊小跟班投掷者弹药",
 "icon":null,
 "iconCandidates":[]
 },
@@ -5115,7 +5122,7 @@
 ]
 },
 "MeteorWeapon":{
-"nameZh":"流星武器",
+"nameZh":"陨石武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -5551,7 +5558,7 @@
 ]
 },
 "NomadBlackhammerJavelinAAWeapon":{
-"nameZh":"黑锤标枪防空武器",
+"nameZh":"黑色战锤标枪防空武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -5653,7 +5660,7 @@
 ]
 },
 "NomadMarine":{
-"nameZh":"海军陆战队员",
+"nameZh":"陆战队员",
 "icon":"btn-unit-terran-marinemercenary.png",
 "iconCandidates":[
 "btn-unit-terran-marinemercenary.png"
@@ -5667,7 +5674,7 @@
 ]
 },
 "NomadOrbitalCommand":{
-"nameZh":"轨道控制基地",
+"nameZh":"轨道指挥部",
 "icon":"btn-building-terran-surveillancestation.png",
 "iconCandidates":[
 "btn-building-terran-surveillancestation.png"
@@ -5719,7 +5726,7 @@
 ]
 },
 "NomadSeekerWeapon":{
-"nameZh":"探索者",
+"nameZh":"猎杀飞弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -5932,7 +5939,7 @@
 ]
 },
 "NovaPsiLinkLab":{
-"nameZh":"无人机实验室",
+"nameZh":"灵能链接实验室",
 "icon":"btn-building-terran-psiindoctrinator.png",
 "iconCandidates":[
 "btn-building-terran-psiindoctrinator.png"
@@ -5990,31 +5997,31 @@
 "static":"building"
 },
 "ParentAdvancedTower":{
-"nameZh":"高级塔父级",
+"nameZh":null,
 "icon":null,
 "iconCandidates":[],
 "static":"building"
 },
 "ParentBuilding":{
-"nameZh":"建筑父级",
+"nameZh":null,
 "icon":null,
 "iconCandidates":[],
 "static":"building"
 },
 "ParentNormalTower":{
-"nameZh":"普通塔父级",
+"nameZh":null,
 "icon":null,
 "iconCandidates":[],
 "static":"building"
 },
 "ParentSuperiorTower":{
-"nameZh":"卓越塔父级",
+"nameZh":null,
 "icon":null,
 "iconCandidates":[],
 "static":"building"
 },
 "ParentTower":{
-"nameZh":"塔父级",
+"nameZh":null,
 "icon":null,
 "iconCandidates":[],
 "static":"building"
@@ -6025,7 +6032,7 @@
 "iconCandidates":[]
 },
 "PhaegoreBileSnotWeapon":{
-"nameZh":"胆汁鼻水武器",
+"nameZh":"酸液黏涕武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -6049,7 +6056,7 @@
 "iconCandidates":[]
 },
 "PhaegoreSonicatingScreechSnareAttackMissile":{
-"nameZh":"高声尖啸武器",
+"nameZh":"刺耳尖啸导弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -6417,19 +6424,19 @@
 "iconCandidates":[]
 },
 "RattlesnakeDominionStarport16":{
-"nameZh":"核心星站 +16",
+"nameZh":"帝国星港 +16",
 "icon":null,
 "iconCandidates":[],
 "static":"building"
 },
 "RattlesnakeDominionStarport32":{
-"nameZh":"核心星站+32",
+"nameZh":"帝国星港 +32",
 "icon":null,
 "iconCandidates":[],
 "static":"building"
 },
 "RattlesnakeDominionStarport4":{
-"nameZh":"核心星站 +4",
+"nameZh":"帝国星港 +4",
 "icon":"btn-building-hornerhan-starport.png",
 "iconCandidates":[
 "btn-building-hornerhan-starport.png"
@@ -6437,7 +6444,7 @@
 "static":"building"
 },
 "RattlesnakeDominionStarport8":{
-"nameZh":"核心星站 +8",
+"nameZh":"帝国星港 +8",
 "icon":"btn-building-hornerhan-starport.png",
 "iconCandidates":[
 "btn-building-hornerhan-starport.png"
@@ -6811,7 +6818,7 @@
 "static":"rock"
 },
 "ScientistBunker":{
-"nameZh":"麻将馆",
+"nameZh":"地堡",
 "icon":"btn-building-terran-bunker.png",
 "iconCandidates":[
 "btn-building-terran-bunker.png"
@@ -6880,14 +6887,14 @@
 ]
 },
 "ScientistMarauder":{
-"nameZh":"光头哥",
+"nameZh":"掠夺者",
 "icon":"btn-unit-terran-marauder.png",
 "iconCandidates":[
 "btn-unit-terran-marauder.png"
 ]
 },
 "ScientistMarine":{
-"nameZh":"好兄弟",
+"nameZh":"陆战队员",
 "icon":"btn-unit-terran-marine.png",
 "iconCandidates":[
 "btn-unit-terran-marine.png"
@@ -7004,7 +7011,7 @@
 "static":"building"
 },
 "ScionConservationBarrier":{
-"nameZh":"保护屏障",
+"nameZh":"守护屏障",
 "icon":"wireframe-protoss-expeditiongate.png",
 "iconCandidates":[
 "wireframe-protoss-expeditiongate.png",
@@ -7185,7 +7192,7 @@
 "static":"building"
 },
 "ScionShieldBattery":{
-"nameZh":"护盾电池",
+"nameZh":"护盾充能器",
 "icon":"btn-building-protoss-shieldbattery.png",
 "iconCandidates":[
 "btn-building-protoss-shieldbattery.png"
@@ -7466,12 +7473,12 @@
 ]
 },
 "SelendisStalkerWeapon":{
-"nameZh":"追猎者",
+"nameZh":"Stalker",
 "icon":null,
 "iconCandidates":[]
 },
 "SelendisWeaponLineAttack":{
-"nameZh":"武器射线攻击",
+"nameZh":"Weapon Line Attack",
 "icon":null,
 "iconCandidates":[]
 },
@@ -7490,14 +7497,14 @@
 ]
 },
 "SgtHammerArcliteTank":{
-"nameZh":"τόξο-弧光",
+"nameZh":"弧光坦克",
 "icon":"btn-unit-terran-siegetank.png",
 "iconCandidates":[
 "btn-unit-terran-siegetank.png"
 ]
 },
 "SgtHammerArcliteTankSieged":{
-"nameZh":"τόξο-弧光",
+"nameZh":"弧光坦克",
 "icon":"btn-unit-terran-siegetanksiegemode.png",
 "iconCandidates":[
 "btn-unit-terran-siegetanksiegemode.png",
@@ -7505,7 +7512,7 @@
 ]
 },
 "SgtHammerAssaultViking":{
-"nameZh":"重锤维京战机",
+"nameZh":"重锤维京",
 "icon":"btn-unit-terran-vikingassault.png",
 "iconCandidates":[
 "btn-unit-terran-vikingassault.png",
@@ -7770,7 +7777,7 @@
 "static":"building"
 },
 "SgtHammerSharkTorpedoWeapon":{
-"nameZh":"重锤军士咧鲨鱼雷导弹武器",
+"nameZh":"重锤军士鲨鱼鱼雷武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -7802,7 +7809,7 @@
 ]
 },
 "SgtHammerThorsonAP":{
-"nameZh":"雷神-δόρυ της αιωνιότητας-永恒之枪",
+"nameZh":"雷神（冈戈尼尔模式）",
 "icon":"btn-unit-collection-thormorph-junker.png",
 "iconCandidates":[
 "btn-unit-collection-thormorph-junker.png"
@@ -7868,7 +7875,7 @@
 ]
 },
 "SgtHammerVikingSharkTorpedoFighterWeapon":{
-"nameZh":"重锤维京咧鲨鱼雷战机武器",
+"nameZh":"重锤维京鲨鱼鱼雷战机武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -7943,7 +7950,7 @@
 "iconCandidates":[]
 },
 "SirRoachingtonCorrosiveBileAoeMissile":{
-"nameZh":"洛奇顿腐蚀打击范围导弹",
+"nameZh":"洛奇顿腐蚀胆汁范围导弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -7955,7 +7962,7 @@
 ]
 },
 "SirRoachingtonVileAcidSalivaWeapon":{
-"nameZh":"洛奇顿邪恶酸性唾液武器",
+"nameZh":"洛奇顿剧毒酸性唾液武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -8069,7 +8076,7 @@
 "static":"building"
 },
 "SjlerkStructureOverchargeWeapon":{
-"nameZh":"建造超载武器",
+"nameZh":"建筑过载武器",
 "icon":null,
 "iconCandidates":[]
 },
@@ -8281,7 +8288,7 @@
 "static":"building"
 },
 "SophiaBeaconwithCloak":{
-"nameZh":"带斗篷的信标",
+"nameZh":"隐形信标",
 "icon":null,
 "iconCandidates":[],
 "static":"building"
@@ -8326,7 +8333,7 @@
 ]
 },
 "SophiaForcefieldMineBurrowed":{
-"nameZh":"力场地雷（埋地）",
+"nameZh":"力场蜘蛛雷（埋地）",
 "icon":"btn-unit-terran-spidermine.png",
 "iconCandidates":[
 "btn-unit-terran-spidermine.png"
@@ -8338,14 +8345,14 @@
 "iconCandidates":[]
 },
 "SophiaLaserSiegeTankSieged":{
-"nameZh":"激光攻城坦克（攻城模式）",
+"nameZh":"镭射攻城坦克（攻城模式）",
 "icon":"btn-unit-terran-siegetankblackops-sieged.png",
 "iconCandidates":[
 "btn-unit-terran-siegetankblackops-sieged.png"
 ]
 },
 "SophiaLaserSiegeTankUnsieged":{
-"nameZh":"激光攻城坦克（坦克模式）",
+"nameZh":"镭射攻城坦克（坦克模式）",
 "icon":"btn-unit-terran-siegetankblackops-tank.png",
 "iconCandidates":[
 "btn-unit-terran-siegetankblackops-tank.png"
@@ -8678,7 +8685,7 @@
 ]
 },
 "Stormwave":{
-"nameZh":"闪电波",
+"nameZh":"灵能波",
 "icon":"btn-upgrade-stetmann-ultraliskburrowchargestun.png",
 "iconCandidates":[
 "btn-upgrade-stetmann-ultraliskburrowchargestun.png"
@@ -8756,7 +8763,7 @@
 "static":"building"
 },
 "StukovInfestedTerranBurrowedKS":{
-"nameZh":"斯托科夫被感染的人类（埋地）KS",
+"nameZh":"斯托科夫被感染的人类（埋地）",
 "icon":null,
 "iconCandidates":[]
 },
@@ -8775,7 +8782,7 @@
 ]
 },
 "StukovNaktulBurrowed":{
-"nameZh":"纳克图尔（埋地）（看不见我看不见我）",
+"nameZh":"纳克图尔（埋地）",
 "icon":"btn-unit-zerg-queen.png",
 "iconCandidates":[
 "btn-unit-zerg-queen.png"
@@ -8796,7 +8803,7 @@
 ]
 },
 "StukovRavagerPlasmaDischargeMissile":{
-"nameZh":"等离子导弹武器",
+"nameZh":"等离子轰击飞弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -8821,7 +8828,7 @@
 "iconCandidates":[]
 },
 "SuperiorDisintegrationTower":{
-"nameZh":"湮灭崩解塔",
+"nameZh":"卓越崩解塔",
 "icon":"btn-tips-terran-energynova.png",
 "iconCandidates":[
 "btn-tips-terran-energynova.png"
@@ -8829,7 +8836,7 @@
 "static":"building"
 },
 "SuperiorLaserTower":{
-"nameZh":"灼烧激光塔",
+"nameZh":"卓越激光塔",
 "icon":"btn-upgrade-terran-durablematerials.png",
 "iconCandidates":[
 "btn-upgrade-terran-durablematerials.png"
@@ -8837,7 +8844,7 @@
 "static":"building"
 },
 "SuperiorRocketTower":{
-"nameZh":"爆裂火箭塔",
+"nameZh":"卓越火箭塔",
 "icon":"btn-upgrade-terran-nova-hellfiremissiles.png",
 "iconCandidates":[
 "btn-upgrade-terran-nova-hellfiremissiles.png"
@@ -8845,7 +8852,7 @@
 "static":"rock"
 },
 "SuperiorShockingTower":{
-"nameZh":"瓦解震荡塔",
+"nameZh":"卓越震荡塔",
 "icon":"btn-ability-protoss-barrier-upgraded.png",
 "iconCandidates":[
 "btn-ability-protoss-barrier-upgraded.png"
@@ -8853,7 +8860,7 @@
 "static":"building"
 },
 "SuperiorSiegeTower":{
-"nameZh":"毁灭攻城塔",
+"nameZh":"卓越攻城塔",
 "icon":"btn-upgrade-terran-nova-siegetankrange.png",
 "iconCandidates":[
 "btn-upgrade-terran-nova-siegetankrange.png"
@@ -8883,7 +8890,7 @@
 "iconCandidates":[]
 },
 "SwannDiamondHeap":{
-"nameZh":"金刚石堆",
+"nameZh":"钻石堆",
 "icon":"btn-tips-rocks.png",
 "iconCandidates":[
 "btn-tips-rocks.png",
@@ -8901,7 +8908,7 @@
 "static":"building"
 },
 "SwannFissureMine":{
-"nameZh":"钻井",
+"nameZh":"裂隙矿井",
 "icon":"btn-building-terran-mineralstoragedepot.png",
 "iconCandidates":[
 "btn-building-terran-mineralstoragedepot.png",
@@ -8968,7 +8975,7 @@
 "static":"building"
 },
 "SwannStonePile":{
-"nameZh":"碎石堆",
+"nameZh":"石堆",
 "icon":"btn-tips-rocks.png",
 "iconCandidates":[
 "btn-tips-rocks.png"
@@ -9466,7 +9473,7 @@
 "static":"building"
 },
 "TechnicianEngineeringBay":{
-"nameZh":"工程舱",
+"nameZh":"工程站",
 "icon":"btn-building-terran-tychusengineeringbay.png",
 "iconCandidates":[
 "btn-building-terran-tychusengineeringbay.png"
@@ -9474,7 +9481,7 @@
 "static":"building"
 },
 "TechnicianParentTransmutationFactory":{
-"nameZh":"转化工厂父级",
+"nameZh":"ParentTransmutationFactory",
 "icon":null,
 "iconCandidates":[],
 "static":"building"
@@ -9933,7 +9940,7 @@
 ]
 },
 "WardenHawkWarpspaceCannonMissile":{
-"nameZh":"斥力炮导弹",
+"nameZh":"相位光炮导弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -10073,7 +10080,7 @@
 "static":"building"
 },
 "WarfieldOuthouseTier2":{
-"nameZh":"贰阶外屋",
+"nameZh":"外屋 II 阶",
 "icon":"wireframe-terran-taurenspacemarineouthouse.png",
 "iconCandidates":[
 "wireframe-terran-taurenspacemarineouthouse.png"
@@ -10081,7 +10088,7 @@
 "static":"building"
 },
 "WarfieldOuthouseTier3":{
-"nameZh":"叁阶外屋",
+"nameZh":"外屋 III 阶",
 "icon":"wireframe-terran-taurenspacemarineouthouse.png",
 "iconCandidates":[
 "wireframe-terran-taurenspacemarineouthouse.png"
@@ -10194,7 +10201,7 @@
 "iconCandidates":[]
 },
 "ZagaraEnsnareMissile":{
-"nameZh":"陷阱飞刺",
+"nameZh":"诱捕飞弹",
 "icon":null,
 "iconCandidates":[]
 },
@@ -10244,14 +10251,14 @@
 ]
 },
 "AewynResearchFleetingEnergy":{
-"nameZh":"研究脱离能量",
+"nameZh":"研究瞬逝能量",
 "icon":"btn-ability-protoss-shadowblade.png",
 "iconCandidates":[
 "btn-ability-protoss-shadowblade.png"
 ]
 },
 "AewynResearchImperialChassis":{
-"nameZh":"研究皇权底盘",
+"nameZh":"研究帝国底盘",
 "icon":"btn-ability-protoss-stasistrap.png",
 "iconCandidates":[
 "btn-ability-protoss-stasistrap.png"
@@ -10365,7 +10372,7 @@
 ]
 },
 "AlarakConvergedConduit":{
-"nameZh":"研究融合管道",
+"nameZh":"研究聚能传导",
 "icon":"btn-upgrade-protoss-researchbosoniccore.png",
 "iconCandidates":[
 "btn-upgrade-protoss-researchbosoniccore.png"
@@ -10600,7 +10607,7 @@
 ]
 },
 "AresColossalHold":{
-"nameZh":"升级巨型仓库",
+"nameZh":"升级巨型货舱",
 "icon":"btn-upgrade-terran-jumpjets.png",
 "iconCandidates":[
 "btn-upgrade-terran-jumpjets.png",
@@ -10608,12 +10615,12 @@
 ]
 },
 "AresImperialAres":{
-"nameZh":"阿瑞斯帝国阿瑞斯",
+"nameZh":"帝国阿瑞斯",
 "icon":null,
 "iconCandidates":[]
 },
 "AresIsLevel7":{
-"nameZh":"是等级7",
+"nameZh":"达到7级",
 "icon":null,
 "iconCandidates":[]
 },
@@ -10897,14 +10904,14 @@
 "iconCandidates":[]
 },
 "ChampionAdvancedLegImplements":{
-"nameZh":"研究强健的大腿",
+"nameZh":"研究高级腿部组件",
 "icon":"btn-ability-protoss-charge-color.png",
 "iconCandidates":[
 "btn-ability-protoss-charge-color.png"
 ]
 },
 "ChampionAgilityMastery":{
-"nameZh":"敏捷掌握",
+"nameZh":"敏捷精通",
 "icon":"btn-upgrade-karax-energyregen200.png",
 "iconCandidates":[
 "btn-upgrade-karax-energyregen200.png"
@@ -10953,14 +10960,14 @@
 ]
 },
 "ChampionGlidingPlane":{
-"nameZh":"研究滑翔机",
+"nameZh":"研究灵能滑翔翼",
 "icon":"btn-ability-protoss-barrier-upgraded.png",
 "iconCandidates":[
 "btn-ability-protoss-barrier-upgraded.png"
 ]
 },
 "ChampionIntelligenceMastery":{
-"nameZh":"精通情报",
+"nameZh":"智力精通",
 "icon":"btn-ability-tychus-medic-restorativeburst.png",
 "iconCandidates":[
 "btn-ability-tychus-medic-restorativeburst.png"
@@ -10979,14 +10986,14 @@
 ]
 },
 "ChampionSingularityCharge":{
-"nameZh":"研究奇点电荷",
+"nameZh":"研究奇点充能",
 "icon":"btn-ability-protoss-blinkshieldrestore.png",
 "iconCandidates":[
 "btn-ability-protoss-blinkshieldrestore.png"
 ]
 },
 "ChampionStrengthMastery":{
-"nameZh":"力量掌握",
+"nameZh":"力量精通",
 "icon":"btn-ability-terran-superconcussive.png",
 "iconCandidates":[
 "btn-ability-terran-superconcussive.png"
@@ -11014,7 +11021,7 @@
 ]
 },
 "ChampionXelnagaPlating":{
-"nameZh":"研究石像铠甲",
+"nameZh":"研究萨尔那加护板",
 "icon":"btn-ability-protoss-forceofwill.png",
 "iconCandidates":[
 "btn-ability-protoss-forceofwill.png"
@@ -11028,7 +11035,7 @@
 ]
 },
 "ChewArmor":{
-"nameZh":"啃噬装甲",
+"nameZh":"秋伊护甲",
 "icon":null,
 "iconCandidates":[]
 },
@@ -11040,7 +11047,7 @@
 ]
 },
 "ChewChangeCollision":{
-"nameZh":"啃噬改变碰撞",
+"nameZh":"秋伊碰撞调整",
 "icon":null,
 "iconCandidates":[]
 },
@@ -11147,24 +11154,24 @@
 "iconCandidates":[]
 },
 "ChewbieGoDiscount":{
-"nameZh":"去吧秋比折扣",
+"nameZh":"去吧秋伊小跟班折扣",
 "icon":"btn-upgrade-terran-hisecautotracking.png",
 "iconCandidates":[
 "btn-upgrade-terran-hisecautotracking.png"
 ]
 },
 "ChewbieGoRange":{
-"nameZh":"去吧秋比范围",
+"nameZh":"去吧秋伊小跟班射程",
 "icon":null,
 "iconCandidates":[]
 },
 "ChewbieGoSearchArea":{
-"nameZh":"去吧秋比搜索区域",
+"nameZh":"去吧秋伊小跟班搜索范围",
 "icon":null,
 "iconCandidates":[]
 },
 "ChewbieGoTargetCount":{
-"nameZh":"去吧秋比目标数量",
+"nameZh":"去吧秋伊小跟班目标数量",
 "icon":null,
 "iconCandidates":[]
 },
@@ -11316,7 +11323,7 @@
 ]
 },
 "CritterLordPteragantuaStun":{
-"nameZh":"研究翼手龙猛击",
+"nameZh":"研究翼手龙击晕",
 "icon":"btn-upgrade-terran-nova-hellfiremissiles.png",
 "iconCandidates":[
 "btn-upgrade-terran-nova-hellfiremissiles.png"
@@ -11445,7 +11452,7 @@
 ]
 },
 "DOMScientist":{
-"nameZh":"支配者科学家",
+"nameZh":null,
 "icon":null,
 "iconCandidates":[]
 },
@@ -11622,14 +11629,14 @@
 ]
 },
 "DarkTemplarArmorLevel4":{
-"nameZh":"升级地面单位护甲等级 4",
+"nameZh":"升级生命等级 4",
 "icon":"btn-upgrade-protoss-groundarmorlevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundarmorlevel3.png"
 ]
 },
 "DarkTemplarArmorLevel5":{
-"nameZh":"升级地面单位护甲等级 5",
+"nameZh":"升级生命等级 5",
 "icon":"btn-upgrade-protoss-groundarmorlevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundarmorlevel3.png"
@@ -11652,7 +11659,7 @@
 ]
 },
 "DarkTemplarLearnInitiation":{
-"nameZh":"创始",
+"nameZh":"入门仪式",
 "icon":"btn-ability-zeratul-avatarofessence-devolutionwave.png",
 "iconCandidates":[
 "btn-ability-zeratul-avatarofessence-devolutionwave.png",
@@ -11668,7 +11675,7 @@
 ]
 },
 "DarkTemplarLearnRightOfPassage":{
-"nameZh":"联通仪式",
+"nameZh":"成年礼",
 "icon":"btn-ability-zeratul-avatarofessence-devolutionwave.png",
 "iconCandidates":[
 "btn-ability-zeratul-avatarofessence-devolutionwave.png",
@@ -11676,7 +11683,7 @@
 ]
 },
 "DarkTemplarResearchAdvancedLegImpements":{
-"nameZh":"研究先进的腿部骨骼",
+"nameZh":"研究进阶动力义肢",
 "icon":"btn-ability-protoss-charge-color.png",
 "iconCandidates":[
 "btn-ability-protoss-charge-color.png",
@@ -11706,7 +11713,7 @@
 ]
 },
 "DarkTemplarResearchMeldedBlade":{
-"nameZh":"研究融合刀片",
+"nameZh":"研究暗影融合之刃",
 "icon":"btn-upgrade-nova-sword.png",
 "iconCandidates":[
 "btn-upgrade-nova-sword.png",
@@ -11729,7 +11736,7 @@
 ]
 },
 "DarkTemplarResearchSwiftBlade":{
-"nameZh":"研究快速切片",
+"nameZh":"研究迅捷之刃",
 "icon":"btn-ability-protoss-shadowblade.png",
 "iconCandidates":[
 "btn-ability-protoss-shadowblade.png"
@@ -11744,35 +11751,35 @@
 ]
 },
 "DarkTemplarWeaponsLevel1":{
-"nameZh":"器械装备 等级 1",
+"nameZh":"武器等级 1",
 "icon":"btn-upgrade-protoss-groundweaponslevel1.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundweaponslevel1.png"
 ]
 },
 "DarkTemplarWeaponsLevel2":{
-"nameZh":"器械装备 等级 2",
+"nameZh":"武器等级 2",
 "icon":"btn-upgrade-protoss-groundweaponslevel2.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundweaponslevel2.png"
 ]
 },
 "DarkTemplarWeaponsLevel3":{
-"nameZh":"器械装备 等级 3",
+"nameZh":"武器等级 3",
 "icon":"btn-upgrade-protoss-groundweaponslevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundweaponslevel3.png"
 ]
 },
 "DarkTemplarWeaponsLevel4":{
-"nameZh":"升级地面单位武器等级 4",
+"nameZh":"升级武器等级 4",
 "icon":"btn-upgrade-protoss-groundweaponslevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundweaponslevel3.png"
 ]
 },
 "DarkTemplarWeaponsLevel5":{
-"nameZh":"升级地面单位武器等级 5",
+"nameZh":"升级武器等级 5",
 "icon":"btn-upgrade-protoss-groundweaponslevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundweaponslevel3.png"
@@ -11872,7 +11879,7 @@
 ]
 },
 "DropNextOrb":{
-"nameZh":"放下下一个元素球",
+"nameZh":"投放下一个元素球",
 "icon":"btn-ability-zeratul-topbar-directlegions.png",
 "iconCandidates":[
 "btn-ability-zeratul-topbar-directlegions.png"
@@ -11887,7 +11894,7 @@
 ]
 },
 "EMCSquareLevelUp":{
-"nameZh":"EMC方阵升级",
+"nameZh":"E=mc²升级",
 "icon":null,
 "iconCandidates":[]
 },
@@ -12388,14 +12395,14 @@
 ]
 },
 "HammerVikingRange":{
-"nameZh":"黑锤维京范围",
+"nameZh":"重锤维京射程",
 "icon":"btn-upgrade-raynor-phobosclassweaponssystem.png",
 "iconCandidates":[
 "btn-upgrade-raynor-phobosclassweaponssystem.png"
 ]
 },
 "HammerVikingSonarSystem":{
-"nameZh":"黑锤维京声纳系统",
+"nameZh":"重锤维京声纳系统",
 "icon":"btn-ability-hornerhan-raven-radar.png",
 "iconCandidates":[
 "btn-ability-hornerhan-raven-radar.png"
@@ -12476,7 +12483,7 @@
 ]
 },
 "HeliosPreserverToolkit":{
-"nameZh":"研究保护者升级包",
+"nameZh":"研究保护者工具包",
 "icon":"btn-ability-concentratedbeam.png",
 "iconCandidates":[
 "btn-ability-concentratedbeam.png"
@@ -12490,7 +12497,7 @@
 ]
 },
 "HeliosWindShift":{
-"nameZh":"研究风向",
+"nameZh":"研究风向转换",
 "icon":"btn-ability-protoss-energize.png",
 "iconCandidates":[
 "btn-ability-protoss-energize.png",
@@ -12761,19 +12768,19 @@
 ]
 },
 "JinaraBloodShields":{
-"nameZh":"研究血肉护盾",
+"nameZh":"研究鲜血护盾",
 "icon":"btn-upgrade-protoss-alarak-supplicantarmor.png",
 "iconCandidates":[
 "btn-upgrade-protoss-alarak-supplicantarmor.png"
 ]
 },
 "JinaraEmpowerMeDamage":{
-"nameZh":"赋能伤害",
+"nameZh":"EmpowerMe Damage",
 "icon":null,
 "iconCandidates":[]
 },
 "JinaraEmpowerMeDamage50":{
-"nameZh":"赋能伤害50",
+"nameZh":"EmpowerMe Damage50",
 "icon":null,
 "iconCandidates":[]
 },
@@ -12866,6 +12873,13 @@
 "icon":"btn-upgrade-protoss-alarak-supplicantextrashields.png",
 "iconCandidates":[
 "btn-upgrade-protoss-alarak-supplicantextrashields.png"
+]
+},
+"JunkerAerialLogistics":{
+"nameZh":"空中后勤",
+"icon":"btn-ability-terran-liftoff.png",
+"iconCandidates":[
+"btn-ability-terran-liftoff.png"
 ]
 },
 "JunkerAreaDefense":{
@@ -13017,7 +13031,7 @@
 "iconCandidates":[]
 },
 "JunkerKDCharges":{
-"nameZh":"KD集束炸药",
+"nameZh":"KD8炸弹",
 "icon":"btn-ability-terran-d8charge.png",
 "iconCandidates":[
 "btn-ability-terran-d8charge.png"
@@ -13167,7 +13181,7 @@
 ]
 },
 "JunkerReaperKDChargesAutoBuyEnabled":{
-"nameZh":"KD集束炸药自动购买偏好",
+"nameZh":"KD8炸弹自动购买偏好",
 "icon":null,
 "iconCandidates":[]
 },
@@ -13206,7 +13220,7 @@
 ]
 },
 "JunkerShockShellsAutoBuyEnabled":{
-"nameZh":"震荡弹自动购装偏好",
+"nameZh":"震荡弹自动购买偏好",
 "icon":null,
 "iconCandidates":[]
 },
@@ -13225,7 +13239,7 @@
 ]
 },
 "JunkerTwinTargetingAutoBuyEnabled":{
-"nameZh":"双目标锁定自动购装偏好",
+"nameZh":"双目标锁定自动购买偏好",
 "icon":null,
 "iconCandidates":[]
 },
@@ -13415,7 +13429,7 @@
 ]
 },
 "MarauderMineSpeed":{
-"nameZh":"掠夺雷速度",
+"nameZh":"掠夺者地雷速度",
 "icon":"btn-ability-hornerhan-widowmine-attackrange.png",
 "iconCandidates":[
 "btn-ability-hornerhan-widowmine-attackrange.png"
@@ -13482,6 +13496,11 @@
 "btn-upgrade-terran-hisecautotracking.png"
 ]
 },
+"MengskFlameDropSelected":{
+"nameZh":"已选择火焰兵空投",
+"icon":null,
+"iconCandidates":[]
+},
 "MengskHeroImprovedEngines":{
 "nameZh":"改良引擎",
 "icon":"btn-upgrade-terran-medivacemergencythrusters.png",
@@ -13510,6 +13529,11 @@
 "btn-unit-terran-troopermengskflamethrower.png"
 ]
 },
+"MengskNormalDropSelected":{
+"nameZh":"已选择普通士兵空投",
+"icon":null,
+"iconCandidates":[]
+},
 "MengskOrdnanceCargoLevel1":{
 "nameZh":"扩充炮组舱",
 "icon":"btn-building-terran-artillerymengsk.png",
@@ -13524,10 +13548,24 @@
 "btn-building-terran-artillerymengsk.png"
 ]
 },
+"MengskOrdnanceExpandedBlast":{
+"nameZh":"扩展爆破半径",
+"icon":"btn-building-terran-artillerymengsk.png",
+"iconCandidates":[
+"btn-building-terran-artillerymengsk.png"
+]
+},
 "MengskOrdnanceRagnarokUnlocked":{
 "nameZh":"蒙斯克等级22",
 "icon":null,
 "iconCandidates":[]
+},
+"MengskPrearmedTroopers":{
+"nameZh":"预武装士兵",
+"icon":null,
+"iconCandidates":[
+"btn-upgrade-mengsk-trooper-plasmarifle.png"
+]
 },
 "MengskRapidMobilization":{
 "nameZh":"快速动员",
@@ -13535,6 +13573,11 @@
 "iconCandidates":[
 "btn-upgrade-raynor-replenishablemagazine.png"
 ]
+},
+"MengskRocketDropSelected":{
+"nameZh":"已选择火箭兵空投",
+"icon":null,
+"iconCandidates":[]
 },
 "MengskSmartServos":{
 "nameZh":"高级变形系统",
@@ -13595,7 +13638,7 @@
 ]
 },
 "MiraCalldownPerimeter":{
-"nameZh":"研究召唤范围",
+"nameZh":"研究呼叫范围",
 "icon":"btn-upgrade-terran-medivacemergencythrusters.png",
 "iconCandidates":[
 "btn-upgrade-terran-medivacemergencythrusters.png"
@@ -13623,7 +13666,7 @@
 ]
 },
 "MiraHydrogenBomb":{
-"nameZh":"升级为大炸弹",
+"nameZh":"研究氢弹",
 "icon":"btn-ability-terran-nuclearstrike-color.png",
 "iconCandidates":[
 "btn-ability-terran-nuclearstrike-color.png"
@@ -13713,7 +13756,7 @@
 "iconCandidates":[]
 },
 "MiraSiegeBreakerSmartServos":{
-"nameZh":"研究高级变形系统",
+"nameZh":"研究智能伺服",
 "icon":"btn-upgrade-terran-transformationservos.png",
 "iconCandidates":[
 "btn-upgrade-terran-transformationservos.png"
@@ -13857,7 +13900,7 @@
 ]
 },
 "NightingaleExtraFlare":{
-"nameZh":"研究额外闪光",
+"nameZh":"研究额外照明弹",
 "icon":"btn-upgrade-karax-turretattackspeed.png",
 "iconCandidates":[
 "btn-upgrade-karax-turretattackspeed.png"
@@ -13871,7 +13914,7 @@
 ]
 },
 "NightingaleFluxVanes":{
-"nameZh":"研究通量叶片",
+"nameZh":"研究旋流叶片",
 "icon":"btn-upgrade-protoss-fluxvanes.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fluxvanes.png"
@@ -14028,7 +14071,7 @@
 ]
 },
 "NomadHoloNomad":{
-"nameZh":"游牧民全息游牧民",
+"nameZh":null,
 "icon":"btn-ability-tychus-odin.png",
 "iconCandidates":[
 "btn-ability-tychus-odin.png"
@@ -14065,7 +14108,7 @@
 ]
 },
 "NomadTelescopicRadar":{
-"nameZh":"研究望远镜",
+"nameZh":"研究望远镜雷达",
 "icon":"btn-upgrade-terran-superstimppack.png",
 "iconCandidates":[
 "btn-upgrade-terran-superstimppack.png",
@@ -14104,7 +14147,7 @@
 ]
 },
 "NovaAttackRangeUpgrade":{
-"nameZh":"升级武器范围",
+"nameZh":"升级武器射程",
 "icon":"btn-upgrade-terran-hisecautotracking.png",
 "iconCandidates":[
 "btn-upgrade-terran-hisecautotracking.png"
@@ -14132,7 +14175,7 @@
 ]
 },
 "NovaFocusedAccumulation":{
-"nameZh":"研究重点积累",
+"nameZh":"研究专注收集",
 "icon":"btn-upgrade-terran-plasmashot.png",
 "iconCandidates":[
 "btn-upgrade-terran-plasmashot.png"
@@ -14167,7 +14210,7 @@
 ]
 },
 "NovaHyperflexBoosters":{
-"nameZh":"研究无人机助推器",
+"nameZh":"研究超弹性助推器",
 "icon":"btn-upgrade-terran-jotunboosters.png",
 "iconCandidates":[
 "btn-upgrade-terran-jotunboosters.png"
@@ -14209,7 +14252,7 @@
 ]
 },
 "NovaMicrofilaments":{
-"nameZh":"研究治愈波纹",
+"nameZh":"研究微丝",
 "icon":"btn-upgrade-raynor-phobosclassweaponssystem.png",
 "iconCandidates":[
 "btn-upgrade-raynor-phobosclassweaponssystem.png"
@@ -14272,7 +14315,7 @@
 ]
 },
 "NovaUpgradeTinkerChassis":{
-"nameZh":"升级无人机机箱",
+"nameZh":"升级无人机底盘",
 "icon":"btn-upgrade-terran-shipplatinglevel2.png",
 "iconCandidates":[
 "btn-upgrade-terran-shipplatinglevel2.png"
@@ -14341,7 +14384,7 @@
 "iconCandidates":[]
 },
 "ProphetAugmentedExtractors":{
-"nameZh":"研究增强提取",
+"nameZh":"研究增强萃取器",
 "icon":"btn-ability-protoss-prismaticbeam-color.png",
 "iconCandidates":[
 "btn-ability-protoss-prismaticbeam-color.png"
@@ -14419,14 +14462,14 @@
 ]
 },
 "ProphetLunarAmulet":{
-"nameZh":"升级月护身符",
+"nameZh":"升级月之护身符",
 "icon":"btn-upgrade-protoss-khaydarinamulet.png",
 "iconCandidates":[
 "btn-upgrade-protoss-khaydarinamulet.png"
 ]
 },
 "ProphetMasterSeer":{
-"nameZh":"研究大师级视野",
+"nameZh":"研究洞察大师",
 "icon":"btn-ability-protoss-invulnerabilityshield.png",
 "iconCandidates":[
 "btn-ability-protoss-invulnerabilityshield.png",
@@ -14493,7 +14536,7 @@
 ]
 },
 "ProphetVolatileDetonators":{
-"nameZh":"研究扩散雷管",
+"nameZh":"研究高爆雷管",
 "icon":"btn-ability-protoss-targetlock.png",
 "iconCandidates":[
 "btn-ability-protoss-targetlock.png",
@@ -14518,28 +14561,28 @@
 ]
 },
 "PulsarBeamUpgrade1":{
-"nameZh":"升级脉冲光束等级 1",
+"nameZh":"升级脉冲星光束等级 1",
 "icon":"btn-upgrade-protoss-airweaponslevel1.png",
 "iconCandidates":[
 "btn-upgrade-protoss-airweaponslevel1.png"
 ]
 },
 "PulsarBeamUpgrade2":{
-"nameZh":"升级脉冲光束等级 2",
+"nameZh":"升级脉冲星光束等级 2",
 "icon":"btn-upgrade-protoss-airweaponslevel2.png",
 "iconCandidates":[
 "btn-upgrade-protoss-airweaponslevel2.png"
 ]
 },
 "PulsarBeamUpgrade3":{
-"nameZh":"升级脉冲光束等级 3",
+"nameZh":"升级脉冲星光束等级 3",
 "icon":"btn-upgrade-protoss-airweaponslevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-airweaponslevel3.png"
 ]
 },
 "PulsarBeamUpgrade4":{
-"nameZh":"升级脉冲光束等级 4",
+"nameZh":"升级脉冲星光束等级 4",
 "icon":"btn-upgrade-protoss-airweaponslevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-airweaponslevel3.png"
@@ -14779,14 +14822,14 @@
 ]
 },
 "RaszagalResearchHighHonorArmor":{
-"nameZh":"授予至高荣耀护甲",
+"nameZh":"授予高等荣誉装甲",
 "icon":"btn-upgrade-mengsk-armory-smartservos.png",
 "iconCandidates":[
 "btn-upgrade-mengsk-armory-smartservos.png"
 ]
 },
 "RaszagalResearchHoldTheLine":{
-"nameZh":"强化战线",
+"nameZh":"强化防线",
 "icon":"btn-ability-protoss-blinkshieldrestore.png",
 "iconCandidates":[
 "btn-ability-protoss-blinkshieldrestore.png"
@@ -14877,28 +14920,28 @@
 ]
 },
 "RattlesnakeArmor1":{
-"nameZh":"升级护甲等级1",
+"nameZh":"升级护甲等级 1",
 "icon":"btn-ability-hornerhan-mechbioarmorupgrades-a.png",
 "iconCandidates":[
 "btn-ability-hornerhan-mechbioarmorupgrades-a.png"
 ]
 },
 "RattlesnakeArmor2":{
-"nameZh":"升级护甲等级2",
+"nameZh":"升级护甲等级 2",
 "icon":"btn-ability-hornerhan-mechbioarmorupgrades-b.png",
 "iconCandidates":[
 "btn-ability-hornerhan-mechbioarmorupgrades-b.png"
 ]
 },
 "RattlesnakeArmor3":{
-"nameZh":"升级至护甲等级 3",
+"nameZh":"升级护甲等级 3",
 "icon":"btn-ability-hornerhan-mechbioarmorupgrades-c.png",
 "iconCandidates":[
 "btn-ability-hornerhan-mechbioarmorupgrades-c.png"
 ]
 },
 "RattlesnakeArmor4":{
-"nameZh":"升级护甲 4",
+"nameZh":"升级护甲等级 4",
 "icon":"btn-ability-hornerhan-mechbioarmorupgrades-c.png",
 "iconCandidates":[
 "btn-ability-hornerhan-mechbioarmorupgrades-c.png"
@@ -14933,7 +14976,7 @@
 ]
 },
 "RattlesnakeAttack4":{
-"nameZh":"升级武器 4",
+"nameZh":"升级武器等级 4",
 "icon":"btn-ability-hornerhan-mechbioweaponupgrades-c.png",
 "iconCandidates":[
 "btn-ability-hornerhan-mechbioweaponupgrades-c.png"
@@ -14975,7 +15018,7 @@
 ]
 },
 "RattlesnakeHammerMunitions":{
-"nameZh":"购买重锤军械",
+"nameZh":"购买重锤弹药",
 "icon":"btn-upgrade-tychus-marauder-hammermunitions.png",
 "iconCandidates":[
 "btn-upgrade-tychus-marauder-hammermunitions.png"
@@ -15029,7 +15072,7 @@
 ]
 },
 "ResearchAcceleratedReload":{
-"nameZh":"研究加速超载",
+"nameZh":"研究加速装填",
 "icon":"btn-upgrade-terran-magfieldaccelerator.png",
 "iconCandidates":[
 "btn-upgrade-terran-magfieldaccelerator.png"
@@ -15074,7 +15117,7 @@
 ]
 },
 "ResearchDrillingClaws":{
-"nameZh":"研究激光利爪",
+"nameZh":"研究钻地之爪",
 "icon":"btn-upgrade-terran-researchdrillingclaws.png",
 "iconCandidates":[
 "btn-upgrade-terran-researchdrillingclaws.png"
@@ -15113,7 +15156,7 @@
 ]
 },
 "ResearchPlasmaFilaments":{
-"nameZh":"研究等离子纤体",
+"nameZh":"研究等离子灯丝",
 "icon":"btn-ability-protoss-chargedblast.png",
 "iconCandidates":[
 "btn-ability-protoss-chargedblast.png",
@@ -15121,7 +15164,7 @@
 ]
 },
 "ResearchReinforcedMaterials":{
-"nameZh":"研究增强材料",
+"nameZh":"研究强化材料",
 "icon":"btn-ability-protoss-doubleshieldrecharge.png",
 "iconCandidates":[
 "btn-ability-protoss-doubleshieldrecharge.png",
@@ -15182,7 +15225,7 @@
 ]
 },
 "ScientistCombatShield":{
-"nameZh":"研究战斗盾牌",
+"nameZh":"研究作战盾牌",
 "icon":"btn-techupgrade-terran-combatshield-color.png",
 "iconCandidates":[
 "btn-techupgrade-terran-combatshield-color.png"
@@ -15197,7 +15240,7 @@
 ]
 },
 "ScientistInfernalFlamethrower":{
-"nameZh":"研究地狱火焰喷射器",
+"nameZh":"研究地狱火喷射器",
 "icon":"btn-upgrade-terran-infernalpreigniter.png",
 "iconCandidates":[
 "btn-upgrade-terran-infernalpreigniter.png",
@@ -15234,7 +15277,7 @@
 ]
 },
 "ScientistNeosteelFrame":{
-"nameZh":"研究新型合金钢构架",
+"nameZh":"研究新钢结构",
 "icon":"btn-upgrade-terran-neosteelframe.png",
 "iconCandidates":[
 "btn-upgrade-terran-neosteelframe.png"
@@ -15272,7 +15315,7 @@
 ]
 },
 "ScientistTerexAirSystems":{
-"nameZh":"研究特雷克斯空气系统",
+"nameZh":"研究特雷克斯航空系统",
 "icon":"btn-ability-terran-hercules-tacticaljump.png",
 "iconCandidates":[
 "btn-ability-terran-hercules-tacticaljump.png",
@@ -15374,7 +15417,7 @@
 ]
 },
 "ScionCelestialCore":{
-"nameZh":"研究「天空核心」",
+"nameZh":"研究「天界核心」",
 "icon":"btn-ability-protoss-invulnerabilityshield.png",
 "iconCandidates":[
 "btn-ability-protoss-invulnerabilityshield.png",
@@ -15406,7 +15449,7 @@
 ]
 },
 "ScionFluxVanes":{
-"nameZh":"研究「璇流叶片」",
+"nameZh":"研究「旋流叶片」",
 "icon":"btn-upgrade-protoss-fluxvanes.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fluxvanes.png",
@@ -15635,14 +15678,14 @@
 "iconCandidates":[]
 },
 "SelendisProbeToolkit":{
-"nameZh":"研究“探鸡工具包”",
+"nameZh":"研究探机工具包",
 "icon":"btn-upgrade-protoss-fluxvanes.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fluxvanes.png"
 ]
 },
 "SelendisResearchPlasmaFilaments":{
-"nameZh":"研究等离子纤体",
+"nameZh":"研究等离子灯丝",
 "icon":"btn-ability-protoss-chargedblast.png",
 "iconCandidates":[
 "btn-ability-protoss-chargedblast.png",
@@ -15650,7 +15693,7 @@
 ]
 },
 "SelendisResearchReinforcedMaterials":{
-"nameZh":"研究强化材质",
+"nameZh":"研究强化材料",
 "icon":"btn-ability-protoss-doubleshieldrecharge.png",
 "iconCandidates":[
 "btn-ability-protoss-doubleshieldrecharge.png",
@@ -15658,7 +15701,7 @@
 ]
 },
 "SelendisSkin":{
-"nameZh":"净化者塞兰迪斯皮肤",
+"nameZh":null,
 "icon":null,
 "iconCandidates":[]
 },
@@ -15735,7 +15778,7 @@
 ]
 },
 "SgtHammerThorsonShieldSvalinn":{
-"nameZh":"斯梵林之盾-Ασπίδα Σβάλιν",
+"nameZh":"斯梵林之盾",
 "icon":"btn-upgrade-terran-nova-personaldefensivematrix.png",
 "iconCandidates":[
 "btn-upgrade-terran-nova-personaldefensivematrix.png"
@@ -15849,35 +15892,35 @@
 ]
 },
 "SjlerkBlinkDamageTargetAmount":{
-"nameZh":"闪现伤害的锁敌数量",
+"nameZh":"闪现伤害目标数量",
 "icon":"btn-ability-zeratul-stalker-predectiveblink.png",
 "iconCandidates":[
 "btn-ability-zeratul-stalker-predectiveblink.png"
 ]
 },
 "SjlerkChainReactionDamage1":{
-"nameZh":"链式反应 1",
+"nameZh":"链式反应升级 1",
 "icon":"btn-ability-swarm-kerrigan-chainreaction.png",
 "iconCandidates":[
 "btn-ability-swarm-kerrigan-chainreaction.png"
 ]
 },
 "SjlerkChainReactionDamage2":{
-"nameZh":"链式反应 2",
+"nameZh":"链式反应升级 2",
 "icon":"btn-ability-swarm-kerrigan-chainreaction.png",
 "iconCandidates":[
 "btn-ability-swarm-kerrigan-chainreaction.png"
 ]
 },
 "SjlerkChainReactionDamage3":{
-"nameZh":"链式反应 3",
+"nameZh":"链式反应升级 3",
 "icon":"btn-ability-swarm-kerrigan-chainreaction.png",
 "iconCandidates":[
 "btn-ability-swarm-kerrigan-chainreaction.png"
 ]
 },
 "SjlerkChainReactionDamage4":{
-"nameZh":"链式反应 4",
+"nameZh":"链式反应升级 4",
 "icon":"btn-ability-swarm-kerrigan-chainreaction.png",
 "iconCandidates":[
 "btn-ability-swarm-kerrigan-chainreaction.png"
@@ -16313,7 +16356,7 @@
 ]
 },
 "StormOrbLevelTooHigh":{
-"nameZh":"风暴法球等级过高",
+"nameZh":"雷元素球等级过高",
 "icon":null,
 "iconCandidates":[]
 },
@@ -16359,7 +16402,7 @@
 ]
 },
 "StukovDeepSight":{
-"nameZh":"进化远见",
+"nameZh":"进化深邃视野",
 "icon":"btn-upgrade-zerg-swarmfrenzy.png",
 "iconCandidates":[
 "btn-upgrade-zerg-swarmfrenzy.png",
@@ -16367,14 +16410,14 @@
 ]
 },
 "StukovIncreaseSupply1":{
-"nameZh":"增加人口 1",
+"nameZh":"增加补给 1",
 "icon":"btn-upgrade-zerg-rapidincubation.png",
 "iconCandidates":[
 "btn-upgrade-zerg-rapidincubation.png"
 ]
 },
 "StukovIncreaseSupply2":{
-"nameZh":"增加人口 2",
+"nameZh":"增加补给 2",
 "icon":"btn-upgrade-zerg-rapidincubation.png",
 "iconCandidates":[
 "btn-upgrade-zerg-rapidincubation.png"
@@ -16412,7 +16455,7 @@
 ]
 },
 "StukovLongBolt":{
-"nameZh":"进化加长炮管",
+"nameZh":"进化长程飞弹",
 "icon":"btn-upgrade-zerg-abathur-devourer-corrosivespray.png",
 "iconCandidates":[
 "btn-upgrade-zerg-abathur-devourer-corrosivespray.png",
@@ -16436,7 +16479,7 @@
 ]
 },
 "StukovRobustConstitution":{
-"nameZh":"进化活力构筑",
+"nameZh":"进化强健体质",
 "icon":"btn-upgrade-zerg-organiccarapace.png",
 "iconCandidates":[
 "btn-upgrade-zerg-organiccarapace.png",
@@ -16444,7 +16487,7 @@
 ]
 },
 "StukovThoracicLaunchers":{
-"nameZh":"进化的胸腔发射器",
+"nameZh":"进化胸腔发射器",
 "icon":"btn-upgrade-zerg-pressurizedglands.png",
 "iconCandidates":[
 "btn-upgrade-zerg-pressurizedglands.png",
@@ -16513,7 +16556,7 @@
 ]
 },
 "SwannAphorixBeam":{
-"nameZh":"研究【阿弗里克斯光柱】",
+"nameZh":"研究阿弗里克斯光柱",
 "icon":"btn-upgrade-swann-improvedburstlaser.png",
 "iconCandidates":[
 "btn-upgrade-swann-improvedburstlaser.png",
@@ -16624,7 +16667,7 @@
 ]
 },
 "SwannTurretWeaponLevel1":{
-"nameZh":"器械装备 等级 1",
+"nameZh":"炮塔武器等级 1",
 "icon":"btn-upgrade-terran-infantryweaponslevel1.png",
 "iconCandidates":[
 "btn-upgrade-terran-infantryweaponslevel1.png",
@@ -16632,7 +16675,7 @@
 ]
 },
 "SwannTurretWeaponLevel2":{
-"nameZh":"器械装备 等级 2",
+"nameZh":"炮塔武器等级 2",
 "icon":"btn-upgrade-terran-infantryweaponslevel2.png",
 "iconCandidates":[
 "btn-upgrade-terran-infantryweaponslevel2.png",
@@ -16641,7 +16684,7 @@
 ]
 },
 "SwannTurretWeaponLevel3":{
-"nameZh":"器械装备 等级 3",
+"nameZh":"炮塔武器等级 3",
 "icon":"btn-upgrade-terran-infantryweaponslevel3.png",
 "iconCandidates":[
 "btn-upgrade-terran-infantryweaponslevel3.png",
@@ -16650,7 +16693,7 @@
 ]
 },
 "SwannTurretWeaponLevel4":{
-"nameZh":"器械装备 等级 4",
+"nameZh":"炮塔武器等级 4",
 "icon":"btn-upgrade-terran-infantryweaponslevel3.png",
 "iconCandidates":[
 "btn-upgrade-terran-infantryweaponslevel3.png",
@@ -16659,14 +16702,14 @@
 ]
 },
 "SwannUltracharge":{
-"nameZh":"研究【超过载】",
+"nameZh":"研究极致超充能",
 "icon":"btn-upgrade-terran-enhancedmunitions.png",
 "iconCandidates":[
 "btn-upgrade-terran-enhancedmunitions.png"
 ]
 },
 "SwannVisionGoggles":{
-"nameZh":"研究【多面视觉】",
+"nameZh":"研究侦测护目镜",
 "icon":"btn-ability-protoss-hallucination-color.png",
 "iconCandidates":[
 "btn-ability-protoss-hallucination-color.png"
@@ -16913,7 +16956,7 @@
 ]
 },
 "TankRange":{
-"nameZh":"坦克范围",
+"nameZh":"坦克射程",
 "icon":"btn-upgrade-mengsk-engineeringbay-improvedartilleryrange.png",
 "iconCandidates":[
 "btn-upgrade-mengsk-engineeringbay-improvedartilleryrange.png"
@@ -16948,7 +16991,7 @@
 ]
 },
 "TechnicianArsenalBuff1":{
-"nameZh":"研究技术武库法术",
+"nameZh":"研究科技军械库法术",
 "icon":"btn-progression-mengsk-02-expandedarsenal.png",
 "iconCandidates":[
 "btn-progression-mengsk-02-expandedarsenal.png",
@@ -16956,7 +16999,7 @@
 ]
 },
 "TechnicianArsenalBuff2":{
-"nameZh":"研究技术武库法术",
+"nameZh":"研究科技军械库法术",
 "icon":"btn-progression-mengsk-02-expandedarsenal.png",
 "iconCandidates":[
 "btn-progression-mengsk-02-expandedarsenal.png",
@@ -17107,7 +17150,7 @@
 ]
 },
 "TechnicianTechnologyArsenalCap":{
-"nameZh":"研究技术武库上限",
+"nameZh":"研究科技军械库上限",
 "icon":"btn-unit-terran-sabotagedroneblackops.png",
 "iconCandidates":[
 "btn-unit-terran-sabotagedroneblackops.png",
@@ -17150,35 +17193,35 @@
 ]
 },
 "TechnicianTowerRange1":{
-"nameZh":"研究塔范围",
+"nameZh":"研究炮塔射程",
 "icon":"btn-upgrade-protoss-fenix-scoutchampionrange.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fenix-scoutchampionrange.png"
 ]
 },
 "TechnicianTowerRange2":{
-"nameZh":"研究塔范围",
+"nameZh":"研究炮塔射程",
 "icon":"btn-upgrade-protoss-fenix-scoutchampionrange.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fenix-scoutchampionrange.png"
 ]
 },
 "TechnicianTowerRange3":{
-"nameZh":"研究塔范围",
+"nameZh":"研究炮塔射程",
 "icon":"btn-upgrade-protoss-fenix-scoutchampionrange.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fenix-scoutchampionrange.png"
 ]
 },
 "TechnicianTowerRange4":{
-"nameZh":"研究塔范围",
+"nameZh":"研究炮塔射程",
 "icon":"btn-upgrade-protoss-fenix-scoutchampionrange.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fenix-scoutchampionrange.png"
 ]
 },
 "TechnicianTowerRange5":{
-"nameZh":"研究塔范围",
+"nameZh":"研究炮塔射程",
 "icon":"btn-upgrade-protoss-fenix-scoutchampionrange.png",
 "iconCandidates":[
 "btn-upgrade-protoss-fenix-scoutchampionrange.png"
@@ -18060,7 +18103,7 @@
 ]
 },
 "WardenArmorLevel5":{
-"nameZh":"升级地面单位护甲等级 5",
+"nameZh":"升级生命等级 5",
 "icon":"btn-upgrade-protoss-groundarmorlevel3.png",
 "iconCandidates":[
 "btn-upgrade-protoss-groundarmorlevel3.png",
@@ -18284,7 +18327,7 @@
 ]
 },
 "WarfieldResearchConcentratedDisruptors":{
-"nameZh":"研究集中破坏者",
+"nameZh":"研究浓缩干扰器",
 "icon":"btn-upgrade-tychus-ghost-neuraldisruptor.png",
 "iconCandidates":[
 "btn-upgrade-tychus-ghost-neuraldisruptor.png"

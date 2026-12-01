@@ -8,13 +8,13 @@
   "KerriganManaBurn": {
     "nameZh": "能量反蚀",
     "nameEn": "Mana Burn",
-    "tooltip": "根据目标的最大能量汲取其能量。<n/><c val=\"FF8080\">若目标当前能量达到 1000 或以上，此技能将改为汲取 1000 点能量。</c><n/><c val=\"ff6161\">在 30 秒内无法对同一目标再次施放。</c><n/><c val=\"8FC7FF\">汲取能量:</c> <c val=\"8FC7FF\">40%</c>|<c val=\"8FC7FF\">50%</c>|<c val=\"8FC7FF\">60%</c>|<c val=\"8FC7FF\">70%</c><n/><c val=\"E6E6E6\">射程: </c><c val=\"E6E6E6\">5</c>|<c val=\"E6E6E6\">6</c>|<c val=\"E6E6E6\">7</c>|<c val=\"E6E6E6\">8</c><n/><c val=\"8FC7FF\">能量消耗: 25 </c><n/><c val=\"E6E6E6\">冷却时间: 10s</c>",
+    "tooltip": "根据目标的最大能量汲取其能量。<n/><c val=\"FF8080\">若目标当前能量达到 1000 或以上，此技能将改为汲取 1000 点能量。</c><n/><c val=\"ff6161\">在 30 秒内无法对同一目标再次施放。</c><n/><c val=\"8FC7FF\">汲取能量：</c> <c val=\"8FC7FF\">40%</c>|<c val=\"8FC7FF\">50%</c>|<c val=\"8FC7FF\">60%</c>|<c val=\"8FC7FF\">70%</c><n/><c val=\"E6E6E6\">射程： </c><c val=\"E6E6E6\">5</c>|<c val=\"E6E6E6\">6</c>|<c val=\"E6E6E6\">7</c>|<c val=\"E6E6E6\">8</c><n/><c val=\"8FC7FF\">能量消耗： 25 </c><n/><c val=\"E6E6E6\">冷却时间： 10秒</c>",
     "icon": "btn-ability-zerg-corrosiveblast.png"
   },
   "KerriganFungalGrowth": {
-    "nameZh": "霉菌滋生",
+    "nameZh": "真菌滋生",
     "nameEn": "Fungal Growth",
-    "tooltip": "定身目标单位。但是目标单位仍然能够使用闪现，或者释放技能。<n/><c val=\"E6E6E6\">定身持续时间: 2s</c><n/><c val=\"E6E6E6\">冷却时间:</c><c val=\"E6E6E6\">60s</c>|<c val=\"E6E6E6\">50s</c>|<c val=\"E6E6E6\">40s</c>|<c val=\"E6E6E6\">30s</c><n/><c val=\"8FC7FF\">能量消耗: </c><c val=\"8FC7FF\">50</c>|<c val=\"8FC7FF\">40</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">20</c>",
+    "tooltip": "定身目标单位。但是目标单位仍然能够使用闪现，或者释放技能。<n/><c val=\"E6E6E6\">定身持续时间：2秒</c><n/><c val=\"E6E6E6\">冷却时间：</c><c val=\"E6E6E6\">60秒</c>|<c val=\"E6E6E6\">50秒</c>|<c val=\"E6E6E6\">40秒</c>|<c val=\"E6E6E6\">30秒</c><n/><c val=\"8FC7FF\">能量消耗： </c><c val=\"8FC7FF\">50</c>|<c val=\"8FC7FF\">40</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">20</c>",
     "icon": "btn-ability-zerg-fungalgrowth-color.png"
   },
   "DehakaDash": {
@@ -24,7 +24,7 @@
     "icon": "btn-ability-dehaka-crashingcharge.png",
     "perHero": {
       "Kerrigan": {
-        "nameZh": "灵能冲击",
+        "nameZh": "灵能突袭",
         "tooltip": "突进",
         "icon": "btn-ability-kerrigan-psychicshift.png"
       },
@@ -38,7 +38,7 @@
   "KerriganTeleport": {
     "nameZh": "传送",
     "nameEn": "Teleport",
-    "tooltip": "传送至目标友方建筑。<n/><c val=\"E6E6E6\">冷却:</c> <c val=\"E6E6E6\">120s</c>|<c val=\"E6E6E6\">90s</c>|<c val=\"E6E6E6\">60s</c>|<c val=\"E6E6E6\">30s</c><n/><c val=\"8FC7FF\">能量消耗: </c><c val=\"8FC7FF\">50</c>|<c val=\"8FC7FF\">40</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">20</c>",
+    "tooltip": "传送至目标友方建筑。<n/><c val=\"E6E6E6\">冷却时间：</c> <c val=\"E6E6E6\">120秒</c>|<c val=\"E6E6E6\">90秒</c>|<c val=\"E6E6E6\">60秒</c>|<c val=\"E6E6E6\">30秒</c><n/><c val=\"8FC7FF\">能量消耗： </c><c val=\"8FC7FF\">50</c>|<c val=\"8FC7FF\">40</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">20</c>",
     "icon": "btn-ability-protoss-massrecall.png"
   },
   "KerriganPrimalRoar": {
@@ -104,7 +104,7 @@
   "AscendantBlink": {
     "nameZh": "闪现",
     "nameEn": "Blink",
-    "tooltip": "晋升者可以快速连续闪现几次，但必须等待更长时间才能恢复使用的冷却。",
+    "tooltip": "晋升者可以快速连续闪现多次，但需要更长时间才能恢复消耗的充能次数。",
     "icon": "btn-ability-protoss-blink-color.png"
   },
   "AscendantAscend": {
@@ -138,18 +138,18 @@
     "icon": "btn-ability-terran-unloadall.png"
   },
   "AresEmergencyThrusters": {
-    "nameZh": "后燃充能",
+    "nameZh": "激活加力燃烧室",
     "nameEn": "Emergency Thrusters",
-    "tooltip": "短时间增加阿瑞斯的移动速度！\n\n狂飙开始！涡轮全送！",
+    "tooltip": "暂时提高阿瑞斯的移动速度。\n\n全速前进！",
     "icon": "btn-upgrade-terran-medivacemergencythrusters.png",
     "perHero": {
       "Andor": {
-        "nameZh": "后燃助推器",
+        "nameZh": "激活加力燃烧室",
         "tooltip": "短时间内大幅增加亚顿移动速度。",
         "icon": "btn-upgrade-terran-medivacemergencythrusters.png"
       },
       "Nomad": {
-        "nameZh": "后燃充能",
+        "nameZh": "点燃辅助推进器",
         "tooltip": "短时间增加游牧民的移动速度",
         "icon": "btn-upgrade-terran-medivacemergencythrusters.png"
       }
@@ -181,13 +181,13 @@
   "StukovInfestedCivilians": {
     "nameZh": "生产被感染的平民",
     "nameEn": "Infested Civilian",
-    "tooltip": "补给消耗:<c val=\"FF0000\">2.5</c><n/>生产 <c val=\"FFFF00\">5</c>被感染的平民。他们可以用来击杀小狗（为什么要杀萌萌狗！）或阻挡虫族英雄。<n/><c val=\"#ColorAttackInfo\">可以对地。",
+    "tooltip": "补给消耗：<c val=\"FF0000\">2.5</c><n/>生产<c val=\"FFFF00\">5</c>名被感染的平民。他们适合用于击杀落单的跳虫并阻挡敌方单位的路径。<n/><c val=\"#ColorAttackInfo\">可以对地。",
     "icon": "btn-unit-zerg-infestedcolonist.png"
   },
   "StukovSpawnNaktul": {
-    "nameZh": "生产虫后",
+    "nameZh": "孵化纳克图尔",
     "nameEn": "Spawn Naktul",
-    "tooltip": "补给消耗: <c val=\"FF0000\">10</c><n/>可以生产除纳克图尔之外斯托科夫的全部单位（老婆）。纳克图尔的生产技能带有冷却时间，限制出兵速度。<n/><c val=\"#ColorAttackInfo\">可以对地或对空。",
+    "tooltip": "补给消耗：<c val=\"FF0000\">10</c><n/>可以生产除纳克图尔之外斯托科夫的全部单位。纳克图尔的生产技能带有冷却时间，限制出兵速度。<n/><c val=\"#ColorAttackInfo\">可以对地或对空。",
     "icon": "btn-unit-zerg-queen.png"
   },
   "StukovSprint": {
@@ -205,7 +205,7 @@
   "StukovInfestedRavager": {
     "nameZh": "生产破坏者",
     "nameEn": "Infested Ravager",
-    "tooltip": "补给消耗: <c val=\"FF0000\">4</c> <n/>生成破坏者，远程战斗单位。<n/><c val=\"#ColorAttackInfo\">可以对地。</c>",
+    "tooltip": "补给消耗：<c val=\"FF0000\">4</c> <n/>生产破坏者。远程作战单位。<n/><c val=\"#ColorAttackInfo\">可以对地。</c>",
     "icon": "btn-unit-zerg-ravager.png"
   },
   "StukovInfestedAberration": {
@@ -238,9 +238,9 @@
     "tooltip": "将目标区域内所有友方单位传送至所选的星灵枢纽。"
   },
   "ZagaraEnsnare": {
-    "nameZh": "陷阱",
+    "nameZh": "诱捕",
     "nameEn": "Ensnare",
-    "tooltip": "发射一个不会被阻挡的陷阱网，短时间内减少受影响的敌方单位的攻击速度和移动速度。陷阱网不影响友方英雄单位。<n/><c val=\"00FF00\">减少的移动和攻击速度: -50%</c><n/><c val=\"FFFFFF\">持续时间: 6 秒。</c><n/><c val=\"BB77FF\">能量消耗: 40</c><n/><c val=\"FFFF00\">冷却时间: </c><c val=\"FFFF00\" validator=\"EnsnareLevel1\">50s</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel2\">40s</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel3\">30s</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel4\">25s</c><n/><c val=\"FFFF00\">范围:</c> <c val=\"FFFF00\" validator=\"EnsnareLevel1\">8</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel2\">8</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel3\">9</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel4\">9</c><n/><c val=\"FFFF00\">半径: 1.5</c>",
+    "tooltip": "发射一枚无法阻挡的诱捕飞弹，暂时降低命中敌方单位的攻击速度和移动速度。诱捕不会影响友方英雄单位。<n/><c val=\"00FF00\">攻击和移动速度降低：50%</c><n/><c val=\"FFFFFF\">持续时间：6 秒。</c><n/><c val=\"BB77FF\">能量消耗：40</c><n/><c val=\"FFFF00\">冷却时间：</c><c val=\"FFFF00\" validator=\"EnsnareLevel1\">50秒</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel2\">40秒</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel3\">30秒</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel4\">25秒</c><n/><c val=\"FFFF00\">射程：</c> <c val=\"FFFF00\" validator=\"EnsnareLevel1\">8</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel2\">8</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel3\">9</c>|<c val=\"FFFF00\" validator=\"EnsnareLevel4\">9</c><n/><c val=\"FFFF00\">半径：1.5</c>",
     "icon": "btn-ability-zerg-rapidregeneration-color.png"
   },
   "ZagaraCreepTeleport": {
@@ -293,37 +293,37 @@
   "NomadSeekerMissile": {
     "nameZh": "猎杀飞弹",
     "nameEn": "Seeker Missile",
-    "tooltip": "锁定一名敌方单位并在追上后爆炸。<n/><c val=\"FF6161\">伤害</c>: /// (+10%*英雄等级)<n/>消耗: 30/35/40/45",
+    "tooltip": "锁定一名敌方单位并在追上后爆炸。<n/><c val=\"FF6161\">伤害</c>: /// （每级英雄+10%伤害）<n/>能量消耗： 30/35/40/45",
     "icon": "btn-ability-terran-huntermissile-color.png"
   },
   "NomadBuildAutoTurret": {
     "nameZh": "自动炮塔",
     "nameEn": "Place Auto Turret",
-    "tooltip": "建造一个自动炮台。<n/><c val=\"008000\">炮台生命值</c>：<c val=\"008000\" validator=\"NomadAutoTurretLevel1\">100</c>|<c val=\"008000\" validator=\"NomadAutoTurretLevel2\">300</c>|<c val=\"008000\" validator=\"NomadAutoTurretLevel3\">800</c>|<c val=\"008000\" validator=\"NomadAutoTurretLevel4\">2000</c><n/><c val=\"FF0000\">炮台伤害</c>：<c val=\"FF0000\" validator=\"NomadAutoTurretLevel1\">15</c>|<c val=\"FF0000\" validator=\"NomadAutoTurretLevel2\">50</c>|<c val=\"FF0000\" validator=\"NomadAutoTurretLevel3\">100</c>|<c val=\"FF0000\" validator=\"NomadAutoTurretLevel4\">200</c><n/><c val=\"FF8040\">炮台攻击速度</c>：<c val=\"FF8040\" validator=\"NomadAutoTurretLevel1\">1.3</c>|<c val=\"FF8040\" validator=\"NomadAutoTurretLevel2\">0.7</c>|<c val=\"FF8040\" validator=\"NomadAutoTurretLevel3\">0.5</c>|<c val=\"FF8040\" validator=\"NomadAutoTurretLevel4\">0.3</c><n/><c val=\"FFFF00\"> 炮台攻击射程 </c>：<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel1\">6</c>|<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel2\">6</c>|<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel3\">7</c>|<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel4\">7</c><n/><c val=\"FF8080\">炮台视野范围</c>：<c val=\"FF8080\" validator=\"NomadAutoTurretLevel1\">2</c>|<c val=\"FF8080\" validator=\"NomadAutoTurretLevel2\">4</c>|<c val=\"FF8080\" validator=\"NomadAutoTurretLevel3\">6</c>|<c val=\"FF8080\" validator=\"NomadAutoTurretLevel4\">8</c><n/><c val=\"0080FF\">冷却时间</c>：5",
+    "tooltip": "建造一个自动炮塔。<n/><c val=\"008000\">炮塔生命值</c>：<c val=\"008000\" validator=\"NomadAutoTurretLevel1\">100</c>|<c val=\"008000\" validator=\"NomadAutoTurretLevel2\">300</c>|<c val=\"008000\" validator=\"NomadAutoTurretLevel3\">800</c>|<c val=\"008000\" validator=\"NomadAutoTurretLevel4\">2000</c><n/><c val=\"FF0000\">炮塔伤害</c>：<c val=\"FF0000\" validator=\"NomadAutoTurretLevel1\">15</c>|<c val=\"FF0000\" validator=\"NomadAutoTurretLevel2\">50</c>|<c val=\"FF0000\" validator=\"NomadAutoTurretLevel3\">100</c>|<c val=\"FF0000\" validator=\"NomadAutoTurretLevel4\">200</c><n/><c val=\"FF8040\">炮塔攻击速度</c>：<c val=\"FF8040\" validator=\"NomadAutoTurretLevel1\">1.3</c>|<c val=\"FF8040\" validator=\"NomadAutoTurretLevel2\">0.7</c>|<c val=\"FF8040\" validator=\"NomadAutoTurretLevel3\">0.5</c>|<c val=\"FF8040\" validator=\"NomadAutoTurretLevel4\">0.3</c><n/><c val=\"FFFF00\"> 炮塔攻击射程 </c>：<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel1\">6</c>|<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel2\">6</c>|<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel3\">7</c>|<c val=\"FFFF00\" validator=\"NomadAutoTurretLevel4\">7</c><n/><c val=\"FF8080\">炮塔视野范围</c>：<c val=\"FF8080\" validator=\"NomadAutoTurretLevel1\">2</c>|<c val=\"FF8080\" validator=\"NomadAutoTurretLevel2\">4</c>|<c val=\"FF8080\" validator=\"NomadAutoTurretLevel3\">6</c>|<c val=\"FF8080\" validator=\"NomadAutoTurretLevel4\">8</c><n/><c val=\"0080FF\">冷却时间</c>：5",
     "icon": "btn-building-terran-autoturret.png"
   },
   "NomadPlacePointDefenseDrone": {
     "nameZh": "定点防御无人机",
     "nameEn": "Place Point Defense Drone",
-    "tooltip": "生成一个定点防御无人机，拦截附近的远程攻击。<n/><c val=\"FFFF00\">冷却时间：</c> 20秒/20秒/20秒/20秒<n/><c val=\"BB77FF\">PDD能量：</c> 500/1000/2000/3000<n/><c val=\"f078ff\">每次射击消耗等于被阻挡伤害的能量。</c><n/><c val=\"E6E6E6\">定点防御无人机需要视野来阻挡不是针对无人机的投射物。</c>",
+    "tooltip": "生成一个定点防御无人机，拦截附近的远程攻击。<n/><c val=\"FFFF00\">冷却时间：</c> 20秒/20秒/20秒/20秒<n/><c val=\"BB77FF\">无人机能量：</c> 500/1000/2000/3000<n/><c val=\"f078ff\">每次射击消耗等于被阻挡伤害的能量。</c><n/><c val=\"E6E6E6\">定点防御无人机需要视野来阻挡不是针对无人机的投射物。</c>",
     "icon": "btn-unit-terran-targetingdrone.png"
   },
   "Drag": {
     "nameZh": "拖拽",
     "nameEn": "Drag",
-    "tooltip": "将目标拉到德哈卡的位置。如果在此期间德哈卡失去目标视野拖拽将会失效。<n/><c val=\"FFFF00\">冷却: </c><c val=\"FFFF00\" validator=\"DragLevel1\">60s</c>|<c val=\"FFFF00\" validator=\"DragLevel2\">50s</c>|<c val=\"FFFF00\" validator=\"DragLevel3\">40s</c>|<c val=\"FFFF00\" validator=\"DragLevel4\">30s</c><n/><c val=\"FFFF00\">范围:</c> <c val=\"FFFF00\" validator=\"DragLevel1\">5</c>|<c val=\"FFFF00\" validator=\"DragLevel2\">6</c>|<c val=\"FFFF00\" validator=\"DragLevel3\">7</c>|<c val=\"FFFF00\" validator=\"DragLevel4\">8</c><n/><c val=\"BB77FF\">能量消耗: 50</c>",
+    "tooltip": "将目标拉到德哈卡的位置。如果在此期间德哈卡失去目标视野拖拽将会失效。<n/><c val=\"FFFF00\">冷却时间： </c><c val=\"FFFF00\" validator=\"DragLevel1\">60秒</c>|<c val=\"FFFF00\" validator=\"DragLevel2\">50秒</c>|<c val=\"FFFF00\" validator=\"DragLevel3\">40秒</c>|<c val=\"FFFF00\" validator=\"DragLevel4\">30秒</c><n/><c val=\"FFFF00\">射程：</c> <c val=\"FFFF00\" validator=\"DragLevel1\">5</c>|<c val=\"FFFF00\" validator=\"DragLevel2\">6</c>|<c val=\"FFFF00\" validator=\"DragLevel3\">7</c>|<c val=\"FFFF00\" validator=\"DragLevel4\">8</c><n/><c val=\"BB77FF\">能量消耗： 50</c>",
     "icon": "btn-ability-zerg-drag.png"
   },
   "DehakaWindwalk": {
     "nameZh": "疾风步",
     "nameEn": "Windwalk",
-    "tooltip": "隐形并增加移动速度。<n/><c val=\"FF6B6B\">隐形时无法攻击。</c><n/><c val=\"90EE90\">移动速度</c>：<c val=\"90EE90\">+20%</c>|<c val=\"90EE90\">+30%</c>|<c val=\"90EE90\">+40%</c>|<c val=\"90EE90\">+50%</c><n/><c val=\"E6E6E6\">冷却时间：</c><c val=\"E6E6E6\">30秒</c>|<c val=\"E6E6E6\">20秒</c>|<c val=\"E6E6E6\">10秒</c>|<c val=\"E6E6E6\">5秒</c><n/><c val=\"BB77FF\">每秒能量消耗：3</s><n/><c val=\"FFD700\">Shaaa~</c>",
+    "tooltip": "隐形并增加移动速度。<n/><c val=\"FF6B6B\">隐形时无法攻击。</c><n/><c val=\"90EE90\">移动速度</c>：<c val=\"90EE90\">+20%</c>|<c val=\"90EE90\">+30%</c>|<c val=\"90EE90\">+40%</c>|<c val=\"90EE90\">+50%</c><n/><c val=\"E6E6E6\">冷却时间：</c><c val=\"E6E6E6\">30秒</c>|<c val=\"E6E6E6\">20秒</c>|<c val=\"E6E6E6\">10秒</c>|<c val=\"E6E6E6\">5秒</c><n/><c val=\"BB77FF\">每秒能量消耗：3</s><n/><c val=\"FFD700\">沙——</c>",
     "icon": "btn-ability-terran-cloak-color.png"
   },
   "DehakaScorchingBreath": {
     "nameZh": "烈焰吐息",
     "nameEn": "Scorching Breath",
-    "tooltip": "灼烧地面，对路径上的所有敌方地面单位造成伤害。<n/><c val=\"FF0000\">不影响建筑。</c><n/><c val=\"ff6161\">伤害：</c><c val=\"ff6161\" validator=\"ScorchingBreathLevel1\"></c>|<c val=\"ff6161\" validator=\"ScorchingBreathLevel2\"></c>|<c val=\"ff6161\" validator=\"ScorchingBreathLevel3\"></c>|<c val=\"ff6161\" validator=\"ScorchingBreathLevel4\"></c>（每级+10%）<n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"ScorchingBreathLevel1\">45秒</c>|<c val=\"FFFF00\" validator=\"ScorchingBreathLevel2\">35秒</c>|<c val=\"FFFF00\" validator=\"ScorchingBreathLevel3\">25秒</c>|<c val=\"FFFF00\" validator=\"ScorchingBreathLevel4\">20秒</c><n/><c val=\"BB77FF\">能量消耗：</c><c val=\"BB77FF\" validator=\"ScorchingBreathLevel1\">40</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel2\">35</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel3\">30</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel4\">25</c><n/><c val=\"FFFF00\">范围：</c> <c val=\"BB77FF\" validator=\"ScorchingBreathLevel1\">5</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel2\">6</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel3\">7</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel4\">8</c>",
+    "tooltip": "灼烧地面，对路径上的所有敌方地面单位造成伤害。<n/><c val=\"FF0000\">不影响建筑。</c><n/><c val=\"ff6161\">伤害：</c><c val=\"ff6161\" validator=\"ScorchingBreathLevel1\"></c>|<c val=\"ff6161\" validator=\"ScorchingBreathLevel2\"></c>|<c val=\"ff6161\" validator=\"ScorchingBreathLevel3\"></c>|<c val=\"ff6161\" validator=\"ScorchingBreathLevel4\"></c>（每英雄等级+10%）<n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"ScorchingBreathLevel1\">45秒</c>|<c val=\"FFFF00\" validator=\"ScorchingBreathLevel2\">35秒</c>|<c val=\"FFFF00\" validator=\"ScorchingBreathLevel3\">25秒</c>|<c val=\"FFFF00\" validator=\"ScorchingBreathLevel4\">20秒</c><n/><c val=\"BB77FF\">能量消耗：</c><c val=\"BB77FF\" validator=\"ScorchingBreathLevel1\">40</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel2\">35</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel3\">30</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel4\">25</c><n/><c val=\"FFFF00\">射程：</c> <c val=\"BB77FF\" validator=\"ScorchingBreathLevel1\">5</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel2\">6</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel3\">7</c>|<c val=\"BB77FF\" validator=\"ScorchingBreathLevel4\">8</c>",
     "icon": "btn-ability-zerg-dehaka-mammothbreath.png"
   },
   "ThakrasDarkSwarm": {
@@ -341,7 +341,7 @@
   "ThakrasConstrictingSlime": {
     "nameZh": "抑制黏液",
     "nameEn": "Constricting Slime",
-    "tooltip": "向附近的敌人喷射黏液，暂时降低其移动速度。<n/><c val=\"FFFFFF\">移动速度降低: <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">-50%</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">-60%</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">-65%</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">-70%</c><n/>持续时间: <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">4s</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">5s</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">6s</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">7s</c><n/><c val=\"FFFF00\">冷却时间:</c> <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">90s</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">60s</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">45s</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">30s</c><n/><c val=\"BB77FF\">能量消耗: </c><c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel1\">50</c>|<c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel2\">40</c>|<c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel3\">30</c>|<c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel4\">20</c><n/><c val=\"FFFF00\">半径:</c> <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">4</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">5</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">6</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">7</c>",
+    "tooltip": "向附近的敌人喷射黏液，暂时降低其移动速度。<n/><c val=\"FFFFFF\">移动速度降低： <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">-50%</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">-60%</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">-65%</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">-70%</c><n/>持续时间： <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">4秒</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">5秒</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">6秒</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">7秒</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">90秒</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">60秒</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">45秒</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">30秒</c><n/><c val=\"BB77FF\">能量消耗： </c><c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel1\">50</c>|<c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel2\">40</c>|<c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel3\">30</c>|<c val=\"BB77FF\" validator=\"ConstrictingSlimeLevel4\">20</c><n/><c val=\"FFFF00\">半径：</c> <c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel1\">4</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel2\">5</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel3\">6</c>|<c val=\"FFFF00\" validator=\"ConstrictingSlimeLevel4\">7</c>",
     "icon": "btn-ability-zerg-blindingcloud.png"
   },
   "ThakrasConsumeUnit": {
@@ -389,7 +389,7 @@
   "WardenExperimentalBarrier": {
     "nameZh": "实验屏障",
     "nameEn": "Experimental Barrier",
-    "tooltip": "在<c val=\"E6E6E6\">15秒内<n/></c>提升监管者的护盾。<n/><c val=\"87CEEB\">护盾奖励：</c> <c val=\"87CEEB\">500</c>/<c val=\"87CEEB\">1000</c>/<c val=\"87CEEB\">1500</c>/<c val=\"87CEEB\">2000</c>",
+    "tooltip": "<c val=\"E6E6E6\">在 15 秒内提升监管者的护盾。<n/><c val=\"87CEEB\">护盾加成：</c> <c val=\"87CEEB\">500</c>/<c val=\"87CEEB\">1000</c>/<c val=\"87CEEB\">1500</c>/<c val=\"87CEEB\">2000</c>",
     "icon": "btn-ability-protoss-blinkshieldrestore.png"
   },
   "WardenTaunt": {
@@ -413,7 +413,7 @@
   "SelendisMorphtoMothership": {
     "nameZh": "变形为母舰",
     "nameEn": "Morph to Mothership",
-    "tooltip": "变成一个致命的母舰",
+    "tooltip": "变形为毁灭性的母舰",
     "icon": "btn-unit-collection-mothership-golden.png"
   },
   "SelendisRecall": {
@@ -441,7 +441,7 @@
   "MiraCalldownCyclone": {
     "nameZh": "呼叫飓风",
     "nameEn": "Calldown Cyclone",
-    "tooltip": "呼叫一个飓风。飓风必须从转化的晶矿合成器中生产。<n/>飓风每单位消耗 <c val=\"E6E6E6\">4</c> 人口。",
+    "tooltip": "呼叫一个飓风。飓风必须从已变形的晶矿合成器中生产。<n/>飓风每单位消耗 <c val=\"E6E6E6\">4</c> 补给。",
     "icon": "btn-unit-terran-cyclone.png"
   },
   "MiraPsionicTransfer": {
@@ -451,33 +451,33 @@
     "icon": "btn-ability-protoss-psionictransfer.png"
   },
   "MiraCalldownSentinel": {
-    "nameZh": "召唤哨兵",
+    "nameZh": "呼叫哨兵",
     "nameEn": "Calldown Sentinel",
-    "tooltip": "召唤一个哨兵。哨兵必须从已变形的晶矿合成器中生产。<n/>哨兵消耗 <c val=\"E6E6E6\">1</c> 人口供应",
+    "tooltip": "呼叫一个哨兵。哨兵必须从已变形的晶矿合成器中生产。<n/>哨兵消耗 <c val=\"E6E6E6\">1</c> 补给",
     "icon": "btn-critter-labbot.png"
   },
   "MiraCalldownRaider": {
     "nameZh": "呼叫突袭者",
     "nameEn": "Calldown Raider",
-    "tooltip": "呼叫一个突袭者。突袭者必须从转化的晶矿合成器中生产。<n/>突袭者每单位消耗 <c val=\"E6E6E6\">1.5</c> 人口。",
+    "tooltip": "呼叫一个突袭者。突袭者必须从已变形的晶矿合成器中生产。<n/>突袭者每单位消耗 <c val=\"E6E6E6\">1.5</c> 补给。",
     "icon": "btn-unit-terran-vulture.png"
   },
   "MiraCalldownHunter": {
-    "nameZh": "召唤猎人",
+    "nameZh": "呼叫内陆猎手",
     "nameEn": "Calldown Hunter",
-    "tooltip": "呼叫一个内陆猎手。内陆猎手必须从转化的晶矿合成器中生产。<n/>内陆猎手每单位消耗 <c val=\"E6E6E6\">2.5</c> 人口。",
+    "tooltip": "呼叫一个内陆猎手。内陆猎手必须从已变形的晶矿合成器中生产。<n/>内陆猎手每单位消耗 <c val=\"E6E6E6\">2.5</c> 补给。",
     "icon": "btn-unit-terran-outbackhunter.png"
   },
   "MiraCalldownSiegeBreaker": {
     "nameZh": "呼叫破城者",
     "nameEn": "Calldown Siege Breaker",
-    "tooltip": "呼叫一个破城者。破城者必须从转化的晶矿合成器中生产。<n/>破城者每单位消耗 <c val=\"E6E6E6\">5</c> 人口。",
+    "tooltip": "呼叫一个破城者。破城者必须从已变形的晶矿合成器中生产。<n/>破城者每单位消耗 <c val=\"E6E6E6\">5</c> 补给。",
     "icon": "btn-unit-terran-merc-siegetanktank.png"
   },
   "MiraCalldownLiberator": {
     "nameZh": "呼叫袭掠解放者",
     "nameEn": "Calldown Liberator",
-    "tooltip": "召唤一个袭掠解放者。袭掠解放者必须从已变形的晶矿合成器中生产。<n/>每个袭掠解放者消耗 <c val=\"E6E6E6\">6</c> 人口供应。",
+    "tooltip": "呼叫一个袭掠解放者。袭掠解放者必须从已变形的晶矿合成器中生产。<n/>每个袭掠解放者消耗 <c val=\"E6E6E6\">6</c> 补给。",
     "icon": "btn-unit-terran-liberator.png"
   },
   "ScionChainLightning": {
@@ -517,7 +517,7 @@
     "icon": "btn-ability-protoss-psistorm-color.png"
   },
   "ScionDefensiveAugment": {
-    "nameZh": "防御提升",
+    "nameZh": "防御增强",
     "nameEn": "Defensive Augment",
     "tooltip": "为一个已完成的友方建筑添加护盾和护盾护甲。根据防御增强等级，永久使其瓦斯赏金值提高1|2|3|4。重复施放会叠加此加成。<n/><c val=\"87CEEB\">护盾</c>： <c val=\"87CEEB\">200</c>|<c val=\"87CEEB\">400</c>|<c val=\"87CEEB\">800</c>|<c val=\"87CEEB\">1600</c><n/><c val=\"87CEEB\">护盾护甲</c>： <c val=\"87CEEB\">2</c>|<c val=\"87CEEB\">4</c>|<c val=\"87CEEB\">8</c>|<c val=\"87CEEB\">16</c><n/><c val=\"E6E6E6\">持续时间</c>： <c val=\"E6E6E6\">15</c>|<c val=\"E6E6E6\">20</c>|<c val=\"E6E6E6\">25</c>|<c val=\"E6E6E6\">30</c><n/><c val=\"E6E6E6\">充能次数</c>： <c val=\"E6E6E6\">3</c>|<c val=\"E6E6E6\">4</c>|<c val=\"E6E6E6\">5</c>|<c val=\"E6E6E6\">6</c><n/><c val=\"8FC7FF\">能量消耗</c>： <c val=\"8FC7FF\">20</c>",
     "icon": "btn-ability-protoss-dualgravitonbeam.png"
@@ -547,13 +547,13 @@
     "icon": "btn-ability-terran-decloak-color.png"
   },
   "FixEverything": {
-    "nameZh": "修复所有问题",
+    "nameZh": "修复一切",
     "nameEn": "FixEverything",
     "tooltip": "技术员为附近所有友方单位提供快速再生，直到取消或能量耗尽<n/>技术员的建筑也获得<c val=\"E6E6E6\">30%</c>远程伤害减免<n/><c val=\"FF0000\">禁用所有其他行动，5秒后才能取消</c><n/><c val=\"E6E6E6\">每秒消耗5能量</c><n/><c val=\"E6E6E6\">半径</c>：<c val=\"E6E6E6\">4/5/6/7/8<n/></c><c val=\"00FF7F\">治疗</c>：<c val=\"00FF7F\">20/40/60/80/100</c></s>每秒。",
     "icon": "btn-upgrade-swann-improvednanorepair.png"
   },
   "RestructuredIntegrity": {
-    "nameZh": "重组完整性",
+    "nameZh": "重构完整性",
     "nameEn": "RestructuredIntegrity",
     "tooltip": "目标区域内的所有玩家和盟友非英雄单位和建筑将他们的生命值和护盾合并在一起，持续 5s, 但禁用任何形式的生命值或护盾的增益和再生。<n/>花费: 100/80/60/40/20能量<n/>冷却: 120s/95s/70s/45s/20s",
     "icon": "btn-ability-protoss-blinkcharges.png"
@@ -561,11 +561,11 @@
   "CloakingField": {
     "nameZh": "隐形力场",
     "nameEn": "Cloaking Field",
-    "tooltip": "技术员制造一个隐形力场，隐形在力场内的单位3s。<n/>半径: 3/3.5/4/4.5/5<n/>持续时间: 4s/5s/6s/7s/8s<n/>消耗: 75/65/55/45/35 能量<n/>冷却: 120s/100s/80s/60s/40s",
+    "tooltip": "技术员在自身周围制造一个隐形力场，使半径内自己及盟友的所有单位和建筑隐形，持续3秒。<n/>半径：3/3.5/4/4.5/5<n/>光环持续时间：4秒/5秒/6秒/7秒/8秒<n/>消耗：75/65/55/45/35 能量<n/>冷却时间：120秒/100秒/80秒/60秒/40秒",
     "icon": "btn-ability-hornerhan-wraith-permanentcloak.png"
   },
   "SlowSell": {
-    "nameZh": "快速回收",
+    "nameZh": "回收",
     "nameEn": "SlowSell",
     "tooltip": "在7秒内回收目标建筑，返还其建造成本的80%，包括转化工厂中正在转化的资源。\n\n传送门和科技军械库仅返还默认成本",
     "icon": "btn-tips-richminerals.png"
@@ -614,19 +614,19 @@
   "Fireball": {
     "nameZh": "火球术",
     "nameEn": "Fireball",
-    "tooltip": "向目标方向扔出一个火球， 如果触碰到敌方单位将会爆炸， 对半径 2 内的敌人造成伤害。<n/><c val=\"FFFF00\">伤害</c>: 25 + <c val=\"FF8800\">50 *火元素球等级 ()</c> = <c val=\"FFFF00\">25</c><n/><c val=\"FFFF00\">基础花费</c>: 50 + <c val=\"FF8800\">100 *火元素球等级 ()</c> = <n/>次级效果倍增器:  (1)<n/><c val=\"FFFF00\">范围</c>: 1.7 + 0.3 * 倍增器等级 = <c val=\"FFFF00\">2s</c><n/><c val=\"FFFF00\">花费增加</c>: +30% * （倍增器等级-1）",
+    "tooltip": "向目标方向扔出一个火球， 如果触碰到敌方单位将会爆炸， 对半径 2 内的敌人造成伤害。<n/><c val=\"FFFF00\">伤害</c>: 25 + <c val=\"FF8800\">50 *火元素球等级 ()</c> = <c val=\"FFFF00\">25</c><n/><c val=\"FFFF00\">基础花费</c>: 50 + <c val=\"FF8800\">100 *火元素球等级 ()</c> = <n/>次级效果倍增器：  (1)<n/><c val=\"FFFF00\">范围</c>: 1.7 + 0.3 * 倍增器等级 = <c val=\"FFFF00\">2</c><n/><c val=\"FFFF00\">花费增加</c>: +30% * （倍增器等级-1）",
     "icon": "btn-ability-protoss-firebeam.png"
   },
   "Firestorm": {
     "nameZh": "火焰风暴",
     "nameEn": "Firestorm",
-    "tooltip": "在目标位置放置一个火焰风暴，对半径 1.7 内造成周期性伤害。<n/>火焰风暴会朝与元素使移动方向相反的方向移动<n/>如果在上一个火焰风暴仍然存在时施放新的火焰风暴，旧的火焰风暴会结束<n/><c val=\"FFFF00\">速度</c>: 3 + <c val=\"5555AA\">每个雷元素球 0.2（）</c> = <c val=\"FFFF00\">3</c><n/><c val=\"FFFF00\">每秒伤害</c>: 20 + <c val=\"FF8800\">每个火元素球 20（）</c> = <c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">基础消耗</c>: 150 + <c val=\"FF8800\">每个火元素球 110（）</c> + <c val=\"5555AA\">每个雷元素球 25（）</c> = <n/>次级效果倍增器:  (1)<n/><c val=\"FFFF00\">持续时间</c>: 3.5 + 每级倍增器 1.5 = <c val=\"FFFF00\">5s</c><n/><c val=\"FFFF00\">消耗增加</c>: 每级倍增器+50%",
+    "tooltip": "在目标位置放置一个火焰风暴，对半径 1.7 内造成周期性伤害。<n/>火焰风暴会朝与元素使移动方向相反的方向移动<n/>如果在上一个火焰风暴仍然存在时施放新的火焰风暴，旧的火焰风暴会结束<n/><c val=\"FFFF00\">速度</c>: 3 + <c val=\"5555AA\">每个雷元素球 0.2（）</c> = <c val=\"FFFF00\">3</c><n/><c val=\"FFFF00\">每秒伤害</c>: 20 + <c val=\"FF8800\">每个火元素球 20（）</c> = <c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">基础消耗</c>: 150 + <c val=\"FF8800\">每个火元素球 110（）</c> + <c val=\"5555AA\">每个雷元素球 25（）</c> = <n/>次级效果倍增器:  (1)<n/><c val=\"FFFF00\">持续时间</c>: 3.5 + 每级倍增器 1.5 = <c val=\"FFFF00\">5秒</c><n/><c val=\"FFFF00\">消耗增加</c>: 每多 1 级倍增器 +50%",
     "icon": "btn-ability-zerg-yagdra-firewave.png"
   },
   "ElementalistIceball": {
     "nameZh": "滚雪球",
     "nameEn": "Iceball",
-    "tooltip": "元素使将自己置于一个巨大的滚雪球中，并开始向前加速。滚雪球在被任何方式停止或持续时间结束时会被摧毁，引发冰爆炸，对 3 范围内造成伤害。<n/>滚雪球每秒获得 16 点能量，其伤害每点能量提高 2%。<n/>元素使可随时从滚雪球中卸载<n/>当旧的滚雪球仍存在时创建新的滚雪球会立刻引爆旧的滚雪球<n/>与当前生命值小于滚雪球当前生命值 3 倍的敌方单位碰撞时，滚雪球将受到该单位当前生命值 3 倍的伤害，并击杀该单位<n/><c val=\"FFFF00\">生命值</c>：150 + <c val=\"AAFFFF\">每个冰元素球增加 50（）</c> + 每个倍数增加 150 = <c val=\"FFFF00\">150</c><n/><c val=\"FFFF00\">伤害</c>：10 + <c val=\"AAFFFF\">每个冰元素球增加 20（）</c> = <c val=\"FFFF00\">10</c><n/><c val=\"FFFF00\">基础消耗</c>：100 + <c val=\"AAFFFF\">每个冰元素球增加 75（）</c> = <n/>次要效果倍数：(1)<n/><c val=\"FFFF00\">持续时间</c>：30s<n/><c val=\"FFFF00\">消耗增加</c>：每个倍数-1增加 +20%",
+    "tooltip": "元素使将自己置于一个巨大的滚雪球中，并开始向前加速。滚雪球在被任何方式停止或持续时间结束时会被摧毁，引发冰爆炸，对 3 范围内造成伤害。<n/>滚雪球每秒获得 16 点能量，其伤害每点能量提高 2%。<n/>元素使可随时从滚雪球中卸载<n/>当旧的滚雪球仍存在时创建新的滚雪球会立刻引爆旧的滚雪球<n/>与当前生命值小于滚雪球当前生命值 3 倍的敌方单位碰撞时，滚雪球将受到该单位当前生命值 3 倍的伤害，并击杀该单位<n/><c val=\"FFFF00\">生命值</c>：150 + <c val=\"AAFFFF\">每个冰元素球增加 50（）</c> + 每级倍增器增加 150 = <c val=\"FFFF00\">150</c><n/><c val=\"FFFF00\">伤害</c>：10 + <c val=\"AAFFFF\">每个冰元素球增加 20（）</c> = <c val=\"FFFF00\">10</c><n/><c val=\"FFFF00\">基础消耗</c>：100 + <c val=\"AAFFFF\">每个冰元素球增加 75（）</c> = <n/>次级效果倍增器：(1)<n/><c val=\"FFFF00\">持续时间</c>：30秒<n/><c val=\"FFFF00\">消耗增加</c>：每多 1 级倍增器 +20%",
     "icon": "btn-research-terran-orbitalstrikerally.png"
   },
   "FreezingField": {
@@ -644,67 +644,67 @@
   "LightningStorm": {
     "nameZh": "闪电风暴",
     "nameEn": "LightningStorm",
-    "tooltip": "元素使化作风暴之眼，周期性以闪电电击范围内生命值最高的单位。若无法连接到敌方单位，风暴将结束。<n/><c val=\"FF0000\">施放期间禁用武器</c><n/><c val=\"FFFF00\">每跳消耗 14 点能量（每点效果倍数+2）</c><n/><c val=\"FFFF00\">伤害</c>: 20 + <c val=\"5555AA\">每个雷元素球（）增加 20</c> + 每跳+10%（最多为基础伤害的2倍） = <c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">基础消耗</c>: 100 + <c val=\"5555AA\">每个雷元素球（）增加 125</c>= <n/>次级效果倍数：(1)<n/><c val=\"FFFF00\">周期</c>: 1.2 - 每点倍数 0.1 = <c val=\"FFFF00\">1.1s</c><n/><c val=\"FFFF00\">消耗增加</c>: +80%*（倍数-1）",
+    "tooltip": "元素使化作风暴之眼，周期性以闪电电击范围内生命值最高的单位。若无法连接到敌方单位，风暴将结束。<n/><c val=\"FF0000\">施放期间禁用武器</c><n/><c val=\"FFFF00\">每跳消耗 14 点能量（每级效果倍增器 +2）</c><n/><c val=\"FFFF00\">伤害</c>：20 + <c val=\"5555AA\">每个雷元素球（）增加 20</c> + 每跳 +10%（最多为基础伤害的 2 倍）= <c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">基础消耗</c>：100 + <c val=\"5555AA\">每个雷元素球（）增加 125</c>= <n/>次级效果倍增器：（1）<n/><c val=\"FFFF00\">周期</c>：1.2 - 每级倍增器 0.1 = <c val=\"FFFF00\">1.1 秒</c><n/><c val=\"FFFF00\">消耗增加</c>：每多 1 级倍增器 +80%",
     "icon": "btn-ability-protoss-feedbackaoe-color.png"
   },
   "Sleep": {
     "nameZh": "催眠",
     "nameEn": "Sleep",
-    "tooltip": "使目标区域内的非英雄敌方单位陷入沉睡。<n/>区域半径为 2.8<n/>对沉睡单位造成伤害会打破沉睡效果<n/><c val=\"FFFF00\">基础消耗</c>: 100 + <c val=\"FF8800\">每个火元素球 150（）</c> + <c val=\"AAFFFF\">每个冰元素球 175（）</c><n/><c val=\"FFFF00\">持续时间</c>: 3 + <c val=\"AAFFFF\">每个冰元素球 0.5（）</c> = <c val=\"FFFF00\">3s</c><n/><c val=\"FFFF00\">范围:</c> 2.8 + <c val=\"FF8800\">每个火元素球 0.2（）</c> = <c val=\"FFFF00\">2.8</c>",
+    "tooltip": "使目标区域内的非英雄敌方单位陷入沉睡。<n/>区域半径为 2.8<n/>对沉睡单位造成伤害会打破沉睡效果<n/><c val=\"FFFF00\">基础消耗</c>: 100 + <c val=\"FF8800\">每个火元素球 150（）</c> + <c val=\"AAFFFF\">每个冰元素球 175（）</c><n/><c val=\"FFFF00\">持续时间</c>: 3 + <c val=\"AAFFFF\">每个冰元素球 0.5（）</c> = <c val=\"FFFF00\">3秒</c><n/><c val=\"FFFF00\">范围:</c> 2.8 + <c val=\"FF8800\">每个火元素球 0.2（）</c> = <c val=\"FFFF00\">2.8</c>",
     "icon": "btn-ability-protoss-confusion.png"
   },
   "AuraofDamnedSouls": {
     "nameZh": "亡魂诅咒光环",
     "nameEn": "AuraofDamnedSouls",
-    "tooltip": "提升元素使及友方单位的移动速度 +0.2。每次施放后，友方单位的生命值降至<c val=\"FF0000\">50%生命值</c>以下时将变为无敌，并获得 +0.38 额外移动速度，持续 1 秒。<n/><c val=\"FFFF00\">基础移动速度</c>:<c val=\"FFFF00\"> +0.2</c><n/><c val=\"FFFF00\">额外移动速度</c>: 0.38 + <c val=\"5555AA\">0.02 每雷元素球 ()</c> = <c val=\"FFFF00\">+0.38</c><n/><c val=\"FFFF00\">半径</c>: 3 + <c val=\"5555AA\">1 每效果倍增器 (1)</c> = <c val=\"FFFF00\">4</c><n/><c val=\"FFFF00\">持续时间</c>: 6 + <c val=\"5555AA\">0.6 每雷元素球 ()</c> = <c val=\"FFFF00\">6s</c><n/><c val=\"FFFF00\">无敌持续时间</c>: 0.7 + <c val=\"AAFFFF\">0.1 每冰元素球 ()</c> + <c val=\"5555AA\">0.3 每次级效果倍增器 (1)</c> = <c val=\"FFFF00\">1s </c><n/><c val=\"FFFF00\">基础消耗</c>: 50 + <c val=\"5555AA\">55 每雷元素球 ()</c> + <c val=\"AAFFFF\">55 每冰元素球 ()</c> = <n/><c val=\"FFFF00\">消耗增加</c>: +50% 每次级倍增器<n/><c val=\"FFFF00\">能量消耗</c>: 25 + 25 每效果倍增器(1) = <c val=\"FFFF00\">50<c/><n/><c val=\"FF0000\">\"如果你在抱怨，那是你技术问题\" - Gabrey<c/>",
+    "tooltip": "提升元素使及友方单位的移动速度 +0.2。每次施放后，友方单位的生命值降至<c val=\"FF0000\">50%生命值</c>以下时将变为无敌，并获得 +0.38 额外移动速度，持续 1 秒。<n/><c val=\"FFFF00\">基础移动速度</c>:<c val=\"FFFF00\"> +0.2</c><n/><c val=\"FFFF00\">额外移动速度</c>: 0.38 + <c val=\"5555AA\">0.02 每雷元素球 ()</c> = <c val=\"FFFF00\">+0.38</c><n/><c val=\"FFFF00\">半径</c>: 3 + <c val=\"5555AA\">1 每效果倍增器 (1)</c> = <c val=\"FFFF00\">4</c><n/><c val=\"FFFF00\">持续时间</c>: 6 + <c val=\"5555AA\">0.6 每雷元素球 ()</c> = <c val=\"FFFF00\">6秒</c><n/><c val=\"FFFF00\">无敌持续时间</c>: 0.7 + <c val=\"AAFFFF\">0.1 每冰元素球 ()</c> + <c val=\"5555AA\">0.3 每次级效果倍增器 (1)</c> = <c val=\"FFFF00\">1秒 </c><n/><c val=\"FFFF00\">基础消耗</c>: 50 + <c val=\"5555AA\">55 每雷元素球 ()</c> + <c val=\"AAFFFF\">55 每冰元素球 ()</c> = <n/><c val=\"FFFF00\">消耗增加</c>: +50% 每次级倍增器<n/><c val=\"FFFF00\">能量消耗</c>: 25 + 25 每效果倍增器(1) = <c val=\"FFFF00\">50<c/><n/><c val=\"FF0000\">\"如果你在抱怨，那是你技术问题\" - Gabrey<c/>",
     "icon": "btn-ability-protoss-oracle-stasiscalibration.png"
   },
   "ElementalistTeleportationMark": {
     "nameZh": "元素使传送标记",
     "nameEn": "TeleportationMark",
-    "tooltip": "在目标地点创建一个传送标记，在5秒延迟后将元素使传送到目标点，同时对周围3 范围内的敌方单位造成伤害。<n/><c val=\"FFFF00\">伤害</c>: 30 + <c val=\"FF8800\">30*火元素球等级 ()</c> = <c val=\"FFFF00\">30</c><n/><c val=\"FFFF00\">释放范围</c>: 2 + <c val=\"5555AA\">1 *雷元素球等级 ()</c> = <c val=\"FFFF00\">2</c><n/><c val=\"FFFF00\">基础消耗</c>: 100 + <c val=\"FF8800\">75*火元素球等级 ()</c> + <c val=\"5555AA\">150*雷元素球等级 ()</c> = <n/>次级效果倍增器:  (1)<n/><c val=\"FFFF00\">延迟</c>: 5.5 - 0.5*倍增器等级 = <c val=\"FFFF00\">5s</c><n/><c val=\"FFFF00\">消耗增加</c>: +30%*倍增器等级-1",
+    "tooltip": "在目标地点创建一个传送标记，在5秒延迟后将元素使传送到目标点，同时对周围3 范围内的敌方单位造成伤害。<n/><c val=\"FFFF00\">伤害</c>: 30 + <c val=\"FF8800\">30*火元素球等级 ()</c> = <c val=\"FFFF00\">30</c><n/><c val=\"FFFF00\">释放范围</c>: 2 + <c val=\"5555AA\">1 *雷元素球等级 ()</c> = <c val=\"FFFF00\">2</c><n/><c val=\"FFFF00\">基础消耗</c>: 100 + <c val=\"FF8800\">75*火元素球等级 ()</c> + <c val=\"5555AA\">150*雷元素球等级 ()</c> = <n/>次级效果倍增器：  (1)<n/><c val=\"FFFF00\">延迟</c>: 5.5 - 0.5*倍增器等级 = <c val=\"FFFF00\">5秒</c><n/><c val=\"FFFF00\">消耗增加</c>: +30% *（倍增器等级 - 1）",
     "icon": "btn-ability-mengsk-ghost-staticempblast.png"
   },
   "Meteor": {
     "nameZh": "陨石术",
     "nameEn": "Meteor",
-    "tooltip": "召唤一颗巨大的陨石，向目标方向坠落。<n/>陨石每秒对 3 范围内所有敌方单位造成 4 次伤害<n/>对建筑仅造成 50% 伤害<n/><c val=\"FFFF00\">伤害会提升体积与范围<n/>溅射伤害：（半径 - 百分比）<n/>0.5 - 100%<n/>1.5 - 50%<n/>2.5 - 25%<n/>陨石伤害从 25% 起步，并会根据行进距离提高，最高至 100%<n/>每次伤害还会为友方单位与建筑施加能量提升，使其造成的伤害提高，持续 2s，最多叠加 5x<n/><c val=\"FFFF00\">每跳伤害</c>：10 + <c val=\"FF8800\">每个火元素球增加 15（）</c> = <c val=\"FFFF00\">10</c><n/><c val=\"FFFF00\">能量提升</c>： <c val=\"AAFFFF\">每个冰元素球增加 1%（）</c> = <c val=\"FFFF00\">% 每层</c><n/><c val=\"FFFF00\">基础消耗</c>：250 + <c val=\"FF8800\">每个火元素球增加 100（）</c> + <c val=\"AAFFFF\">每个冰元素球增加 50（）</c> = <n/>次要效果倍数：(1)<n/><c val=\"FFFF00\">最大距离百分比</c>：每个倍数 50% = <c val=\"FFFF00\">100%</c><n/><c val=\"FFFF00\">能量提升持续时间</c>：每个倍数 2s = <c val=\"FFFF00\">2s</c><n/><c val=\"FFFF00\">消耗增加</c>：每个倍数-1增加 +100%",
+    "tooltip": "召唤一颗巨大的陨石，向目标方向坠落。<n/>陨石每秒对 3 范围内所有敌方单位造成 4 次伤害<n/>对建筑仅造成 50% 伤害<n/><c val=\"FFFF00\">伤害会提升体积与范围<n/>溅射伤害：（半径 - 百分比）<n/>0.5 - 100%<n/>1.5 - 50%<n/>2.5 - 25%<n/>陨石伤害从 25% 起步，并会根据行进距离提高，最高至 100%<n/>每次伤害还会为友方单位与建筑施加能量提升，使其造成的伤害提高，持续 2 秒，最多叠加 5x<n/><c val=\"FFFF00\">每跳伤害</c>：10 + <c val=\"FF8800\">每个火元素球增加 15（）</c> = <c val=\"FFFF00\">10</c><n/><c val=\"FFFF00\">能量提升</c>： <c val=\"AAFFFF\">每个冰元素球增加 1%（）</c> = <c val=\"FFFF00\">% 每层</c><n/><c val=\"FFFF00\">基础消耗</c>：250 + <c val=\"FF8800\">每个火元素球增加 100（）</c> + <c val=\"AAFFFF\">每个冰元素球增加 50（）</c> = <n/>次级效果倍增器：(1)<n/><c val=\"FFFF00\">最大距离百分比</c>：每级倍增器 50% = <c val=\"FFFF00\">100%</c><n/><c val=\"FFFF00\">能量提升持续时间</c>：每级倍增器 2 秒 = <c val=\"FFFF00\">2 秒</c><n/><c val=\"FFFF00\">消耗增加</c>：每多 1 级倍增器 +100%",
     "icon": "btn-ability-hornerhan-hellion-slowbomb.png"
   },
   "BrakkHardenedShell": {
     "nameZh": "顺劈",
     "nameEn": "Cleave",
-    "tooltip": "为巴拉克的自动攻击添加顺劈效果。<n/><c val=\"FF8080\">伤害：</c> <c val=\"FF8080\">33%</c>|<c val=\"FF8080\">44%</c>|<c val=\"FF8080\">56%</c>|<c val=\"FF8080\">67%</c>对附近的地面敌人</s><n/><c val=\"E6E6E6\">持续时间</c>：<c val=\"E6E6E6\">10秒</c><n/><c val=\"8FC7FF\">能量消耗</c>：<c val=\"8FC7FF\">35</c>|<c val=\"8FC7FF\">40</c>|<c val=\"8FC7FF\">45</c>|<c val=\"8FC7FF\">50</c><n/><c val=\"E6E6E6\">冷却时间</c>：<c val=\"E6E6E6\">35秒</c>|<c val=\"E6E6E6\">30秒</c>|<c val=\"E6E6E6\">25秒</c>|<c val=\"E6E6E6\">20秒</c>",
+    "tooltip": "为巴拉克的自动攻击添加顺劈效果。<n/><c val=\"FF8080\">伤害：</c>对附近的地面敌人造成 <c val=\"FF8080\">33%</c>|<c val=\"FF8080\">44%</c>|<c val=\"FF8080\">56%</c>|<c val=\"FF8080\">67%</c> 顺劈伤害</s><n/><c val=\"E6E6E6\">持续时间</c>：<c val=\"E6E6E6\">10秒</c><n/><c val=\"8FC7FF\">能量消耗</c>：<c val=\"8FC7FF\">35</c>|<c val=\"8FC7FF\">40</c>|<c val=\"8FC7FF\">45</c>|<c val=\"8FC7FF\">50</c><n/><c val=\"E6E6E6\">冷却时间</c>：<c val=\"E6E6E6\">35秒</c>|<c val=\"E6E6E6\">30秒</c>|<c val=\"E6E6E6\">25秒</c>|<c val=\"E6E6E6\">20秒</c>",
     "icon": "btn-ability-zerg-genemutation-frenzied.png"
   },
   "BrakkSwap": {
     "nameZh": "交换",
     "nameEn": "Swap",
-    "tooltip": "将巴拉克与一个友方单位互换位置。 <n/><c val=\"E6E6E6\">射程</c>: <c val=\"E6E6E6\">6</c>|<c val=\"E6E6E6\">7</c>|<c val=\"E6E6E6\">8</c>|<c val=\"E6E6E6\">9</c><n/><c val=\"8FC7FF\">能量消耗</c>: <c val=\"8FC7FF\">25</c><n/><c val=\"E6E6E6\">冷却时间</c>: <c val=\"E6E6E6\">25s</c>|<c val=\"E6E6E6\">20s</c>|<c val=\"E6E6E6\">15s</c>|<c val=\"E6E6E6\">10s</c>",
+    "tooltip": "将巴拉克与一个友方单位互换位置。 <n/><c val=\"E6E6E6\">射程</c>：<c val=\"E6E6E6\">6</c>|<c val=\"E6E6E6\">7</c>|<c val=\"E6E6E6\">8</c>|<c val=\"E6E6E6\">9</c><n/><c val=\"8FC7FF\">能量消耗</c>：<c val=\"8FC7FF\">25</c><n/><c val=\"E6E6E6\">冷却时间</c>：<c val=\"E6E6E6\">25秒</c>|<c val=\"E6E6E6\">20秒</c>|<c val=\"E6E6E6\">15秒</c>|<c val=\"E6E6E6\">10秒</c>",
     "icon": "btn-upgrade-protoss-fenix-zealotchampionengage.png"
   },
   "BrakkPrimalStrength": {
     "nameZh": "原始力量",
     "nameEn": "Primal Strength",
-    "tooltip": "使<c val=\"E6E6E6\">9射程</c>内的友方非英雄单位（不包括巴拉克）获得<c val=\"FF8080\">额外伤害</c>，持续<c val=\"E6E6E6\">10秒</c>。<n/><c val=\"FF8080\">伤害：</c> <c val=\"FF8080\">10%</c>|<c val=\"FF8080\">15%</c>|<c val=\"FF8080\">20%</c>|<c val=\"FF8080\">25%</c>",
+    "tooltip": "使<c val=\"E6E6E6\">9 格范围</c>内的友方非英雄单位（不包括巴拉克）获得<c val=\"FF8080\">额外伤害</c>，持续<c val=\"E6E6E6\">10秒</c>。<n/><c val=\"FF8080\">伤害：</c> <c val=\"FF8080\">10%</c>|<c val=\"FF8080\">15%</c>|<c val=\"FF8080\">20%</c>|<c val=\"FF8080\">25%</c>",
     "icon": "btn-ability-zerg-dehaka-tyrannozor-tyrantprotection.png"
   },
   "BrakkPrimalAgility": {
     "nameZh": "原始敏捷",
     "nameEn": "Primal Agility",
-    "tooltip": "使<c val=\"E6E6E6\">9射程</c>内的友方非英雄地面单位获得<c val=\"40A8FF\">额外移动速度</c>，持续<c val=\"E6E6E6\">10秒</c>。巴拉克也会受到一半效果。<n/><c val=\"80C8FF\">移动速度： </c><c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel1\">+0.2</c>|<c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel2\">+0.3</c>|<c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel3\">+0.4</c>|<c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel4\">+0.5</c>",
+    "tooltip": "使<c val=\"E6E6E6\">9 格范围</c>内的友方非英雄地面单位获得<c val=\"40A8FF\">额外移动速度</c>，持续<c val=\"E6E6E6\">10秒</c>。巴拉克也会受到一半效果。<n/><c val=\"80C8FF\">移动速度： </c><c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel1\">+0.2</c>|<c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel2\">+0.3</c>|<c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel3\">+0.4</c>|<c val=\"40A8FF\" validator=\"BrakkAuraTooltipLevel4\">+0.5</c>",
     "icon": "btn-ability-dehaka-speedboost.png"
   },
   "BrakkPrimalVitality": {
     "nameZh": "原始活力",
     "nameEn": "Primal Vitality",
-    "tooltip": "使<c val=\"E6E6E6\">9射程</c>内的友方非英雄单位（不包括巴拉克）获得<c val=\"00FF7F\">额外最大生命值</c>，持续<c val=\"E6E6E6\">10秒</c>。<n/><c val=\"00FF7F\">最大生命值：</c> <c val=\"00FF7F\">10%</c>|<c val=\"00FF7F\">15%</c>|<c val=\"00FF7F\">20%</c>|<c val=\"00FF7F\">25%</c>",
+    "tooltip": "使<c val=\"E6E6E6\">9 格范围</c>内的友方非英雄单位（不包括巴拉克）获得<c val=\"00FF7F\">额外最大生命值</c>，持续<c val=\"E6E6E6\">10秒</c>。<n/><c val=\"00FF7F\">最大生命值：</c> <c val=\"00FF7F\">10%</c>|<c val=\"00FF7F\">15%</c>|<c val=\"00FF7F\">20%</c>|<c val=\"00FF7F\">25%</c>",
     "icon": "btn-ability-zerg-transfusion.png"
   },
   "BrakkCharge": {
     "nameZh": "原始冲锋",
     "nameEn": "Primal Charge",
-    "tooltip": "巴拉克向目标点冲锋，对沿途敌人造成伤害并将其击退。抵达时，他会将半径 <c val=\"E6E6E6\">4 格</c>范围内的敌人击退。英雄单位会被击退 <c val=\"E6E6E6\">1 格</c>；非英雄单位会被击退 <c val=\"E6E6E6\">4 格</c>。所有被命中的敌人都会被减速。<n/><c val=\"FF8080\">伤害</c>：|||<n/><c val=\"90EE90\">减速</c>：<c val=\"90EE90\">20%</c>|<c val=\"90EE90\">30%</c>|<c val=\"90EE90\">40%</c>|<c val=\"90EE90\">50%</c>，抵达时持续 <c val=\"E6E6E6\">2 秒</c>。<n/><c val=\"E6E6E6\">范围</c>：<c val=\"E6E6E6\">12</c>|<c val=\"E6E6E6\">13</c>|<c val=\"E6E6E6\">14</c>|<c val=\"E6E6E6\">15</c><n/><c val=\"90EE90\">冲锋速度</c>：<c val=\"90EE90\">+3.5</c>|<c val=\"90EE90\">+4</c>|<c val=\"90EE90\">+4.5</c>|<c val=\"90EE90\">+5</c><n/><c val=\"00FF7F\">伤害减免</c>：冲锋期间及抵达后 2 秒内为 <c val=\"00FF7F\">100.5%</c>。<n/><c val=\"8FC7FF\">能量消耗</c>：<c val=\"8FC7FF\">50</c><n/><c val=\"E6E6E6\">冷却时间</c>：<c val=\"E6E6E6\">30 秒</c><n/><c val=\"FF6B6B\">巴拉克在冲锋期间无法被下达指令。</c>",
+    "tooltip": "巴拉克向目标点冲锋，对沿途敌人造成伤害并将其击退。抵达时，他会将半径 <c val=\"E6E6E6\">4 格</c>范围内的敌人击退。英雄单位会被击退 <c val=\"E6E6E6\">1 格</c>；非英雄单位会被击退 <c val=\"E6E6E6\">4 格</c>。所有被命中的敌人都会被减速。<n/><c val=\"FF8080\">伤害</c>：|||<n/><c val=\"90EE90\">减速</c>：<c val=\"90EE90\">20%</c>|<c val=\"90EE90\">30%</c>|<c val=\"90EE90\">40%</c>|<c val=\"90EE90\">50%</c>，抵达时持续 <c val=\"E6E6E6\">2 秒</c>。<n/><c val=\"E6E6E6\">射程</c>：<c val=\"E6E6E6\">12</c>|<c val=\"E6E6E6\">13</c>|<c val=\"E6E6E6\">14</c>|<c val=\"E6E6E6\">15</c><n/><c val=\"90EE90\">冲锋速度</c>：<c val=\"90EE90\">+3.5</c>|<c val=\"90EE90\">+4</c>|<c val=\"90EE90\">+4.5</c>|<c val=\"90EE90\">+5</c><n/><c val=\"00FF7F\">伤害减免</c>：冲锋期间及抵达后 2 秒内为 <c val=\"00FF7F\">100.5%</c>。<n/><c val=\"8FC7FF\">能量消耗</c>：<c val=\"8FC7FF\">50</c><n/><c val=\"E6E6E6\">冷却时间</c>：<c val=\"E6E6E6\">30 秒</c><n/><c val=\"FF6B6B\">巴拉克在冲锋期间无法被下达指令。</c>",
     "icon": "btn-ability-zerg-dehaka-ultralisk-brutalcharge.png"
   },
   "GlevigTunnel": {
@@ -720,7 +720,7 @@
     "icon": "btn-ability-zerg-yagdra-firewave.png"
   },
   "GlevigCorrosiveBile": {
-    "nameZh": "腐蚀打击",
+    "nameZh": "腐蚀胆汁",
     "nameEn": "Corrosive Bile",
     "tooltip": "向目标位置发射一枚导弹，命中时对区域内的敌方单位造成<c val=\"FF8040\"> + 0.5% </c>当前生命值伤害。如果受影响的单位位于菌毯上，该单位将减速<c val=\"FF8000\">-34%</c>，持续<c val=\"FF8040\">1.75秒</c>，并额外受到<c val=\"FF8040\"> + 0.5% </c>伤害。<n/><c val=\"FF0000\">减速和额外伤害仅对位于菌毯上的敌方单位生效<n/>需要视野才能施放</c><n/><c val=\"FFFF00\">（摧毁点防御无人机）</c><n/><c val=\"E6E6E6\">最大充能数：</c> <c val=\"E6E6E6\">3</c> | <c val=\"E6E6E6\">6</c> | <c val=\"E6E6E6\">9</c> | <c val=\"E6E6E6\">12</c>",
     "icon": "btn-ability-zerg-corrosivebile.png"
@@ -728,13 +728,13 @@
   "GlevigRecallCrawlers": {
     "nameZh": "召回单位",
     "nameEn": "RecallCrawlers",
-    "tooltip": "找回目标区域的友方单位和爬虫至格里维格身边",
+    "tooltip": "将目标区域内己方或友方单位及爬虫召回至施法者身边。",
     "icon": "btn-ability-zerg-deeptunnel.png"
   },
   "GlevigSpawnInfestor": {
     "nameZh": "生产感染者",
     "nameEn": "Spawn Infestor",
-    "tooltip": "召唤一只感染者。可施放真菌增生、神经寄生和召回单位<n/><c val=\"8FC7FF\">消耗：</c> <c val=\"8FC7FF\">75 点能量</c> | <c val=\"8FC7FF\">60 点能量</c> | <c val=\"8FC7FF\">45 点能量</c> | <c val=\"8FC7FF\">30 点能量</c><n/><c val=\"E6E6E6\">冷却时间：</c> <c val=\"E6E6E6\">100秒</c> | <c val=\"E6E6E6\">80秒</c> | <c val=\"E6E6E6\">60秒</c> | <c val=\"E6E6E6\">40秒</c>",
+    "tooltip": "召唤一只感染者。可施放真菌滋生、神经寄生和召回单位<n/><c val=\"8FC7FF\">消耗：</c> <c val=\"8FC7FF\">75 点能量</c> | <c val=\"8FC7FF\">60 点能量</c> | <c val=\"8FC7FF\">45 点能量</c> | <c val=\"8FC7FF\">30 点能量</c><n/><c val=\"E6E6E6\">冷却时间：</c> <c val=\"E6E6E6\">100秒</c> | <c val=\"E6E6E6\">80秒</c> | <c val=\"E6E6E6\">60秒</c> | <c val=\"E6E6E6\">40秒</c>",
     "icon": "btn-unit-zerg-infestor.png"
   },
   "DeltaSquadDefensiveMatrix2": {
@@ -750,7 +750,7 @@
     "icon": "btn-ability-terran-bombardmentstrike-color.png"
   },
   "DSHyperjump": {
-    "nameZh": "超级弹跳",
+    "nameZh": "超级跳跃",
     "nameEn": "HyperJump",
     "tooltip": "将该单位传送至目标位置。每个技能等级都会增加跳跃距离并缩短冷却时间。<n/>跳跃距离：5 / 7 / 9 / 11<n/>冷却：60秒 / 50秒 / 40秒 / 30秒<n/>能量消耗：25",
     "icon": "btn-ability-hornerhan-fleethyperjump.png"
@@ -776,13 +776,13 @@
   "PhaegoreSonicatingScreech": {
     "nameZh": "刺耳尖啸",
     "nameEn": "Sonicating Screech",
-    "tooltip": "发出震耳欲聋的尖啸声波，使敌方机械空中单位失去高度，并使友方地面单位能够攻击受影响目标。<n/><c val=\"FF0000\">受影响的单位将陷入【声波束缚】状态，可继续在悬崖层级间移动</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"SonicatingScreech1\">30秒</c>|<c val=\"FFFF00\" validator=\"SonicatingScreech2\">25秒</c>|<c val=\"FFFF00\" validator=\"SonicatingScreech3\">20秒</c>|<c val=\"FFFF00\" validator=\"SonicatingScreech4\">15秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"SonicatingScreech1\">50</c>|<c val=\"BB77FF\" validator=\"SonicatingScreech2\">40</c>|<c val=\"BB77FF\" validator=\"SonicatingScreech3\">30</c>|<c val=\"BB77FF\" validator=\"SonicatingScreech4\">20</c><n/><c val=\"E6E6E6\">范围：</c><c val=\"E6E6E6\">8</c>|<c val=\"E6E6E6\">10</c>|<c val=\"E6E6E6\">12</c>|<c val=\"E6E6E6\">16</c><n/><c val=\"E6E6E6\">持续时间：</c> 16秒（英雄单位8秒）",
+    "tooltip": "发出震耳欲聋的尖啸声波，使敌方机械空中单位失去高度，并使友方地面单位能够攻击受影响目标。<n/><c val=\"FF0000\">受刺耳尖啸影响的单位仍可跨越不同高度的地形悬崖</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"SonicatingScreech1\">30秒</c>|<c val=\"FFFF00\" validator=\"SonicatingScreech2\">25秒</c>|<c val=\"FFFF00\" validator=\"SonicatingScreech3\">20秒</c>|<c val=\"FFFF00\" validator=\"SonicatingScreech4\">15秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"SonicatingScreech1\">50</c>|<c val=\"BB77FF\" validator=\"SonicatingScreech2\">40</c>|<c val=\"BB77FF\" validator=\"SonicatingScreech3\">30</c>|<c val=\"BB77FF\" validator=\"SonicatingScreech4\">20</c><n/><c val=\"E6E6E6\">半径：</c><c val=\"E6E6E6\">8</c>|<c val=\"E6E6E6\">10</c>|<c val=\"E6E6E6\">12</c>|<c val=\"E6E6E6\">16</c><n/><c val=\"E6E6E6\">持续时间：</c> 16秒（英雄单位8秒）",
     "icon": "btn-ability-zerg-dehaka-ultralisk-impalingstrike.png"
   },
   "PhaegoreNurturingChant": {
     "nameZh": "治愈圣歌",
     "nameEn": "Nurturing Chant",
-    "tooltip": "增加附近友方非英雄单位的生命恢复、攻击速度和视野（轻甲单位获得双倍状态加成，视野除外）<n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"NurturingChant1\">15秒</c>|<c val=\"FFFF00\" validator=\"NurturingChant2\">15秒</c>|<c val=\"FFFF00\" validator=\"NurturingChant3\">15秒</c>|<c val=\"FFFF00\" validator=\"NurturingChant4\">15秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"NurturingChant1\">20</c>|<c val=\"BB77FF\" validator=\"NurturingChant2\">30</c>|<c val=\"BB77FF\" validator=\"NurturingChant3\">40</c>|<c val=\"BB77FF\" validator=\"NurturingChant4\">50</c><n/><c val=\"00FF00\">生命恢复：</c> <c val=\"00FF00\" validator=\"NurturingChant1\">2(2)</c>|<c val=\"00FF00\" validator=\"NurturingChant2\">4(4)</c>|<c val=\"00FF00\" validator=\"NurturingChant3\">5(8)</c>|<c val=\"00FF00\" validator=\"NurturingChant4\">6(10)</c> <c val=\"00FF00\">每秒</c><n/><c val=\"FFBA77\">攻击速度：</c> <c val=\"FFBA77\" validator=\"NurturingChant1\">112.5()%</c>|<c val=\"FFBA77\" validator=\"NurturingChant2\">125(125)%</c>|<c val=\"FFBA77\" validator=\"NurturingChant3\">137.5(150)%</c>|<c val=\"FFBA77\" validator=\"NurturingChant4\">150(175)%</c><n/><c val=\"3DB0FF\">视野：</c> <c val=\"3DB0FF\" validator=\"NurturingChant1\">+()</c>|<c val=\"3DB0FF\" validator=\"NurturingChant2\">+1(1)</c>|<c val=\"3DB0FF\" validator=\"NurturingChant3\">+1.5(1.5)</c>|<c val=\"3DB0FF\" validator=\"NurturingChant4\">+2(2)</c><n/><c val=\"E6E6E6\">持续时间：</c> <c val=\"E6E6E6\">60秒</c>|<c val=\"E6E6E6\">90秒</c>|<c val=\"E6E6E6\">120秒</c>|<c val=\"E6E6E6\">150秒</c>",
+    "tooltip": "增加附近友方非英雄单位的生命恢复、攻击速度和视野（轻甲单位获得双倍属性加成，视野除外）<n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"NurturingChant1\">15秒</c>|<c val=\"FFFF00\" validator=\"NurturingChant2\">15秒</c>|<c val=\"FFFF00\" validator=\"NurturingChant3\">15秒</c>|<c val=\"FFFF00\" validator=\"NurturingChant4\">15秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"NurturingChant1\">20</c>|<c val=\"BB77FF\" validator=\"NurturingChant2\">30</c>|<c val=\"BB77FF\" validator=\"NurturingChant3\">40</c>|<c val=\"BB77FF\" validator=\"NurturingChant4\">50</c><n/><c val=\"00FF00\">生命恢复：</c> <c val=\"00FF00\" validator=\"NurturingChant1\">2(2)</c>|<c val=\"00FF00\" validator=\"NurturingChant2\">4(4)</c>|<c val=\"00FF00\" validator=\"NurturingChant3\">5(8)</c>|<c val=\"00FF00\" validator=\"NurturingChant4\">6(10)</c> <c val=\"00FF00\">每秒</c><n/><c val=\"FFBA77\">攻击速度：</c> <c val=\"FFBA77\" validator=\"NurturingChant1\">112.5()%</c>|<c val=\"FFBA77\" validator=\"NurturingChant2\">125(125)%</c>|<c val=\"FFBA77\" validator=\"NurturingChant3\">137.5(150)%</c>|<c val=\"FFBA77\" validator=\"NurturingChant4\">150(175)%</c><n/><c val=\"3DB0FF\">视野：</c> <c val=\"3DB0FF\" validator=\"NurturingChant1\">+()</c>|<c val=\"3DB0FF\" validator=\"NurturingChant2\">+1(1)</c>|<c val=\"3DB0FF\" validator=\"NurturingChant3\">+1.5(1.5)</c>|<c val=\"3DB0FF\" validator=\"NurturingChant4\">+2(2)</c><n/><c val=\"E6E6E6\">持续时间：</c> <c val=\"E6E6E6\">60秒</c>|<c val=\"E6E6E6\">90秒</c>|<c val=\"E6E6E6\">120秒</c>|<c val=\"E6E6E6\">150秒</c>",
     "icon": "btn-ability-zerg-dehaka-ultralisk-healingadaptation.png"
   },
   "PhaegoreKayonicCharge": {
@@ -798,9 +798,9 @@
     "icon": "btn-ability-zerg-burrow-color.png"
   },
   "PhaegoreBileSnot": {
-    "nameZh": "胆汁鼻水",
+    "nameZh": "酸液黏涕",
     "nameEn": "Bile Snot",
-    "tooltip": "目标单位每秒失去能量，减少移动速度并且失去侦测能力。<n/><c val=\"FF0000\">无法对巢穴单位使用。</c><n/><c val=\"FFFF00\">冷却时间:</c> <c val=\"FFFF00\" validator=\"PhaegoreBileSnot1\">35s</c>|<c val=\"FFFF00\" validator=\"PhaegoreBileSnot2\">30s</c>|<c val=\"FFFF00\" validator=\"PhaegoreBileSnot3\">25s</c>|<c val=\"FFFF00\" validator=\"PhaegoreBileSnot4\">20s</c><n/><c val=\"BB77FF\">能量消耗:</c> <c val=\"BB77FF\" validator=\"PhaegoreBileSnot1\">50</c>|<c val=\"BB77FF\" validator=\"PhaegoreBileSnot2\">40</c>|<c val=\"BB77FF\" validator=\"PhaegoreBileSnot3\">30</c>|<c val=\"BB77FF\" validator=\"PhaegoreBileSnot4\">20</c><n/><c val=\"FFCF3D\">持续时间:</c> <c val=\"FFCF3D\" validator=\"PhaegoreBileSnot1\">5s</c>|<c val=\"FFCF3D\" validator=\"PhaegoreBileSnot2\">6s</c>|<c val=\"FFCF3D\" validator=\"PhaegoreBileSnot3\">7s</c>|<c val=\"FFCF3D\" validator=\"PhaegoreBileSnot4\">8s</c><n/><c val=\"FFB977\">能量燃烧:</c> <c val=\"FFB977\" validator=\"PhaegoreBileSnot1\">-10%</c>|<c val=\"FFB977\" validator=\"PhaegoreBileSnot2\">-15%</c>|<c val=\"FFB977\" validator=\"PhaegoreBileSnot3\">-20%</c>|<c val=\"FFB977\" validator=\"PhaegoreBileSnot4\">-25%</c> <c val=\"FFB977\">每秒。</c><n/><c val=\"00FF00\">移动速度:</c> <c val=\"00FF00\" validator=\"PhaegoreBileSnot1\">-15%</c>|<c val=\"00FF00\" validator=\"PhaegoreBileSnot2\">-20%</c>|<c val=\"00FF00\" validator=\"PhaegoreBileSnot3\">-25%</c>|<c val=\"00FF00\" validator=\"PhaegoreBileSnot4\">-30%</c><n/><c val=\"77BBFF\">失去侦测能力。</c><n/><c val=\"FF0000\">仅能在埋地时使用。</c>",
+    "tooltip": "目标单位每秒失去能量，减少移动速度并且失去侦测能力。<n/><c val=\"FF0000\">无法对巢穴单位使用。</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"PhaegoreBileSnot1\">35秒</c>|<c val=\"FFFF00\" validator=\"PhaegoreBileSnot2\">30秒</c>|<c val=\"FFFF00\" validator=\"PhaegoreBileSnot3\">25秒</c>|<c val=\"FFFF00\" validator=\"PhaegoreBileSnot4\">20秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"PhaegoreBileSnot1\">50</c>|<c val=\"BB77FF\" validator=\"PhaegoreBileSnot2\">40</c>|<c val=\"BB77FF\" validator=\"PhaegoreBileSnot3\">30</c>|<c val=\"BB77FF\" validator=\"PhaegoreBileSnot4\">20</c><n/><c val=\"FFCF3D\">持续时间：</c> <c val=\"FFCF3D\" validator=\"PhaegoreBileSnot1\">5秒</c>|<c val=\"FFCF3D\" validator=\"PhaegoreBileSnot2\">6秒</c>|<c val=\"FFCF3D\" validator=\"PhaegoreBileSnot3\">7秒</c>|<c val=\"FFCF3D\" validator=\"PhaegoreBileSnot4\">8秒</c><n/><c val=\"FFB977\">能量流失：</c> <c val=\"FFB977\" validator=\"PhaegoreBileSnot1\">-10%</c>|<c val=\"FFB977\" validator=\"PhaegoreBileSnot2\">-15%</c>|<c val=\"FFB977\" validator=\"PhaegoreBileSnot3\">-20%</c>|<c val=\"FFB977\" validator=\"PhaegoreBileSnot4\">-25%</c> <c val=\"FFB977\">每秒。</c><n/><c val=\"00FF00\">移动速度：</c> <c val=\"00FF00\" validator=\"PhaegoreBileSnot1\">-15%</c>|<c val=\"00FF00\" validator=\"PhaegoreBileSnot2\">-20%</c>|<c val=\"00FF00\" validator=\"PhaegoreBileSnot3\">-25%</c>|<c val=\"00FF00\" validator=\"PhaegoreBileSnot4\">-30%</c><n/><c val=\"77BBFF\">失去侦测能力。</c><n/><c val=\"FF0000\">仅能在埋地时使用。</c>",
     "icon": "btn-ability-zerg-corrosiveblast.png"
   },
   "AlarakDestructionWave": {
@@ -848,11 +848,11 @@
   "IzshaCalldownInfestedBlimp": {
     "nameZh": "呼叫被感染的飞船",
     "nameEn": "Calldown Infested Blimp",
-    "tooltip": "呼叫被感染的飞船。<n/><c val=\"98FB98\">可以使用远视、腐蚀喷射和生成菌毯。</c><n/><c val=\"FF0000\">处于远视状态的飞船无法移动，无法返回之前的形态，但会获得额外技能。</c><n/><c val=\"E6E6E6\">腐蚀喷射</c>：等级2<n/><c val=\"E6E6E6\">生成菌毯</c>：等级3<n/><c val=\"00FF00\">生命值：</c> <c val=\"00FF00\" validator=\"IzshaInfestedBlimp1\">150</c>|<c val=\"00FF00\" validator=\"IzshaInfestedBlimp2\">200</c>|<c val=\"00FF00\" validator=\"IzshaInfestedBlimp3\">250</c>|<c val=\"00FF00\" validator=\"IzshaInfestedBlimp4\">300</c><n/><c val=\"FFFF00\">远视视野：</c> <c val=\"FFFF00\" validator=\"IzshaInfestedBlimp1\">6</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp2\">8</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp3\">10</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp4\">12</c><n/><c val=\"FFFF00\">人口消耗：</c> <c val=\"FFFF00\" validator=\"IzshaInfestedBlimp1\">2</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp2\">2</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp3\">2</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp4\">2</c> <n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"IzshaInfestedBlimp1\">60秒</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp2\">55秒</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp3\">50秒</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp4\">45秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"IzshaInfestedBlimp1\">50</c>|<c val=\"BB77FF\" validator=\"IzshaInfestedBlimp2\">50</c>|<c val=\"BB77FF\" validator=\"IzshaInfestedBlimp3\">50</c>|<c val=\"BB77FF\" validator=\"IzshaInfestedBlimp4\">50</c>",
+    "tooltip": "呼叫被感染的飞船。<n/><c val=\"98FB98\">可以使用监视、腐蚀喷射和生成菌毯。</c><n/><c val=\"FF0000\">处于监视状态的飞船无法移动，无法返回之前的形态，但会获得额外技能。</c><n/><c val=\"E6E6E6\">腐蚀喷射</c>：等级2<n/><c val=\"E6E6E6\">生成菌毯</c>：等级3<n/><c val=\"00FF00\">生命值：</c> <c val=\"00FF00\" validator=\"IzshaInfestedBlimp1\">150</c>|<c val=\"00FF00\" validator=\"IzshaInfestedBlimp2\">200</c>|<c val=\"00FF00\" validator=\"IzshaInfestedBlimp3\">250</c>|<c val=\"00FF00\" validator=\"IzshaInfestedBlimp4\">300</c><n/><c val=\"FFFF00\">监视视野：</c> <c val=\"FFFF00\" validator=\"IzshaInfestedBlimp1\">6</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp2\">8</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp3\">10</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp4\">12</c><n/><c val=\"FFFF00\">人口消耗：</c> <c val=\"FFFF00\" validator=\"IzshaInfestedBlimp1\">2</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp2\">2</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp3\">2</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp4\">2</c> <n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"IzshaInfestedBlimp1\">60秒</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp2\">55秒</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp3\">50秒</c>|<c val=\"FFFF00\" validator=\"IzshaInfestedBlimp4\">45秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"IzshaInfestedBlimp1\">50</c>|<c val=\"BB77FF\" validator=\"IzshaInfestedBlimp2\">50</c>|<c val=\"BB77FF\" validator=\"IzshaInfestedBlimp3\">50</c>|<c val=\"BB77FF\" validator=\"IzshaInfestedBlimp4\">50</c>",
     "icon": "btn-unit-terran-blimpmengsk.png"
   },
   "IzshaSummonCorruptedWall": {
-    "nameZh": "被感染的地堡",
+    "nameZh": "部署感染地堡",
     "nameEn": "Summon Corrupted Wall",
     "tooltip": "创建一个被感染的地堡，一旦扎根就会产生减速光环。<n/><c val=\"FF6B6B\">内部单位无法攻击</c><n/><c val=\"00FF00\">生命值：</c><c val=\"00FF00\" validator=\"IzshaCorruptedWall1\">1000</c>|<c val=\"00FF00\" validator=\"IzshaCorruptedWall2\">1500</c>|<c val=\"00FF00\" validator=\"IzshaCorruptedWall3\">2000</c>|<c val=\"00FF00\" validator=\"IzshaCorruptedWall4\">2500</c><n/><c val=\"008040\">移动减益：</c><c val=\"008040\" validator=\"IzshaCorruptedWall1\">-20%</c>|<c val=\"008040\" validator=\"IzshaCorruptedWall2\">-30%</c>|<c val=\"008040\" validator=\"IzshaCorruptedWall3\">-40%</c>|<c val=\"008040F00\" validator=\"IzshaCorruptedWall4\">-50%</c><n/><c val=\"FFFF00\">光环半径：</c><c val=\"FFFF00\" validator=\"IzshaCorruptedWall1\">5</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall2\">5</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall3\">5</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall4\">5</c><n/><c val=\"FFFF00\">补给消耗：</c><c val=\"FFFF00\" validator=\"IzshaCorruptedWall1\">3</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall2\">3</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall3\">3</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall4\">3</c><n/><c val=\"FFFF00\">冷却时间：</c><c val=\"FFFF00\" validator=\"IzshaCorruptedWall1\">60秒</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall2\">55秒</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall3\">50秒</c>|<c val=\"FFFF00\" validator=\"IzshaCorruptedWall4\">45秒</c><n/><c val=\"BB77FF\">能量消耗：</c><c val=\"BB77FF\" validator=\"IzshaCorruptedWall1\">45</c>|<c val=\"BB77FF\" validator=\"IzshaCorruptedWall2\">40</c>|<c val=\"BB77FF\" validator=\"IzshaCorruptedWall3\">35</c>|<c val=\"BB77FF\" validator=\"IzshaCorruptedWall4\">30</c>",
     "icon": "wireframe-infestedbunkermorph.png"
@@ -865,13 +865,13 @@
   "IzshaIsolation": {
     "nameZh": "隔离",
     "nameEn": "Izsha Isolation",
-    "tooltip": "标记目标位置，短暂延迟后降下一场灾祸，造成伤害并对敌方单位施加减益效果。<n/><c val=\"FF8080\">伤害</c>: ||| (每英雄等级+%)<n/><c val=\"8FC7FF\">能量汲取</c>: <c val=\"8FC7FF\">-15% 每次命中</c><n/><c val=\"E6E6E6\">范围半径</c>: <c val=\"E6E6E6\">1.5</c>|<c val=\"E6E6E6\">2</c>|<c val=\"E6E6E6\">2.5</c>|<c val=\"E6E6E6\">3</c><n/><c val=\"E6E6E6\">范围</c>: <c val=\"E6E6E6\">8</c><n/><c val=\"FFFF00\">冷却时间: </c><c val=\"FFFF00\" validator=\"IzshaIsolation1\">2秒</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation2\">2秒</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation3\">2秒</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation4\">2秒</c><n/><c val=\"FFFF00\">充能: </c><c val=\"FFFF00\" validator=\"IzshaIsolation1\">3</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation2\">6</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation3\">9</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation4\">12</c><n/><c val=\"8FC7FF\">能量消耗</c>: <c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">30</c>",
+    "tooltip": "标记目标位置，短暂延迟后降下一场灾祸，造成伤害并对敌方单位施加减益效果。<n/><c val=\"FF8080\">伤害</c>: ||| (每英雄等级+%)<n/><c val=\"8FC7FF\">能量汲取</c>: <c val=\"8FC7FF\">-15% 每次命中</c><n/><c val=\"E6E6E6\">范围半径</c>: <c val=\"E6E6E6\">1.5</c>|<c val=\"E6E6E6\">2</c>|<c val=\"E6E6E6\">2.5</c>|<c val=\"E6E6E6\">3</c><n/><c val=\"E6E6E6\">射程</c>: <c val=\"E6E6E6\">8</c><n/><c val=\"FFFF00\">冷却时间: </c><c val=\"FFFF00\" validator=\"IzshaIsolation1\">2秒</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation2\">2秒</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation3\">2秒</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation4\">2秒</c><n/><c val=\"FFFF00\">充能: </c><c val=\"FFFF00\" validator=\"IzshaIsolation1\">3</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation2\">6</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation3\">9</c>|<c val=\"FFFF00\" validator=\"IzshaIsolation4\">12</c><n/><c val=\"8FC7FF\">能量消耗</c>: <c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">30</c>|<c val=\"8FC7FF\">30</c>",
     "icon": "btn-upgrade-zagara-scourgesplashdamage.png"
   },
   "MalusCorruptionBomb": {
     "nameZh": "腐蚀炸弹",
     "nameEn": "Corruption Bomb",
-    "tooltip": "在目标位置创建一枚炸弹，数秒后爆炸。爆炸命中的附近敌方单位和建筑将获得减益效果（基于吞噬）。<n/><c val=\"FFFF00\">蟑螂</c> - 视野：<c val=\"FFFF00\">-1</c><n/><c val=\"FFFF00\">刺蛇</c> - 移动速度：<c val=\"FFFF00\">-10%</c><n/><c val=\"FFFF00\">派加兽</c> - 远程武器射程：<c val=\"FFFF00\">-1</c><n/><c val=\"FFFF00\">潜伏者</c> - 触发一次攻击的概率：<c val=\"FFFF00\">0.05</c><n/><c val=\"FFFF00\">腐化者</c> - 揭示视野<n/><c val=\"FFFF00\">欧米茄雷兽</c> - 受到伤害：<c val=\"FFFF00\">25%</c><n/><c val=\"FF8080\">伤害减益：</c><c val=\"FF8080\" validator=\"MalusCorruptionBomb\">65%</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb2\">65%</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb3\">65%</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb4\">65%</c><n/><c val=\"FFFF00\">AOE半径：</c> <c val=\"FFFF00\" validator=\"MalusCorruptionBomb\">4</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb2\">5</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb3\">6</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb4\">7</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"MalusCorruptionBomb\">45秒</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb2\">30秒</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb3\">15秒</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb4\">5秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"MalusCorruptionBomb\">50</c>|<c val=\"BB77FF\" validator=\"MalusCorruptionBomb2\">50</c>|<c val=\"BB77FF\" validator=\"MalusCorruptionBomb3\">50</c>|<c val=\"BB77FF\" validator=\"MalusCorruptionBomb4\">50</c><n/><c val=\"FFFF00\">持续时间：</c> <c val=\"FF8080\" validator=\"MalusCorruptionBomb\">12秒</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb2\">12秒</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb3\">12秒</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb4\">12秒</c><n/><c val=\"FFFF00\">范围</c>：<c val=\"FFFF00\">9</c>",
+    "tooltip": "在目标位置创建一枚炸弹，数秒后爆炸。爆炸命中的附近敌方单位和建筑将获得减益效果（基于吞噬）。<n/><c val=\"FFFF00\">蟑螂</c> - 视野：<c val=\"FFFF00\">-1</c><n/><c val=\"FFFF00\">刺蛇</c> - 移动速度：<c val=\"FFFF00\">-10%</c><n/><c val=\"FFFF00\">派加兽</c> - 远程武器射程：<c val=\"FFFF00\">-1</c><n/><c val=\"FFFF00\">潜伏者</c> - 触发一次攻击的概率：<c val=\"FFFF00\">0.05</c><n/><c val=\"FFFF00\">腐化者</c> - 暴露目标视野<n/><c val=\"FFFF00\">欧米茄雷兽</c> - 受到伤害提高：<c val=\"FFFF00\">25%</c><n/><c val=\"FF8080\">伤害减益：</c><c val=\"FF8080\" validator=\"MalusCorruptionBomb\">65%</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb2\">65%</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb3\">65%</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb4\">65%</c><n/><c val=\"FFFF00\">AOE半径：</c> <c val=\"FFFF00\" validator=\"MalusCorruptionBomb\">4</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb2\">5</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb3\">6</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb4\">7</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"MalusCorruptionBomb\">45秒</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb2\">30秒</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb3\">15秒</c>|<c val=\"FFFF00\" validator=\"MalusCorruptionBomb4\">5秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"MalusCorruptionBomb\">50</c>|<c val=\"BB77FF\" validator=\"MalusCorruptionBomb2\">50</c>|<c val=\"BB77FF\" validator=\"MalusCorruptionBomb3\">50</c>|<c val=\"BB77FF\" validator=\"MalusCorruptionBomb4\">50</c><n/><c val=\"FFFF00\">持续时间：</c> <c val=\"FF8080\" validator=\"MalusCorruptionBomb\">12秒</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb2\">12秒</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb3\">12秒</c>|<c val=\"FF8080\" validator=\"MalusCorruptionBomb4\">12秒</c><n/><c val=\"FFFF00\">射程</c>：<c val=\"FFFF00\">9</c>",
     "icon": "btn-ability-zerg-parasiticbomb.png"
   },
   "MalusOrdure": {
@@ -889,7 +889,7 @@
   "PrimalDevour": {
     "nameZh": "吞噬",
     "nameEn": "Devour",
-    "tooltip": "吞噬一个虫族单位，吸收其精华以获得暂时的力量。<n/>每次吞噬都会根据被吞噬单位的类型获得一个持续 60 秒的增益效果。<n/>最大充能：<c val=\"FFFF00\">1/2/3/4</c><n/>充能冷却时间：<c val=\"FFFF00\">60/30/20/15秒</c><n/>增益持续时间：<c val=\"FFFF00\">60秒</c><n/>每种增益最大层数：<c val=\"FFFF00\">4</c><n/><c val=\"FFFF00\">王虫</c> - 补给加成：<c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">工蜂</c> - 获得瓦斯：<c val=\"FFFF00\">+5</c><n/><c val=\"FFFF00\">虫后</c> - 生成马吕斯幼虫：<c val=\"FFFF00\">1/1秒</c><n/><c val=\"FFFF00\">跳虫</c> - 能量再生加成：<c val=\"FFFF00\">1</c><n/><c val=\"FFFF00\">爆虫</c> - 移动速度加成：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">蟑螂</c> - 生命护甲加成：<c val=\"FFFF00\">5</c><n/><c val=\"FFFF00\">刺蛇</c> - 攻击速度加成：<c val=\"FFFF00\">20%</c><n/><c val=\"FFFF00\">派加兽</c> - 伤害减免：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">潜伏者</c> - 范围伤害几率加成：<c val=\"FFFF00\">0.25</c>，并获得范围武器<n/><c val=\"FFFF00\">腐化者</c> - 视野加成：<c val=\"FFFF00\">2</c><n/><c val=\"FFFF00\">莽兽</c> - 武器射程加成：<c val=\"FFFF00\">1.5</c>，并获得对空武器<n/><c val=\"FFFF00\">S.O.M.F</c> - 总伤害加成：<c val=\"FFFF00\">25%</c>",
+    "tooltip": "吞噬一个虫族单位，吸收其精华以获得暂时的力量。<n/>每次吞噬都会根据被吞噬单位的类型获得一个持续 60 秒的增益效果。<n/>最大充能：<c val=\"FFFF00\">1/2/3/4</c><n/>充能冷却时间：<c val=\"FFFF00\">60/30/20/15秒</c><n/>增益持续时间：<c val=\"FFFF00\">60秒</c><n/>每种增益最大层数：<c val=\"FFFF00\">4</c><n/><c val=\"FFFF00\">王虫</c> - 补给加成：<c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">工蜂</c> - 获得瓦斯：<c val=\"FFFF00\">+5</c><n/><c val=\"FFFF00\">虫后</c> - 生成马吕斯巢虫：<c val=\"FFFF00\">1/1秒</c><n/><c val=\"FFFF00\">跳虫</c> - 能量再生加成：<c val=\"FFFF00\">1</c><n/><c val=\"FFFF00\">爆虫</c> - 移动速度加成：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">蟑螂</c> - 生命护甲加成：<c val=\"FFFF00\">5</c><n/><c val=\"FFFF00\">刺蛇</c> - 攻击速度加成：<c val=\"FFFF00\">20%</c><n/><c val=\"FFFF00\">派加兽</c> - 伤害减免：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">潜伏者</c> - 范围伤害几率加成：<c val=\"FFFF00\">0.25</c>，并获得范围武器<n/><c val=\"FFFF00\">腐化者</c> - 视野加成：<c val=\"FFFF00\">2</c><n/><c val=\"FFFF00\">莽兽</c> - 武器射程加成：<c val=\"FFFF00\">1.5</c>，并获得对空武器<n/><c val=\"FFFF00\">S.O.M.F</c> - 总伤害加成：<c val=\"FFFF00\">25%</c>",
     "icon": "btn-ability-zerg-corruption-color.png"
   },
   "MalusScannerSweep": {
@@ -901,7 +901,7 @@
   "KraithSpineVolleyAbil": {
     "nameZh": "脊刺齐射",
     "nameEn": "Spine Volley",
-    "tooltip": "克雷斯向目标区域发射一阵脊刺，并对受影响单位施加<c val=\"FFFF00\">钉住</c>。<n/>对<c val=\"FFFF00\">%</c>（轻甲）、<c val=\"FFFF00\">80%</c>（重甲）和<c val=\"FFFF00\">10%</c>（英雄）造成伤害。<n/>不会对建筑单位造成伤害<n/><c val=\"FF0000\">引导技能（例如，无法取消）</c><n/>受影响单位的移动速度降低<c val=\"FFFF00\">10%</c>，且无法使用近战或远程武器攻击。隐形单位会被显形，雷达特性会被禁用。<n/><c val=\"FFFF00\">冷却时间</c>: <c val=\"FFFF00\" validator=\"KraithSpineVolley1\">75秒</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley2\">65秒</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley3\">55秒</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley4\">40秒</c><n/><c val=\"FF6161\">伤害（每枚导弹）</c>: <c val=\"FF6161\" validator=\"KraithSpineVolley1\"></c>|<c val=\"FF6161\" validator=\"KraithSpineVolley2\"></c>|<c val=\"FF6161\" validator=\"KraithSpineVolley3\"></c>|<c val=\"FF6161\" validator=\"KraithSpineVolley4\"></c> <c val=\"FF6161\">（每英雄等级+%）</c><n/><c val=\"FFFF00\">持续时间</c>: <c val=\"FFFFFF\">2.5秒</c><n/><c val=\"BB77FF\">能量消耗</c>: <c val=\"BB77FF\" validator=\"KraithSpineVolley1\">50</c>|<c val=\"BB77FF\" validator=\"KraithSpineVolley2\">40</c>|<c val=\"BB77FF\" validator=\"KraithSpineVolley3\">30</c>|<c val=\"BB77FF\" validator=\"KraithSpineVolley4\">20</c><n/><c val=\"FFFF00\">半径:</c> <c val=\"FFFF00\" validator=\"KraithSpineVolley1\">1</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley2\">1.33</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley3\">1.66</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley4\">2</c><n/><c val=\"00CCFF\">距离: 3 -></c> <c val=\"00CCFF\" validator=\"KraithSpineVolley1\">12</c>|<c val=\"00CCFF\" validator=\"KraithSpineVolley2\">14</c>|<c val=\"00CCFF\" validator=\"KraithSpineVolley3\">16</c>|<c val=\"00CCFF\" validator=\"KraithSpineVolley4\">18</c>",
+    "tooltip": "克雷斯向目标区域发射一阵脊刺，并对受影响单位施加<c val=\"FFFF00\">钉住</c>。<n/>对轻甲造成 <c val=\"FFFF00\">%</c> 伤害、对重甲造成 <c val=\"FFFF00\">80%</c> 伤害、对英雄造成 <c val=\"FFFF00\">10%</c> 伤害。<n/>不会对建筑单位造成伤害<n/><c val=\"FF0000\">引导技能（例如，无法取消）</c><n/>受影响单位的移动速度降低<c val=\"FFFF00\">10%</c>，且无法使用近战或远程武器攻击。隐形单位会被显形，雷达特性会被禁用。<n/><c val=\"FFFF00\">冷却时间</c>: <c val=\"FFFF00\" validator=\"KraithSpineVolley1\">75秒</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley2\">65秒</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley3\">55秒</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley4\">40秒</c><n/><c val=\"FF6161\">伤害（每根脊刺）</c>: <c val=\"FF6161\" validator=\"KraithSpineVolley1\"></c>|<c val=\"FF6161\" validator=\"KraithSpineVolley2\"></c>|<c val=\"FF6161\" validator=\"KraithSpineVolley3\"></c>|<c val=\"FF6161\" validator=\"KraithSpineVolley4\"></c> <c val=\"FF6161\">（每英雄等级+%）</c><n/><c val=\"FFFF00\">持续时间</c>: <c val=\"FFFFFF\">2.5秒</c><n/><c val=\"BB77FF\">能量消耗</c>: <c val=\"BB77FF\" validator=\"KraithSpineVolley1\">50</c>|<c val=\"BB77FF\" validator=\"KraithSpineVolley2\">40</c>|<c val=\"BB77FF\" validator=\"KraithSpineVolley3\">30</c>|<c val=\"BB77FF\" validator=\"KraithSpineVolley4\">20</c><n/><c val=\"FFFF00\">半径:</c> <c val=\"FFFF00\" validator=\"KraithSpineVolley1\">1</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley2\">1.33</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley3\">1.66</c>|<c val=\"FFFF00\" validator=\"KraithSpineVolley4\">2</c><n/><c val=\"00CCFF\">射程：3 -></c> <c val=\"00CCFF\" validator=\"KraithSpineVolley1\">12</c>|<c val=\"00CCFF\" validator=\"KraithSpineVolley2\">14</c>|<c val=\"00CCFF\" validator=\"KraithSpineVolley3\">16</c>|<c val=\"00CCFF\" validator=\"KraithSpineVolley4\">18</c>",
     "icon": "btn-upgrade-stetmann-mechamissileattacks-level1.png"
   },
   "KraithCrashingChargeAbil": {
@@ -913,17 +913,17 @@
   "KraithSpikedHide": {
     "nameZh": "尖刺外皮",
     "nameEn": "Spiked Hide",
-    "tooltip": "单位狂怒，并每隔<c val=\"FFFF00\">0.7</c>秒对攻击它的非建筑单位反击一次。对受影响单位施加<c val=\"FFFF00\">棘刺流血</c><n/><c val=\"FF6161\">伤害反射仅限于目标攻击单位12范围内</c><n/>英雄单位受到<c val=\"FF6161\">300%</c>伤害<n/>一个可叠加的流血效果，每秒造成点伤害，持续<c val=\"FFFF00\">5</c>秒<n/><c val=\"FFFF00\">冷却时间:</c> <c val=\"FFFF00\" validator=\"KraithSpikedHide1\">60秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide2\">55秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide3\">50秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide4\">45秒</c><n/><c val=\"FF6161\">伤害:</c> <c val=\"FF6161\" validator=\"KraithSpikedHide1\"></c>|<c val=\"FF6161\" validator=\"KraithSpikedHide2\"></c>|<c val=\"FF6161\" validator=\"KraithSpikedHide3\"></c>|<c val=\"FF6161\" validator=\"KraithSpikedHide4\"></c> <c val=\"FFFF00\"><c val=\"FF6161\">（每英雄等级+%）</c><n/></c>持续时间: <c val=\"FFFF00\" validator=\"KraithSpikedHide1\">秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide2\">秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide3\">秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide4\">秒</c><n/><c val=\"BB77FF\">能量消耗:</c> <c val=\"BB77FF\" validator=\"KraithSpikedHide1\">30</c>|<c val=\"BB77FF\" validator=\"KraithSpikedHide2\">40</c>|<c val=\"BB77FF\" validator=\"KraithSpikedHide3\">50</c>|<c val=\"BB77FF\" validator=\"KraithSpikedHide4\">60</c>",
+    "tooltip": "单位狂怒，并每隔<c val=\"FFFF00\">0.7</c>秒对攻击它的非建筑单位反击一次。对受影响单位施加<c val=\"FFFF00\">脊刺流血</c><n/><c val=\"FF6161\">伤害反射仅限于目标攻击单位12范围内</c><n/>英雄单位受到<c val=\"FF6161\">300%</c>伤害<n/>一个可叠加的流血效果，每秒造成点伤害，持续<c val=\"FFFF00\">5</c>秒<n/><c val=\"FFFF00\">冷却时间:</c> <c val=\"FFFF00\" validator=\"KraithSpikedHide1\">60秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide2\">55秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide3\">50秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide4\">45秒</c><n/><c val=\"FF6161\">伤害:</c> <c val=\"FF6161\" validator=\"KraithSpikedHide1\"></c>|<c val=\"FF6161\" validator=\"KraithSpikedHide2\"></c>|<c val=\"FF6161\" validator=\"KraithSpikedHide3\"></c>|<c val=\"FF6161\" validator=\"KraithSpikedHide4\"></c> <c val=\"FFFF00\"><c val=\"FF6161\">（每英雄等级+%）</c><n/></c>持续时间: <c val=\"FFFF00\" validator=\"KraithSpikedHide1\">秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide2\">秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide3\">秒</c>|<c val=\"FFFF00\" validator=\"KraithSpikedHide4\">秒</c><n/><c val=\"BB77FF\">能量消耗:</c> <c val=\"BB77FF\" validator=\"KraithSpikedHide1\">30</c>|<c val=\"BB77FF\" validator=\"KraithSpikedHide2\">40</c>|<c val=\"BB77FF\" validator=\"KraithSpikedHide3\">50</c>|<c val=\"BB77FF\" validator=\"KraithSpikedHide4\">60</c>",
     "icon": "btn-ability-zerg-kraith-thornsaura.png"
   },
   "KraithOppressivePuke": {
     "nameZh": "压制喷吐",
     "nameEn": "Oppressive Puke",
-    "tooltip": "制造一个毒潭，降低攻击/移动速度，并阻止敌方地面单位和建筑使用基于能量的技能以及护盾/生命/能量回复。<n/><c val=\"FF6161\">受压制喷吐影响的单位失去重甲属性</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"KraithOppressivePuke1\">60s</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke2\">50s</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke3\">40s</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke4\">30s</c><n/><c val=\"FFFF00\">持续时间：</c> <c val=\"FFFF00\" validator=\"KraithOppressivePuke1\">10s</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke2\">15s</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke3\">20s</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke4\">25s</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"KraithOppressivePuke1\">50</c>|<c val=\"BB77FF\" validator=\"KraithOppressivePuke2\">40</c>|<c val=\"BB77FF\" validator=\"KraithOppressivePuke3\">30</c>|<c val=\"BB77FF\" validator=\"KraithOppressivePuke4\">20</c><n/><c val=\"FF6161\">攻击速度降低：75%</c><n/><c val=\"FF6161\">移动速度降低：</c> <c val=\"FF6161\">40%</c><n/><c val=\"00FFFF\">半径：</c> <c val=\"00FFFF\" validator=\"KraithOppressivePuke1\">4</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke2\">5</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke3\">6</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke4\">7</c><n/><c val=\"00FFFF\">射程：</c> <c val=\"00FFFF\" validator=\"KraithOppressivePuke1\">12</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke2\">14</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke3\">16</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke4\">18</c><n/><c val=\"FFFF00\">护盾消耗：5%</c> 每秒",
+    "tooltip": "制造一个毒潭，降低攻击/移动速度，并阻止敌方地面单位和建筑使用基于能量的技能以及护盾/生命/能量回复。<n/><c val=\"FF6161\">受压制喷吐影响的单位失去重甲属性</c><n/><c val=\"FFFF00\">冷却时间：</c> <c val=\"FFFF00\" validator=\"KraithOppressivePuke1\">60秒</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke2\">50秒</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke3\">40秒</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke4\">30秒</c><n/><c val=\"FFFF00\">持续时间：</c> <c val=\"FFFF00\" validator=\"KraithOppressivePuke1\">10秒</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke2\">15秒</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke3\">20秒</c>|<c val=\"FFFF00\" validator=\"KraithOppressivePuke4\">25秒</c><n/><c val=\"BB77FF\">能量消耗：</c> <c val=\"BB77FF\" validator=\"KraithOppressivePuke1\">50</c>|<c val=\"BB77FF\" validator=\"KraithOppressivePuke2\">40</c>|<c val=\"BB77FF\" validator=\"KraithOppressivePuke3\">30</c>|<c val=\"BB77FF\" validator=\"KraithOppressivePuke4\">20</c><n/><c val=\"FF6161\">攻击速度降低：75%</c><n/><c val=\"FF6161\">移动速度降低：</c> <c val=\"FF6161\">40%</c><n/><c val=\"00FFFF\">半径：</c> <c val=\"00FFFF\" validator=\"KraithOppressivePuke1\">4</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke2\">5</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke3\">6</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke4\">7</c><n/><c val=\"00FFFF\">射程：</c> <c val=\"00FFFF\" validator=\"KraithOppressivePuke1\">12</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke2\">14</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke3\">16</c>|<c val=\"00FFFF\" validator=\"KraithOppressivePuke4\">18</c><n/><c val=\"FFFF00\">护盾消耗：5%</c> 每秒",
     "icon": "btn-ability-zerg-slivan-disablingcloud.png"
   },
   "EnergizerOvercharge": {
-    "nameZh": "超载",
+    "nameZh": "过载",
     "nameEn": "Overcharge",
     "tooltip": "目标区域内的单位将进入过载状态，持续10秒\n在此期间，该单位将获得强化属性：\n移动速度：-0.5\n攻击速度：2倍\n造成伤害：+40%\n生命值/护盾：+50%\n能量吸取：1:1\n冷却恢复速度：+50%\n\n持续时间结束后，该单位将死亡",
     "icon": "btn-upgrade-protoss-fenix-dragoonovercharge.png"
@@ -1007,7 +1007,7 @@
     "icon": "btn-unit-protoss-immortal.png"
   },
   "AndorCalldownSCV": {
-    "nameZh": "雇佣「SCV」",
+    "nameZh": "雇佣SCV",
     "nameEn": "Calldown SCV",
     "tooltip": "呼叫一个SCV，消耗1补给。",
     "icon": "btn-unit-terran-scv.png"
@@ -1015,7 +1015,7 @@
   "AndorCalldownCleaningBot": {
     "nameZh": "雇佣一台清除机器人",
     "nameEn": "Calldown Cleaning Bot",
-    "tooltip": "召唤一个清除机器人。消耗8人口。",
+    "tooltip": "召唤一个清除机器人。消耗8补给。",
     "icon": "wireframe-critter-cleaningbot.png"
   },
   "Rapidfire": {
@@ -1031,7 +1031,7 @@
     "icon": "btn-unit-terran-targetingdrone.png"
   },
   "RenewingTune": {
-    "nameZh": "治愈咏叹！",
+    "nameZh": "治愈咏叹",
     "nameEn": "Renewing Tune",
     "tooltip": "为单位持续恢复生命值。<n/>范围: <c val=\"FFFFFF\" validator=\"RenewingTune\"> 5</c>|<c val=\"FFFFFF\" validator=\"RenewingTune2\"> 7</c>|<c val=\"FFFFFF\" validator=\"RenewingTune3\"> 9</c><n/>生命恢复量/秒: <c val=\"FFFF00\" validator=\"RenewingTune\">10</c>|<c val=\"FFFF00\" validator=\"RenewingTune2\">25</c>|<c val=\"FFFF00\" validator=\"RenewingTune3\">50</c><n/>护盾恢复量/秒: <c val=\"FFFF00\" validator=\"RenewingTune\"></c>|<c val=\"FFFF00\" validator=\"RenewingTune2\">10</c>|<c val=\"FFFF00\" validator=\"RenewingTune3\"> 25</c><n/>持续时间: <c val=\"FFFF00\"validator=\"RenewingTune\">5</c>|<c val=\"FFFF00\"validator=\"RenewingTune2\">6</c>|<c val=\"FFFF00\" validator=\"RenewingTune3\">7</c><n/>目标单位:<c val=\"FFFF00\" validator=\"RenewingTune\"> 你的单位</c>|<c val=\"FFFF00\" validator=\"RenewingTune2\"> 你和友方的单位</c>|<c val=\"FFFF00\" validator=\"RenewingTune3\"> 所有友方单位和建筑</c>",
     "icon": "btn-progression-hornerhan-11-mechhealing.png"
@@ -1043,9 +1043,9 @@
     "icon": "wireframe-terran-civilianprisoner.png"
   },
   "Doubletime": {
-    "nameZh": "双倍速！！！（还好不是红色有角）",
+    "nameZh": "双倍速",
     "nameEn": "Doubletime",
-    "tooltip": "增加范围内单位的移动速度<n/>冷却时间：<c val=\" FFFF00\"  validator=\"Doubletime\">60</c>|<c val=\" FFFF00\"  validator=\"Doubletime2\">50</c>|<c val=\" FFFF00\"  validator=\"Doubletime3\">40</c><n/>目标：<c val=\" FFFF00\" validator=\"Doubletime\">你的单位</c>|<c val=\" FFFF00\" validator=\"Doubletime2\">你的单位</c>|<c val=\" FFFF00\" validator=\"Doubletime3\">盟友单位</c><n/>射程：<c val=\" FFFFFF\"  validator=\"Doubletime\">7</c>|<c val=\" FFFFFF\"  validator=\"Doubletime2\">9</c>|<c val=\" FFFFFF\"  validator=\"Doubletime3\">11<n/></c>移动速度加成：<c val=\"00FF00\"  validator=\"Doubletime\">35%</c>|<c val=\"00FF00\"  validator=\"Doubletime2\">45%</c>|<c val=\"00FF00\"  validator=\"Doubletime3\">55%</c><n/>持续时间：<c val=\"FFFF00\"  validator=\"Doubletime\">7秒</c>|<c val=\"FFFF00\"  validator=\"Doubletime2\">10秒</c>|<c val=\"FFFF00\"  validator=\"Doubletime3\">12秒",
+    "tooltip": "增加范围内单位的移动速度<n/>冷却时间：<c val=\" FFFF00\"  validator=\"Doubletime\">60</c>|<c val=\" FFFF00\"  validator=\"Doubletime2\">50</c>|<c val=\" FFFF00\"  validator=\"Doubletime3\">40</c><n/>目标：<c val=\" FFFF00\" validator=\"Doubletime\">你的单位</c>|<c val=\" FFFF00\" validator=\"Doubletime2\">你的单位</c>|<c val=\" FFFF00\" validator=\"Doubletime3\">友方单位</c><n/>范围：<c val=\" FFFFFF\"  validator=\"Doubletime\">7</c>|<c val=\" FFFFFF\"  validator=\"Doubletime2\">9</c>|<c val=\" FFFFFF\"  validator=\"Doubletime3\">11<n/></c>移动速度加成：<c val=\"00FF00\"  validator=\"Doubletime\">35%</c>|<c val=\"00FF00\"  validator=\"Doubletime2\">45%</c>|<c val=\"00FF00\"  validator=\"Doubletime3\">55%</c><n/>持续时间：<c val=\"FFFF00\"  validator=\"Doubletime\">7秒</c>|<c val=\"FFFF00\"  validator=\"Doubletime2\">10秒</c>|<c val=\"FFFF00\"  validator=\"Doubletime3\">12秒",
     "icon": "btn-ability-stetmann-topbar-speedconfiguration.png"
   },
   "DJBassDrop": {
@@ -1055,9 +1055,9 @@
     "icon": "btn-ability-terran-lockon.png"
   },
   "DJAllPartOfTheShow": {
-    "nameZh": "整场演出",
+    "nameZh": "演出一员",
     "nameEn": "All Part Of The Show",
-    "tooltip": "冷却缩减： <c val=\" FFFF00\" validator=\"AllPartOfTheShow\">15</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">20</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">25<n/>冷却缩减： <c val=\" FFFF00\" validator=\"AllPartOfTheShow\">15</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">10</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">5<n/>范围： <c val=\"FFFFFF\" validator=\"AllPartOfTheShow\"> 5</c>|<c val=\"FFFFFF\" validator=\"AllPartOfTheShow2\">7</c>|<c val=\"FFFFFF\" validator=\"AllPartOfTheShow3\">10</c><n/>额外视野半径： <c val=\" FFFF00\" validator=\"AllPartOfTheShow\">3</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">5</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">7</c><n/>冷却时间： <c val=\" FFFF00\" validator=\"AllPartOfTheShow\">60</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">45</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">30<n/>目标： <c val=\" FFFF00\" validator=\"AllPartOfTheShow\">你的单位</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">你的单位</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">友方单位",
+    "tooltip": "冷却缩减：<c val=\" FFFF00\" validator=\"AllPartOfTheShow\">15</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">20</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">25<n/>冷却缩减：<c val=\" FFFF00\" validator=\"AllPartOfTheShow\">15</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">10</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">5<n/>范围：<c val=\"FFFFFF\" validator=\"AllPartOfTheShow\"> 5</c>|<c val=\"FFFFFF\" validator=\"AllPartOfTheShow2\">7</c>|<c val=\"FFFFFF\" validator=\"AllPartOfTheShow3\">10</c><n/>额外视野半径：<c val=\" FFFF00\" validator=\"AllPartOfTheShow\">3</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">5</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">7</c><n/>冷却时间：<c val=\" FFFF00\" validator=\"AllPartOfTheShow\">60</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">45</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">30<n/>目标：<c val=\" FFFF00\" validator=\"AllPartOfTheShow\">你的单位</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow2\">你的单位</c>|<c val=\" FFFF00\" validator=\"AllPartOfTheShow3\">友方单位",
     "icon": "ui_glues_icons_clanleader.png"
   },
   "RattlesnakeDeployRevitalizer": {
@@ -1069,7 +1069,7 @@
   "RattlesnakeSuperStimpack": {
     "nameZh": "秘密储藏兴奋剂",
     "nameEn": "SuperStimpack",
-    "tooltip": "增加<c val=\"ffff8a\">响尾蛇</c>收到的治疗效果50%，增加射程1,并且造成101%，持续5 秒。<n/>与重锤弹药共享冷却时间。",
+    "tooltip": "提高<c val=\"ffff8a\">响尾蛇</c>受到的治疗效果 50%，射程提高 1，并使其在 5 秒内造成 101% 的伤害。<n/>与重锤弹药共享冷却时间",
     "icon": "btn-upgrade-tychus-marauder-secretstash.png"
   },
   "RattlesnakeStunShot": {
@@ -1087,7 +1087,7 @@
   "RattlesnakeEmptyClip": {
     "nameZh": "清空弹夹",
     "nameEn": "Empty Clip",
-    "tooltip": "凯文将立即重新装弹并且触发肾上腺素飙升效果。",
+    "tooltip": "立即使凯文重新装弹并触发肾上腺素激增效果。",
     "icon": "btn-techupgrade-terran-missilepods.png"
   },
   "RattlesnakeHammerBullets": {
@@ -1143,7 +1143,7 @@
     "icon": "btn-upgrade-protoss-alarak-waveknockbackdistanceincreased.png"
   },
   "ChewbieGo": {
-    "nameZh": "去吧秋比！",
+    "nameZh": "去吧秋伊小跟班！",
     "nameEn": "Chewbie Go",
     "tooltip": "投掷储备的秋伊小跟班至目标位置，每次命中生成一只新的秋伊小跟班。<n/>每次施放消耗的充能数取决于秋伊小跟班储备等级、可用人口和晶体矿。<n/><c val=\"FF8080\">伤害：（每个英雄等级+10%）</c><n/><c val=\"00FF00\">射程：5</c><n/><c val=\"00FFFF\">命中半径：1</c><n/><c val=\"FFFF00\">最大充能次数：1</c><n/><c val=\"FFFF00\">充能时间：每次2秒</c>",
     "icon": "ui-kerriganupgrades-wildmutation.png"
@@ -1211,13 +1211,13 @@
   "NightingaleJudgment": {
     "nameZh": "审判",
     "nameEn": "Judgment",
-    "tooltip": "对一条直线上的所有敌人造成伤害。<n/><c val=\"FF8080\">伤害</c>:  (+30% 每南丁格尔等级)<n/>射程: 15",
+    "tooltip": "对一条直线上的所有敌人造成伤害。<n/><c val=\"FF8080\">伤害</c>: （南丁格尔每升一级 +30%）<n/>射程: 15",
     "icon": "btn-ability-protoss-thermallance.png"
   },
   "NightingaleIntervention": {
     "nameZh": "干预",
     "nameEn": "Intervention",
-    "tooltip": "释放一道强烈的光能冲击波，对南丁格尔正下方的单位造成范围伤害。<n/>激活时无法攻击（但可以施放法术）。不影响建筑。<n/><c val=\"FF8080\">伤害</c>：<c val=\"FF8080\"> (+30% 每南丁格尔等级) 每秒。</c><n/><c val=\"E6E6E6\">范围</c>：<c val=\"E6E6E6\">4</c><n/><c val=\"E6E6E6\">持续时间<s>：15 秒</c>",
+    "tooltip": "释放一道强烈的光能冲击波，对南丁格尔正下方的单位造成范围伤害。<n/>激活时无法攻击（但可以施放法术）。不影响建筑。<n/><c val=\"FF8080\">伤害</c>：<c val=\"FF8080\">每秒造成 （南丁格尔每升一级 +30%）点伤害。</c><n/><c val=\"E6E6E6\">范围</c>：<c val=\"E6E6E6\">4</c><n/><c val=\"E6E6E6\">持续时间<s>：15 秒</c>",
     "icon": "btn-upgrade-karax_solarlance.png"
   },
   "NightingaleDivineShield": {
@@ -1253,31 +1253,31 @@
   "CalldownVulture": {
     "nameZh": "呼叫秃鹫",
     "nameEn": "Calldown Vulture",
-    "tooltip": "召唤一辆能够对地攻击的秃鹫战车",
+    "tooltip": "呼叫一辆能够对地攻击的秃鹫战车",
     "icon": "wireframe-terran-vulture.png"
   },
   "SophiaCalldownAirFighter": {
     "nameZh": "呼叫空中斗士",
     "nameEn": "Calldown Air Fighter",
-    "tooltip": "召唤一架能够进行空对空战斗和对地轰炸的战斗机",
+    "tooltip": "呼叫一架能够进行空对空战斗和对地轰炸的战斗机",
     "icon": "btn-unit-terran-griffon.png"
   },
   "SophiaCalldownTank": {
     "nameZh": "呼叫坦克",
     "nameEn": "Calldown Tk",
-    "tooltip": "召唤一辆只能在攻城模式下攻击的攻城坦克。",
+    "tooltip": "呼叫一辆只能在攻城模式下攻击的攻城坦克。",
     "icon": "btn-unit-terran-siegetankblackops-tank.png"
   },
   "SophiaCalldownThor": {
     "nameZh": "呼叫雷神",
     "nameEn": "Calldown Thor",
-    "tooltip": "召唤一个装备激光的雷神，可以链式攻击地面和空中单位",
+    "tooltip": "呼叫一个装备激光的雷神，可以链式攻击地面和空中单位",
     "icon": "btn-unit-terran-thor-umojan.png"
   },
   "SophiaWhereDoesTheTimeGo": {
     "nameZh": "时间都去哪了",
     "nameEn": "Where Does The Time Go",
-    "tooltip": "制造一条轨迹，使敌人的时间倍率降低。水洼持续4秒。<n/>能量消耗：<c val=\"9370DB\">75</c><n/>时间倍率降低：30%</s><n/>冷却时间：<c val=\"DCDCDC\">60s</c>|<c val=\"DCDCDC\">50s</c>|<c val=\"DCDCDC\">40s</c>|<c val=\"DCDCDC\">35s</c></s><n/>持续时间：5|6|7|8</s>",
+    "tooltip": "制造一条轨迹，使敌人的时间倍率降低。水洼持续4秒。<n/>能量消耗：<c val=\"9370DB\">75</c><n/>时间倍率降低：30%</s><n/>冷却时间：<c val=\"DCDCDC\">60秒</c>|<c val=\"DCDCDC\">50秒</c>|<c val=\"DCDCDC\">40秒</c>|<c val=\"DCDCDC\">35秒</c></s><n/>持续时间：5|6|7|8</s>",
     "icon": "btn-ability-tychus-spectre-ultrasonicpulse.png"
   },
   "SophiaBlink": {
@@ -1313,13 +1313,13 @@
   "SirRoachingtonWebPull": {
     "nameZh": "蛛网拉拽",
     "nameEn": "Web Pull",
-    "tooltip": "将区域内的敌方单位拉近，并留下蛛网，使敌人减速并缓慢为友军施加护盾。<n/><c val=\"98FB98\">可将地面和空中单位设为目标</c><n/><c val=\"00FF00\">拉拽距离: 3</c><n/><c val=\"00FF00\">移动速度降低: -%|--89%|--79%|--69%</c><n/><c val=\"E6E6E6\">减速持续时间: 2<n/></c><c val=\"E6E6E6\">残留蛛网持续时间: 12s</c><n/><c val=\"87CEEB\">最大护盾增益</c>: <c val=\"87CEEB\">30%</c>|<c val=\"87CEEB\">40%</c>|<c val=\"87CEEB\">50%</c>|<c val=\"87CEEB\">60%</c><n/><c val=\"87CEEB\">每秒护盾恢复</c>: <c val=\"87CEEB\">3%</c>|<c val=\"87CEEB\">4%</c>|<c val=\"87CEEB\">5%</c>|<c val=\"87CEEB\">6%</c><n/><c val=\"FFD700\">你确定这不是毁灭拖拽吗？</c>",
+    "tooltip": "将区域内的敌方单位拉近，并留下蛛网，使敌人减速并缓慢为友军施加护盾。<n/><c val=\"98FB98\">可作用于地面和空中单位</c><n/><c val=\"00FF00\">拉拽距离: 3</c><n/><c val=\"00FF00\">移动速度降低：%|-89%|-79%|-69%</c><n/><c val=\"E6E6E6\">减速持续时间: 2<n/></c><c val=\"E6E6E6\">残留蛛网持续时间：12秒</c><n/><c val=\"87CEEB\">最大护盾增益</c>: <c val=\"87CEEB\">30%</c>|<c val=\"87CEEB\">40%</c>|<c val=\"87CEEB\">50%</c>|<c val=\"87CEEB\">60%</c><n/><c val=\"87CEEB\">每秒护盾恢复</c>: <c val=\"87CEEB\">3%</c>|<c val=\"87CEEB\">4%</c>|<c val=\"87CEEB\">5%</c>|<c val=\"87CEEB\">6%</c><n/><c val=\"FFD700\">你确定这不是毁灭拖拽吗？</c>",
     "icon": "btn-ability-zerg-debilitatingbile.png"
   },
   "SirRoachingtonHatTrick": {
     "nameZh": "洛奇顿帽子戏法",
     "nameEn": "Hat Trick",
-    "tooltip": "给3只蟑螂戴上帽子，使其解锁召回并提升属性。4级时解锁腐蚀打击<n/><c val=\"FF6B6B\">只能以蟑螂为目标</c><n/><c val=\"E6E6E6\">视野提升</c>: <c val=\"E6E6E6\">1</c>|<c val=\"E6E6E6\">2</c>|<c val=\"E6E6E6\">3</c>|<c val=\"E6E6E6\">4</c><n/><c val=\"00FF7F\">生命值提升</c>: <c val=\"00FF7F\">50</c>|<c val=\"00FF7F\">300</c>|<c val=\"00FF7F\">500</c>|<c val=\"00FF7F\">800</c><n/><c val=\"00FF7F\">生命回复倍率</c>: <c val=\"00FF7F\">x</c>|<c val=\"00FF7F\">x</c>|<c val=\"00FF7F\">x2</c>|<c val=\"00FF7F\">x3</c><n/><c val=\"E6E6E6\">攻击距离提升</c>: ||<c val=\"E6E6E6\">1</c>|<c val=\"E6E6E6\">2</c><n/><c val=\"E6E6E6\">冷却时间</c>: <c val=\"E6E6E6\">90</c>|<c val=\"E6E6E6\">80</c>|<c val=\"E6E6E6\">70</c>|<c val=\"E6E6E6\">60</c><n/><c val=\"8FC7FF\">能量消耗</c>: <c val=\"E6E6E6\">100</c>|<c val=\"E6E6E6\">90</c>|<c val=\"E6E6E6\">80</c>|<c val=\"E6E6E6\">70</c><n/><c val=\"FFD700\">我们拯救了蟑螂</c>",
+    "tooltip": "给3只蟑螂戴上帽子，解锁召回传送并提升属性。4级时解锁腐蚀胆汁<n/><c val=\"FF6B6B\">只能以蟑螂为目标</c><n/><c val=\"E6E6E6\">视野提升</c>: <c val=\"E6E6E6\">1</c>|<c val=\"E6E6E6\">2</c>|<c val=\"E6E6E6\">3</c>|<c val=\"E6E6E6\">4</c><n/><c val=\"00FF7F\">生命值提升</c>: <c val=\"00FF7F\">50</c>|<c val=\"00FF7F\">300</c>|<c val=\"00FF7F\">500</c>|<c val=\"00FF7F\">800</c><n/><c val=\"00FF7F\">生命回复倍率</c>: <c val=\"00FF7F\">x</c>|<c val=\"00FF7F\">x</c>|<c val=\"00FF7F\">x2</c>|<c val=\"00FF7F\">x3</c><n/><c val=\"E6E6E6\">攻击距离提升</c>: ||<c val=\"E6E6E6\">1</c>|<c val=\"E6E6E6\">2</c><n/><c val=\"E6E6E6\">冷却时间</c>: <c val=\"E6E6E6\">90</c>|<c val=\"E6E6E6\">80</c>|<c val=\"E6E6E6\">70</c>|<c val=\"E6E6E6\">60</c><n/><c val=\"8FC7FF\">能量消耗</c>: <c val=\"E6E6E6\">100</c>|<c val=\"E6E6E6\">90</c>|<c val=\"E6E6E6\">80</c>|<c val=\"E6E6E6\">70</c><n/><c val=\"FFD700\">我们拯救了蟑螂</c>",
     "icon": "decal_protoss_0081_01.png"
   },
   "SkitterSkitterCommandWasps": {
@@ -1373,13 +1373,13 @@
   "VisionaryDefensiveStance": {
     "nameZh": "防御姿态",
     "nameEn": "防卫姿态",
-    "tooltip": "切换远见者至防御姿态，使其可以使用壁垒冲刺技能，并在防御姿态达到3级时解锁低温静滞技能。<n/>同时将地图上的所有单位切换至防御姿态，获得防御和再生增益<n/><c val=\"00FF7F\">生命</c>/<c val=\"87CEEB\">护盾</c>百分比：<c val=\"E6E6E6\">+5%</c> | <c val=\"E6E6E6\">+10%</c> | <c val=\"E6E6E6\">+15%</c> | <c val=\"E6E6E6\">+20%</c> | <c val=\"E6E6E6\">+30%</c><n/>冷却时间：20 | 25 | 30 | 35<n/><c val=\"90EE90\">移动速度</c>: <c val=\"90EE90\">+0.15 </c>| <c val=\"90EE90\">+0.2</c> | <c val=\"90EE90\">+0.25</c> | <c val=\"90EE90\">+0.3</c> | <c val=\"90EE90\">0.35</c><n/><c val=\"00FF7F\">生命</c>/<c val=\"87CEEB\">护盾再生</c>: <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> /秒<n/><c val=\"00FF7F\">最大生命值</c> <c val=\"87CEEB\">和护盾值</c></s>: <c val=\"00FF7F\">+10% | </c><c val=\"00FF7F\">+20% | </c><c val=\"00FF7F\">+30% | </c><c val=\"00FF7F\">+40% | </c><c val=\"00FF7F\">+50%</c><n/><c val=\"00FF7F\">生命/</c><c val=\"87CEEB\">护盾再生</c>: <c val=\"00FF7F\">+1</c> 生命/秒 +3 护盾/秒<n/>攻击现在为单体目标<n/><c val=\"FF8080\">伤害加成</c>: <c val=\"FF8080\">+100% | </c><c val=\"FF8080\">+120% | </c><c val=\"FF8080\">+140% | </c><c val=\"FF8080\">+160% | </c><c val=\"FF8080\">+200%</c><n/><c val=\"00FF7F\">生命偷取</c>: <c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">15%</c><n/><c val=\"00FF7F\">每秒生命再生</c>: <c val=\"00FF7F\">8</c> | <c val=\"00FF7F\">12</c> | <c val=\"00FF7F\">24</c> | <c val=\"00FF7F\">32</c> | <c val=\"00FF7F\">40</c><n/><c val=\"87CEEB\">每秒护盾再生</c>: <c val=\"87CEEB\">4</c> | <c val=\"87CEEB\">6</c> | <c val=\"87CEEB\">12</c> | <c val=\"87CEEB\">16</c> | <c val=\"87CEEB\">20</c>",
+    "tooltip": "切换远见者至防御姿态，使其可以使用堡垒冲刺技能，并在防御姿态达到3级时解锁低温静滞技能。<n/>同时将地图上的所有单位切换至防御姿态，获得防御和再生增益<n/><c val=\"00FF7F\">生命</c>/<c val=\"87CEEB\">护盾</c>百分比：<c val=\"E6E6E6\">+5%</c> | <c val=\"E6E6E6\">+10%</c> | <c val=\"E6E6E6\">+15%</c> | <c val=\"E6E6E6\">+20%</c> | <c val=\"E6E6E6\">+30%</c><n/>冷却时间：20 | 25 | 30 | 35<n/><c val=\"90EE90\">移动速度</c>: <c val=\"90EE90\">+0.15 </c>| <c val=\"90EE90\">+0.2</c> | <c val=\"90EE90\">+0.25</c> | <c val=\"90EE90\">+0.3</c> | <c val=\"90EE90\">0.35</c><n/><c val=\"00FF7F\">生命</c>/<c val=\"87CEEB\">护盾再生</c>: <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> | <c val=\"00FF7F\">+1</c> /秒<n/><c val=\"00FF7F\">最大生命值</c> <c val=\"87CEEB\">和护盾值</c></s>: <c val=\"00FF7F\">+10% | </c><c val=\"00FF7F\">+20% | </c><c val=\"00FF7F\">+30% | </c><c val=\"00FF7F\">+40% | </c><c val=\"00FF7F\">+50%</c><n/><c val=\"00FF7F\">生命/</c><c val=\"87CEEB\">护盾再生</c>: <c val=\"00FF7F\">+1</c> 生命/秒 +3 护盾/秒<n/>攻击现在为单体目标<n/><c val=\"FF8080\">伤害加成</c>: <c val=\"FF8080\">+100% | </c><c val=\"FF8080\">+120% | </c><c val=\"FF8080\">+140% | </c><c val=\"FF8080\">+160% | </c><c val=\"FF8080\">+200%</c><n/><c val=\"00FF7F\">生命偷取</c>: <c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">10% | </c><c val=\"00FF7F\">15%</c><n/><c val=\"00FF7F\">每秒生命再生</c>: <c val=\"00FF7F\">8</c> | <c val=\"00FF7F\">12</c> | <c val=\"00FF7F\">24</c> | <c val=\"00FF7F\">32</c> | <c val=\"00FF7F\">40</c><n/><c val=\"87CEEB\">每秒护盾再生</c>: <c val=\"87CEEB\">4</c> | <c val=\"87CEEB\">6</c> | <c val=\"87CEEB\">12</c> | <c val=\"87CEEB\">16</c> | <c val=\"87CEEB\">20</c>",
     "icon": "high-templar-face-green.png"
   },
   "VisionaryPassiveStance": {
     "nameZh": "被动姿态",
     "nameEn": "Passive Stance",
-    "tooltip": "切换远见者至被动姿态，使其可以使用时空增效技能，并在被动姿态达到3级时解锁时空力场技能<n/>所有单位均设为普通姿态模式，不获得任何加成<n/><c val=\"8FC7FF\">能量再生</c>: <c val=\"8FC7FF\">+0.5</c> | <c val=\"8FC7FF\">+1</c> | <c val=\"8FC7FF\">+1.5</c> | <c val=\"8FC7FF\">+2</c> /秒<n/>冷却时间：20 | 25 | 30 | 35<n/><c val=\"E6E6E6\">时空加速</c>: <c val=\"E6E6E6\">70%</c> / <c val=\"E6E6E6\">80%</c> / <c val=\"E6E6E6\">90%</c> / <c val=\"E6E6E6\">100%</c><n/><c val=\"E6E6E6\">持续时间：120秒</c>",
+    "tooltip": "切换远见者至被动姿态，使其可以使用时空增效技能，并在被动姿态达到3级时解锁时空力场技能<n/>所有单位均切换回普通姿态，不获得任何加成<n/><c val=\"8FC7FF\">能量再生</c>: <c val=\"8FC7FF\">+0.5</c> | <c val=\"8FC7FF\">+1</c> | <c val=\"8FC7FF\">+1.5</c> | <c val=\"8FC7FF\">+2</c> /秒<n/>冷却时间：20 | 25 | 30 | 35<n/><c val=\"E6E6E6\">时空加速</c>: <c val=\"E6E6E6\">70%</c> / <c val=\"E6E6E6\">80%</c> / <c val=\"E6E6E6\">90%</c> / <c val=\"E6E6E6\">100%</c><n/><c val=\"E6E6E6\">持续时间：120秒</c>",
     "icon": "high-templar--face-white.png"
   },
   "VisionaryAggressiveStanceAbility1": {
@@ -1407,7 +1407,7 @@
     "icon": "btn-ability-protoss-stasisfield.png"
   },
   "VisionaryPassiveStanceAbility1": {
-    "nameZh": "时域加速",
+    "nameZh": "时空加速",
     "nameEn": "Temporal Acceleration",
     "tooltip": "全图范围——为传送门、机械台或控制核心提供时间倍率增益\n\n持续时间：15秒\n时间倍率：2 | 2.75 | 3.5 | 4.25",
     "icon": "btn-upgrade-karax-chronofield.png"
@@ -1463,7 +1463,7 @@
   "JunkerDeathNukePurchase": {
     "nameZh": "购买殉爆核弹",
     "nameEn": "Purchase Nuclear Failsafe",
-    "tooltip": "永久为拾荒者装配核能保险。<n/>死亡时释放爆炸，对<c val=\"E6E6E6\">半径5</c>内的敌人造成<c val=\"FF8080\">1000点伤害</c>。英雄复活后效果仍会持续。<n/><c val=\"98FB98\">需要“爆破契约”合约。</c><n/><c val=\"E6E6E6\">打击命中前会有2秒预警。</c>",
+    "tooltip": "永久为拾荒者装配殉爆核弹。<n/>死亡时释放爆炸，对<c val=\"E6E6E6\">半径5</c>内的敌人造成<c val=\"FF8080\">1000点伤害</c>。英雄复活后效果仍会持续。<n/><c val=\"98FB98\">需要爆破合约。</c><n/><c val=\"E6E6E6\">打击命中前会有2秒预警。</c>",
     "icon": "btn-ability-terran-armnuke.png"
   },
   "JunkerHotDrop": {
@@ -1481,7 +1481,7 @@
   "TacticalJump": {
     "nameZh": "战术跳跃",
     "nameEn": "Tactical Jump",
-    "tooltip": "充能一段时间后，跳跃至目标位置。",
+    "tooltip": "充能5秒后跳跃至目标地点。此技能无法被打断。",
     "icon": "btn-ability-hornerhan-fleethyperjump.png"
   },
   "YamatoCannon": {
@@ -1517,7 +1517,7 @@
   "Horner5AirFleet": {
     "nameZh": "空中舰队",
     "nameEn": "Horner 5 AirFleet",
-    "tooltip": "召唤霍纳的舰队进行近距离行星支援。<n/>舰队每秒对目标区域内的随机敌方单位造成 75/0.2+450/2=600 点伤害（对建筑和英雄单位造成 1/3 伤害）。<n/>舰队将持续 10 秒。<n/>舰队只能锁定并攻击信标范围内的单位。<n/>每级获得 1 点充能上限。",
+    "tooltip": "呼叫霍纳的空中舰队进行近距离行星支援。<n/>舰队每秒对目标区域内的随机敌方单位造成75/0.15+450/1.5=800点伤害。<n/>舰队将持续15秒。<n/>舰队只能锁定并攻击信标范围内的单位。<n/>每升一级，充能上限提高1次。",
     "icon": "btn-progression-hornerhan-5-fleetcalldown.png"
   },
   "Horner6SpaceStationReallocation": {
@@ -1529,7 +1529,7 @@
   "GhostSwitch": {
     "nameZh": "切换",
     "nameEn": "Ghost Switch",
-    "tooltip": "切换成为其他幽灵。",
+    "tooltip": "切换至其他幽灵形态。",
     "icon": "btn-upgrade-karax-unitybarrier.png"
   },
   "CommonBlink": {
@@ -1559,29 +1559,29 @@
   "GhostChronoBoost": {
     "nameZh": "时空加速",
     "nameEn": "Chrono Boost",
-    "tooltip": "增加收入75%.这种效果是永久的，并通过升级持续。",
+    "tooltip": "使产出的收益提高 75%。该效果为永久生效，且在建筑升级后依然保留。",
     "icon": "btn-ability-protoss-protoncharge-color.png"
   },
   "GhostHeal": {
     "nameZh": "治疗",
     "nameEn": "Heal",
-    "tooltip": "治疗一个友方生物目标。<n/><c val=\"f078ff\">治疗40 生命每 2 点能量。</c>",
+    "tooltip": "治疗一个友方生物目标。<n/><c val=\"f078ff\">每消耗 2 点能量治疗 40 点生命。</c>",
     "icon": "btn-ability-terran-heal-color.png"
   },
   "GhostMedicHealHeroic": {
     "nameZh": "英雄治疗",
     "nameEn": "Heal Heroic",
-    "tooltip": "治愈一个友方的生物英雄单位。<n/><c val=\"f078ff\">治愈 10 点生命每 10 点能量。</c>",
+    "tooltip": "治疗一个友方生物英雄目标。<n/><c val=\"f078ff\">每消耗 10 点能量治疗 10 点生命。</c>",
     "icon": "btn-upgrade-raynor-stabilizermedpacks.png"
   },
   "OpticalFlare": {
-    "nameZh": "光学仪器",
+    "nameZh": "光学照明弹",
     "nameEn": "Optical Flare",
     "tooltip": "将目标单位视野降为0, 持续10秒。\n\n对英雄单位无效",
     "icon": "btn-upgrade-protoss-shieldslevel3.png"
   },
   "GhostMedicIlluminate": {
-    "nameZh": "照明科技",
+    "nameZh": "强光照明",
     "nameEn": "Illuminate",
     "tooltip": "增加盟友单位视野，持续60秒",
     "icon": "btn-ability-protoss-envision.png"
@@ -1595,13 +1595,13 @@
   "GhostBanelingExplode": {
     "nameZh": "爆炸",
     "nameEn": "Explode",
-    "tooltip": "幽灵毒爆在原地引爆， 破坏附近敌方单位和建筑物。",
+    "tooltip": "幽灵爆虫在原地引爆，对附近的敌方单位和建筑造成伤害。",
     "icon": "btn-ability-zerg-explode-color.png"
   },
   "GravitonBeamVoidCampaign": {
     "nameZh": "引力光束",
     "nameEn": "Graviton Beam Void Campaign",
-    "tooltip": "抬起一个单位，抬起时造成伤害",
+    "tooltip": "将敌方单位抬升至空中，并在抬升期间造成伤害。",
     "icon": "btn-ability-protoss-gravitonbeam-color.png"
   },
   "ColonelSandersBuild": {

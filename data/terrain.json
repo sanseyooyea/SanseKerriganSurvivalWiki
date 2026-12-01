@@ -38,18 +38,6 @@
       "date": "2026-11-04"
     },
     {
-      "key": "ruins_of_imladoon",
-      "map": "RuinsOfImladoon",
-      "nameZh": "伊姆拉顿废墟",
-      "tileset": "RuinsOfImladoon",
-      "worldSize": 256,
-      "minimap": "/maps/ruins_of_imladoon.png",
-      "rockModel": "ZerusVolcanoesRock",
-      "rockProbDefault": 0.5,
-      "candidateCount": 160,
-      "date": "2026-10-29"
-    },
-    {
       "key": "zerus_volcanoes",
       "map": "ZerusVolcanoes",
       "nameZh": "泽鲁斯火山",
@@ -359,6 +347,18 @@
       "rockModel": "CommonRockBlackStones",
       "rockProbDefault": 0.5,
       "candidateCount": 159,
+      "date": null
+    },
+    {
+      "key": "ruins_of_imladoon",
+      "map": "RuinsOfImladoon",
+      "nameZh": "伊姆拉顿废墟",
+      "tileset": "RuinsOfImladoon",
+      "worldSize": 256,
+      "minimap": "/maps/ruins_of_imladoon.png",
+      "rockModel": "ZerusVolcanoesRock",
+      "rockProbDefault": 0.5,
+      "candidateCount": 160,
       "date": null
     }
   ]
