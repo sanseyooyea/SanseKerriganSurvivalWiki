@@ -21,6 +21,9 @@
 #   bash refresh-and-deploy.sh --no-deploy  # 只刷新+提交+推送，不部署
 #
 # 透传给 fetch_dump.py 的参数：--force / --no-build / --no-commit（见该脚本）。
+#
+# 退出码：0 成功或数据无变化；10 工作区不在 main / 有未提交改动，本次跳过（不算失败，
+# 计划任务第二天再试）；3 本地有非 data 的未推送提交；4 部署后线上校验失败；其他为出错。
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -35,6 +38,17 @@ FETCH_ARGS=()
 for a in "$@"; do
   if [ "$a" = "--no-deploy" ]; then DEPLOY=0; else FETCH_ARGS+=("$a"); fi
 done
+
+# 安全闸：计划任务和日常开发共用这个工作区。若此刻停在功能分支或有未提交改动，
+# 继续跑会把统计提交到错误分支、并把半成品代码打包上线——直接跳过，下次再试。
+# （stats.db 等已在 .gitignore 里，不影响判断。）
+branch=$(git branch --show-current)
+dirty=$(git status --porcelain)
+if [ "$branch" != "main" ] || [ -n "$dirty" ]; then
+  echo "工作区不满足自动刷新条件（分支=${branch:-detached}，未提交改动 $(printf '%s' "$dirty" | grep -c . || true) 项）——本次跳过。"
+  [ -n "$dirty" ] && printf '%s\n' "$dirty" | head -10
+  exit 10
+fi
 
 before=$(git rev-parse HEAD)
 
@@ -83,6 +97,23 @@ bash pack-local.sh
 echo ""
 echo "=== 4) 部署到线上 ==="
 "$PY" deploy_paramiko.py deploy
+
+# deploy 退出码 0 不代表新数据真的上线（曾出现把旧包重发一遍的「假部署」）。
+# 用本次 balance.json 的总局数去线上 /balance 页找，找到才算成功；容器启动需要几秒，重试 2 分钟。
+echo ""
+echo "=== 5) 线上校验 ==="
+SITE="${KS2_SITE:-https://wiki.ks2.top}"
+games=$("$PY" -c "import json;print(format(json.load(open('data/balance.json',encoding='utf-8'))['global']['games'],','))")
+ok=0
+for i in $(seq 1 12); do
+  if curl -fsS -m 20 "$SITE/balance" 2>/dev/null | grep -q "$games"; then ok=1; break; fi
+  sleep 10
+done
+if [ "$ok" != "1" ]; then
+  echo "线上校验失败：$SITE/balance 未出现本次总局数 $games"
+  exit 4
+fi
+echo "线上 /balance 已显示 $games 局。"
 
 echo ""
 echo "完成：数据已刷新到 $(git show -s --format=%s HEAD) 并部署上线。"

@@ -106,12 +106,20 @@ python scripts/fetch_dump.py --force
 
 **官方数据更新的发布约定**：这类数据刷新**不走 PR**——人工 review 确认无误后，
 直接 `git push origin HEAD:main`（main 设了"必须 PR"保护，但维护者账号有 bypass 权限可直推）。
-随后按需 [部署](./DEPLOY.md)。push 这一步仍是人工确认的动作，脚本不自动 push。
+随后按需 [部署](./DEPLOY.md)。`fetch_dump.py` 本身仍只 commit 不 push；自动推送+部署由下面的计划任务经 `refresh-and-deploy.sh` 完成。
 
 ## 定时任务
 
-已注册 Windows 计划任务 `KS2WikiFetchDump`，每日运行 `fetch_dump.bat`。
-因为脚本幂等（没有新转储就一行日志退出），轮询是安全的。
+已注册 Windows 计划任务 `KS2WikiFetchDump`，每日 13:17 运行 `D:\starcraft2\tools\fetch_dump.bat`（仓库外）。
+它调用 `refresh-and-deploy.sh` 走**完整流程**：拉转储 → 重建 → 提交 → 推送 → 打包 → 部署 → 线上校验。
+没有新转储时整体跳过；脚本幂等，轮询安全。
+
+- **安全闸**：计划任务和日常开发共用同一个工作区。若运行时不在 `main` 或有未提交改动，
+  本次直接跳过（退出码 10，只写日志），避免把统计提交到功能分支、或把半成品代码部署上线；第二天自动再试。
+- **线上校验**：部署后用本次 `balance.json` 的总局数去 `/balance` 页核对，2 分钟内没出现即判失败（退出码 4），
+  防止「deploy 返回 0 但发上去的是旧包」的假部署。
+- **失败提醒**：退出码既不是 0 也不是 10 时，`D:\starcraft2\tools\notify.ps1` 在右下角弹通知；日志在 `D:\starcraft2\tools\fetch_dump.log`。
+- **任务设置**：允许电池供电时运行、错过时间后尽快补跑（StartWhenAvailable）、单次最长 2 小时。
 
 ```bash
 # 查看 / 立即手动跑一次 / 删除
