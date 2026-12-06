@@ -648,6 +648,14 @@
   "1f1089311dfc6e5bac6468543c938aaba7ebe7d5b6d737ed52163483c8722a64": {
    "terrain": "ruins_of_imladoon",
    "seen": "2026-12-01"
+  },
+  "9055afac38789cd35ba536f3c5a913db12c4cbf49bb9061d118bd41f9909ca43": {
+   "terrain": "ruins_of_imladoon",
+   "seen": "2026-12-02"
+  },
+  "b9a9bd027049ed8434ea9eae21700a6686bc2d4329b32ef5c0e2e5b232826410": {
+   "terrain": "four_seasons",
+   "seen": "2026-12-06"
   }
  }
 }

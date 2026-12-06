@@ -5662,7 +5662,7 @@
             "cost": 750,
             "gasCost": 10,
             "time": 10,
-            "descZh": "塔里斯的移动速度提高0.5。"
+            "descZh": "塔里斯的移动速度提高0.3。"
           }
         ]
       },
@@ -5738,6 +5738,51 @@
             "gasCost": 25,
             "time": 10,
             "descZh": "塔兰达尔的攻击速度提高25%。"
+          }
+        ]
+      },
+      {
+        "id": "ChampionStrengthMasteryII",
+        "nameZh": "力量训练",
+        "category": null,
+        "icon": "btn-ability-terran-superconcussive.png",
+        "levels": [
+          {
+            "level": 1,
+            "cost": 500,
+            "gasCost": 5,
+            "time": 10,
+            "descZh": "神魂的力量提高5。"
+          }
+        ]
+      },
+      {
+        "id": "ChampionAgilityMasteryII",
+        "nameZh": "敏捷训练",
+        "category": null,
+        "icon": "btn-upgrade-karax-energyregen200.png",
+        "levels": [
+          {
+            "level": 1,
+            "cost": 500,
+            "gasCost": 5,
+            "time": 10,
+            "descZh": "神魂的敏捷提高5。"
+          }
+        ]
+      },
+      {
+        "id": "ChampionIntelligenceMasteryII",
+        "nameZh": "智力训练",
+        "category": null,
+        "icon": "btn-ability-tychus-medic-restorativeburst.png",
+        "levels": [
+          {
+            "level": 1,
+            "cost": 500,
+            "gasCost": 5,
+            "time": 10,
+            "descZh": "神魂的智力提高5。"
           }
         ]
       }
@@ -11462,7 +11507,8 @@
     "researchAbilities": [
       "JunkerBlackMarketResearch",
       "JunkerDeathNukePurchase",
-      "JunkerMarketArmyResearch"
+      "JunkerMarketArmyResearch",
+      "JunkerRepairWeaponPurchase"
     ],
     "upgrades": [
       {
@@ -11581,7 +11627,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "维京死亡时会留下火焰，使敌方地面单位每秒受到40 点伤害。\n\n持续时间：4 秒\n半径：2\n\n购买：每个维京 150 晶体矿。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
+            "descZh": "维京死亡时会留下火焰，使敌方地面单位每秒受到40 点伤害。\n\n持续时间：4 秒\n半径：2\n\n购买：每个维京 10 晶体矿、2 瓦斯。\n\n每个档位只能选择一份合约。其他选项将永久锁定。"
           }
         ]
       },
@@ -11596,7 +11642,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "过载还会按等级使攻击速度提高30% / 40% / 50% / 60%，持续5秒。\n\n导弹齐射额外储存1次充能。\n\n每个档位选择一个合约。其他选项永久锁定。"
+            "descZh": "过载还会按等级使攻击速度提高30% / 40% / 50% / 60%并使武器与导弹齐射的射程+2，持续5秒。\n\n导弹齐射额外储存1次充能。\n\n每个档位选择一个合约。其他选项永久锁定。"
           }
         ]
       },
@@ -11701,7 +11747,7 @@
             "cost": 0,
             "gasCost": 0,
             "time": 0,
-            "descZh": "永久使该陆战队员的 最大生命值提高至2.5倍，并使武器伤害提高至2倍。使视觉模型大小和碰撞半径增加 20%。可享受军队研究和陆战队员合约的加成。\n\n购买： 每个陆战队员需250晶体矿、10瓦斯。\n\n每个档位选择一个合约。其他选项将永久锁定。"
+            "descZh": "永久使该陆战队员的 最大生命值提高至2.5倍，脱离战斗后生命恢复提高至每秒5点，并使武器伤害提高至2倍。使视觉模型大小和碰撞半径增加 20%。可享受军队研究和陆战队员合约的加成。\n\n购买： 每个陆战队员需250晶体矿、10瓦斯。\n\n每个档位选择一个合约。其他选项将永久锁定。\n在10秒内未造成或受到伤害后开始恢复生命。"
           }
         ]
       },
@@ -11836,7 +11882,7 @@
             "cost": 250,
             "gasCost": 5,
             "time": 0,
-            "descZh": "永久为拾荒者装配殉爆核弹。\n\n死亡时释放爆炸，对半径5内的敌人造成1000点伤害。英雄复活后效果仍会持续。\n\n需要爆破合约。\n\n打击命中前会有2秒预警。"
+            "descZh": "永久为拾荒者装配殉爆核弹。\n\n死亡时释放爆炸，对半径5内的敌人造成基于武器等级的1000/2500/5000/10000点伤害。英雄复活后效果仍会持续。\n\n需要爆破合约。\n\n打击命中前会有1秒预警。"
           }
         ]
       },
@@ -11851,21 +11897,21 @@
             "cost": 500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级1。"
+            "descZh": "提高拾荒者（修复枪械后）、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级1。\n使殉爆核弹的伤害提高1500点。"
           },
           {
             "level": 2,
             "cost": 2500,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级2。"
+            "descZh": "提高拾荒者（修复枪械后）、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级2。\n使殉爆核弹的伤害提高2500点。"
           },
           {
             "level": 3,
             "cost": 10000,
             "gasCost": 0,
             "time": 10,
-            "descZh": "提高拾荒者、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级3。"
+            "descZh": "提高拾荒者（修复枪械后）、陆战队员、收割者、飓风和维京战机的武器伤害。\n\n武器等级3。\n使殉爆核弹的伤害提高5000点。"
           }
         ]
       },
@@ -11924,7 +11970,22 @@
             "cost": 2500,
             "gasCost": 10,
             "time": 10,
-            "descZh": "允许兵营起飞，并将兵营和工厂的最大能量提高至200。研究完成时，将已有建筑的能量补充至200。"
+            "descZh": "允许兵营起飞，并将兵营和工厂的最大能量提高至200。研究完成时，将已有建筑的能量补充至200。\n\n使陆战队员和收割者的训练时间缩短5秒，降至5秒。"
+          }
+        ]
+      },
+      {
+        "id": "JunkerRepairWeapon",
+        "nameZh": "修复枪械",
+        "category": null,
+        "icon": "btn-upgrade-terran-vehicleweaponslevel1.png",
+        "levels": [
+          {
+            "level": 1,
+            "cost": 100,
+            "gasCost": 0,
+            "time": 5,
+            "descZh": "将旧废铁修复为新废铁，使基础武器伤害提高25点，并启用部队武器的伤害加成。\n\n拾荒者在修复枪械时必须保持静止。"
           }
         ]
       }
