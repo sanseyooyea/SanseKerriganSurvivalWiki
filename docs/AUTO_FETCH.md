@@ -110,7 +110,7 @@ python scripts/fetch_dump.py --force
 
 ## 定时任务
 
-已注册 Windows 计划任务 `KS2WikiFetchDump`，每日 13:17 运行 `D:\starcraft2	oolsetch_dump.bat`（仓库外）。
+已注册 Windows 计划任务 `KS2WikiFetchDump`，每日 13:17 运行 `D:\starcraft2\tools\fetch_dump.bat`（仓库外）。
 它调用 `refresh-and-deploy.sh` 走**完整流程**：拉转储 → 重建 → 提交 → 推送 → 打包 → 部署 → 线上校验。
 没有新转储时整体跳过；脚本幂等，轮询安全。
 
@@ -118,8 +118,7 @@ python scripts/fetch_dump.py --force
   本次直接跳过（退出码 10，只写日志），避免把统计提交到功能分支、或把半成品代码部署上线；第二天自动再试。
 - **线上校验**：部署后用本次 `balance.json` 的总局数去 `/balance` 页核对，2 分钟内没出现即判失败（退出码 4），
   防止「deploy 返回 0 但发上去的是旧包」的假部署。
-- **失败提醒**：退出码既不是 0 也不是 10 时，`tools
-otify.ps1` 在右下角弹通知；日志在 `D:\starcraft2	oolsetch_dump.log`。
+- **失败提醒**：退出码既不是 0 也不是 10 时，`D:\starcraft2\tools\notify.ps1` 在右下角弹通知；日志在 `D:\starcraft2\tools\fetch_dump.log`。
 - **任务设置**：允许电池供电时运行、错过时间后尽快补跑（StartWhenAvailable）、单次最长 2 小时。
 
 ```bash
