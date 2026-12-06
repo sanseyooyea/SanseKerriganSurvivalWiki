@@ -1169,6 +1169,11 @@
       "title": "限制辅助英雄最多 2 名",
       "description": "限制辅助英雄最多 2 名",
       "close_reason": "这不是钻石议会能改的内容"
+    },
+    "235": {
+      "title": "移除激励者英雄",
+      "description": "职业过于强势",
+      "close_reason": ""
     }
   }
 }
