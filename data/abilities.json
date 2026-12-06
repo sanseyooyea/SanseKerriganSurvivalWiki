@@ -889,7 +889,7 @@
   "PrimalDevour": {
     "nameZh": "吞噬",
     "nameEn": "Devour",
-    "tooltip": "吞噬一个虫族单位，吸收其精华以获得暂时的力量。<n/>每次吞噬都会根据被吞噬单位的类型获得一个持续 60 秒的增益效果。<n/>最大充能：<c val=\"FFFF00\">1/2/3/4</c><n/>充能冷却时间：<c val=\"FFFF00\">60/30/20/15秒</c><n/>增益持续时间：<c val=\"FFFF00\">60秒</c><n/>每种增益最大层数：<c val=\"FFFF00\">4</c><n/><c val=\"FFFF00\">王虫</c> - 补给加成：<c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">工蜂</c> - 获得瓦斯：<c val=\"FFFF00\">+5</c><n/><c val=\"FFFF00\">虫后</c> - 生成马吕斯巢虫：<c val=\"FFFF00\">1/1秒</c><n/><c val=\"FFFF00\">跳虫</c> - 能量再生加成：<c val=\"FFFF00\">1</c><n/><c val=\"FFFF00\">爆虫</c> - 移动速度加成：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">蟑螂</c> - 生命护甲加成：<c val=\"FFFF00\">5</c><n/><c val=\"FFFF00\">刺蛇</c> - 攻击速度加成：<c val=\"FFFF00\">20%</c><n/><c val=\"FFFF00\">派加兽</c> - 伤害减免：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">潜伏者</c> - 范围伤害几率加成：<c val=\"FFFF00\">0.25</c>，并获得范围武器<n/><c val=\"FFFF00\">腐化者</c> - 视野加成：<c val=\"FFFF00\">2</c><n/><c val=\"FFFF00\">莽兽</c> - 武器射程加成：<c val=\"FFFF00\">1.5</c>，并获得对空武器<n/><c val=\"FFFF00\">S.O.M.F</c> - 总伤害加成：<c val=\"FFFF00\">25%</c>",
+    "tooltip": "吞噬一个虫族单位，吸收其精华以获得暂时的力量。<n/>每次吞噬都会根据被吞噬单位的类型获得一个持续 60 秒的增益效果。<n/>最大充能：<c val=\"FFFF00\">1/2/3/4</c><n/>充能冷却时间：<c val=\"FFFF00\">60/30/20/15秒</c><n/>增益持续时间：<c val=\"FFFF00\">60秒</c><n/>每种增益最大层数：<c val=\"FFFF00\">4</c><n/><c val=\"FFFF00\">王虫</c> - 补给加成：<c val=\"FFFF00\">20</c><n/><c val=\"FFFF00\">工蜂</c> - 获得瓦斯：<c val=\"FFFF00\">+5</c><n/><c val=\"FFFF00\">虫后</c> - 生成马吕斯巢虫：<c val=\"FFFF00\">1/1秒</c><n/><c val=\"FFFF00\">跳虫</c> - 能量再生加成：<c val=\"FFFF00\">1</c><n/><c val=\"FFFF00\">爆虫</c> - 移动速度加成：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">蟑螂</c> - 生命护甲加成：<c val=\"FFFF00\">5</c><n/><c val=\"FFFF00\">刺蛇</c> - 攻击速度加成：<c val=\"FFFF00\">20%</c><n/><c val=\"FFFF00\">派加兽</c> - 伤害减免：<c val=\"FFFF00\">10%</c><n/><c val=\"FFFF00\">潜伏者</c> - 范围伤害几率加成：<c val=\"FFFF00\">0.25</c>，并获得范围武器<n/><c val=\"FFFF00\">腐化者</c> - 视野加成：<c val=\"FFFF00\">2</c><n/><c val=\"FFFF00\">莽兽</c> - 武器射程加成：<c val=\"FFFF00\">1.5</c>，并获得对空武器<n/><c val=\"FFFF00\">S.O.M.F</c> - 总伤害加成：<c val=\"FFFF00\">25%</c><n/><c val=\"FFFF00\">欧米茄雷兽</c> - 护盾加成：<c val=\"FFFF00\">6000</c>",
     "icon": "btn-ability-zerg-corruption-color.png"
   },
   "MalusScannerSweep": {
@@ -1451,7 +1451,7 @@
   "JunkerOverchargeBase": {
     "nameZh": "过载",
     "nameEn": "Overcharge",
-    "tooltip": "在5秒内提高40%移动速度。\n拥有超频武装时：还会赋予30%攻击速度。",
+    "tooltip": "在5秒内提高40%移动速度。\n拥有超频武装时：还会赋予30%攻击速度。\n超频武装过载在持续期间还会使武器与导弹齐射的射程+2。",
     "icon": "btn-upgrade-protoss-fenix-dragoonovercharge.png"
   },
   "JunkerJumpBase": {
@@ -1463,7 +1463,7 @@
   "JunkerDeathNukePurchase": {
     "nameZh": "购买殉爆核弹",
     "nameEn": "Purchase Nuclear Failsafe",
-    "tooltip": "永久为拾荒者装配殉爆核弹。<n/>死亡时释放爆炸，对<c val=\"E6E6E6\">半径5</c>内的敌人造成<c val=\"FF8080\">1000点伤害</c>。英雄复活后效果仍会持续。<n/><c val=\"98FB98\">需要爆破合约。</c><n/><c val=\"E6E6E6\">打击命中前会有2秒预警。</c>",
+    "tooltip": "永久为拾荒者装配殉爆核弹。\n\n死亡时释放爆炸，对半径5内的敌人造成基于武器等级的1000/2500/5000/10000点伤害。英雄复活后效果仍会持续。\n\n需要爆破合约。\n\n打击命中前会有1秒预警。",
     "icon": "btn-ability-terran-armnuke.png"
   },
   "JunkerHotDrop": {
@@ -1481,7 +1481,7 @@
   "TacticalJump": {
     "nameZh": "战术跳跃",
     "nameEn": "Tactical Jump",
-    "tooltip": "充能5秒后跳跃至目标地点。此技能无法被打断。",
+    "tooltip": "充能3秒后跳跃至目标地点。此技能无法被打断。",
     "icon": "btn-ability-hornerhan-fleethyperjump.png"
   },
   "YamatoCannon": {
@@ -1493,13 +1493,13 @@
   "Horner1PointDefenseDrone": {
     "nameZh": "定点防御无人机",
     "nameEn": "Horner 1 Point Defense Drone",
-    "tooltip": "使用激光击落敌方导弹。<n/>无法瞄准特殊攻击。<n/>在 30 秒后失效<n/>每提升1级，充能上限+2。",
+    "tooltip": "使用激光击落敌方导弹。<n/>无法瞄准特殊攻击。<n/><c val=\"BB77FF\">定点防御无人机能量：125</c><n/>在 30 秒后失效<n/>每提升1级，充能上限+2。",
     "icon": "btn-unit-terran-targetingdrone.png"
   },
   "Horner2DefensiveMatrixDrone": {
     "nameZh": "防御无人机",
     "nameEn": "Horner 2 Defensive Matrix Drone",
-    "tooltip": "为友方单位提供可吸收最多50点伤害的护盾。<n/>持续30秒。<n/>每提升1级，充能上限+2。",
+    "tooltip": "为友方单位提供可吸收最多75点伤害的护盾。<n/>持续30秒。<n/>每提升1级，充能上限+2。",
     "icon": "btn-upgrade-terran-nova-defensivedrone.png"
   },
   "Horner3DeployMagMine": {

@@ -36390,7 +36390,7 @@
           "from": "DominatrixHero@Unit",
           "abil": "DominatrixHero@KeepAnyEye",
           "kind": "summon",
-          "cooldown": 10,
+          "cooldown": 5,
           "count": 1,
           "energy": 320,
           "level": 1,
@@ -36402,7 +36402,7 @@
           "from": "DominatrixHero@Unit",
           "abil": "DominatrixHero@KeepAnyEye",
           "kind": "summon",
-          "cooldown": 10,
+          "cooldown": 4,
           "count": 1,
           "energy": 280,
           "level": 2,
@@ -36414,7 +36414,7 @@
           "from": "DominatrixHero@Unit",
           "abil": "DominatrixHero@KeepAnyEye",
           "kind": "summon",
-          "cooldown": 10,
+          "cooldown": 3,
           "count": 1,
           "energy": 240,
           "level": 3,
@@ -36426,7 +36426,7 @@
           "from": "DominatrixHero@Unit",
           "abil": "DominatrixHero@KeepAnyEye",
           "kind": "summon",
-          "cooldown": 10,
+          "cooldown": 2,
           "count": 1,
           "energy": 200,
           "level": 4,
@@ -36438,7 +36438,7 @@
           "from": "DominatrixHero@Unit",
           "abil": "DominatrixHero@KeepAnyEye",
           "kind": "summon",
-          "cooldown": 10,
+          "cooldown": 1,
           "count": 1,
           "energy": 160,
           "level": 5,
@@ -36958,7 +36958,7 @@
               "level": 1,
               "unit": "DominatrixHeroEye",
               "energyCost": 320,
-              "cooldown": 10,
+              "cooldown": 5,
               "unitEnergy": null,
               "unitEnergyStart": null,
               "unitEnergyRegen": null,
@@ -36972,7 +36972,7 @@
               "level": 2,
               "unit": "DominatrixHeroEye2",
               "energyCost": 280,
-              "cooldown": 10,
+              "cooldown": 4,
               "unitEnergy": null,
               "unitEnergyStart": null,
               "unitEnergyRegen": null,
@@ -36986,7 +36986,7 @@
               "level": 3,
               "unit": "DominatrixHeroEye3",
               "energyCost": 240,
-              "cooldown": 10,
+              "cooldown": 3,
               "unitEnergy": null,
               "unitEnergyStart": null,
               "unitEnergyRegen": null,
@@ -37000,7 +37000,7 @@
               "level": 4,
               "unit": "DominatrixHeroEye4",
               "energyCost": 200,
-              "cooldown": 10,
+              "cooldown": 2,
               "unitEnergy": null,
               "unitEnergyStart": null,
               "unitEnergyRegen": null,
@@ -37014,7 +37014,7 @@
               "level": 5,
               "unit": "DominatrixHeroEye5",
               "energyCost": 160,
-              "cooldown": 10,
+              "cooldown": 1,
               "unitEnergy": null,
               "unitEnergyStart": null,
               "unitEnergyRegen": null,
@@ -45961,15 +45961,17 @@
         "JunkerBlackMarket",
         "JunkerRescueHub",
         "ScientistWall",
-        "JunkerLightbulb",
+        "ScientistFlashlight",
         "JunkerScrapRecycler2",
         "JunkerMarine",
         "JunkerReaper",
         "JunkerCyclone",
         "JunkerViking",
-        "JunkerLightBeacon",
+        "ScientistFlashlight1",
         "JunkerScrapRecycler4",
+        "ScientistFlashlightL2",
         "JunkerScrapRecycler8",
+        "ScientistFlashlightL3",
         "JunkerScrapRecycler16",
         "JunkerScrapRecycler32"
       ],
@@ -46122,7 +46124,7 @@
           "time": 5,
           "button": "JunkerBuildLightbulb",
           "units": [
-            "JunkerLightbulb"
+            "ScientistFlashlight"
           ]
         },
         {
@@ -46211,12 +46213,12 @@
           ]
         },
         {
-          "from": "JunkerLightbulb",
-          "abil": "JunkerUpgradeLightbulb",
+          "from": "ScientistFlashlight",
+          "abil": "ScientistUpgradeFlashlightL1",
           "kind": "morph",
           "time": 5,
           "units": [
-            "JunkerLightBeacon"
+            "ScientistFlashlight1"
           ]
         },
         {
@@ -46263,6 +46265,15 @@
           ]
         },
         {
+          "from": "ScientistFlashlight1",
+          "abil": "ScientistUpgradeFlashlightL2",
+          "kind": "morph",
+          "time": 5,
+          "units": [
+            "ScientistFlashlightL2"
+          ]
+        },
+        {
           "from": "JunkerScrapRecycler4",
           "abil": "JunkerUpgradeScrapRecycler8",
           "index": "0",
@@ -46296,6 +46307,15 @@
           "time": 0.25,
           "units": [
             "JunkerViking"
+          ]
+        },
+        {
+          "from": "ScientistFlashlightL2",
+          "abil": "ScientistUpgradeFlashlightL3",
+          "kind": "morph",
+          "time": 5,
+          "units": [
+            "ScientistFlashlightL3"
           ]
         },
         {
@@ -57525,7 +57545,7 @@
         "radius": 0.375
       },
       "cost": {
-        "minerals": 1000,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -60211,7 +60231,8 @@
         "Andor",
         "Rattlesnake",
         "SgtHammer",
-        "Skitter"
+        "Skitter",
+        "Junker"
       ],
       "category": "building",
       "stats": {
@@ -60344,6 +60365,13 @@
           "from": "SkitterSCV",
           "abil": "SkitterSCVBuild",
           "index": "Build10",
+          "kind": "build",
+          "time": 5
+        },
+        {
+          "from": "JunkerSCV",
+          "abil": "JunkerSCVBuild",
+          "index": "Build7",
           "kind": "build",
           "time": 5
         }
@@ -60542,7 +60570,8 @@
         "Andor",
         "Rattlesnake",
         "SgtHammer",
-        "Skitter"
+        "Skitter",
+        "Junker"
       ],
       "category": "building",
       "stats": {
@@ -60802,7 +60831,8 @@
         "Andor",
         "Rattlesnake",
         "SgtHammer",
-        "Skitter"
+        "Skitter",
+        "Junker"
       ],
       "category": "building",
       "stats": {
@@ -61006,7 +61036,8 @@
         "Andor",
         "Rattlesnake",
         "SgtHammer",
-        "Skitter"
+        "Skitter",
+        "Junker"
       ],
       "category": "building",
       "stats": {
@@ -63228,7 +63259,7 @@
         "radius": 0.375
       },
       "cost": {
-        "minerals": 1000,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -63453,7 +63484,7 @@
         "radius": 2.5
       },
       "cost": {
-        "minerals": 50000,
+        "minerals": 50500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200,
@@ -63462,7 +63493,7 @@
           "gas": 0
         },
         "acquire": {
-          "minerals": 50000,
+          "minerals": 50500,
           "gas": 0,
           "steps": [
             {
@@ -63476,7 +63507,7 @@
               "from": "AscendantAscendant",
               "to": "AscendantVoidAscendant",
               "abil": "AscendantAscend",
-              "minerals": 50000,
+              "minerals": 50500,
               "gas": 0
             }
           ]
@@ -66830,7 +66861,7 @@
         "radius": null
       },
       "cost": {
-        "minerals": 1000,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 0
@@ -68567,7 +68598,7 @@
         "food": 0,
         "supplyProvided": 0,
         "listed": {
-          "minerals": 1000,
+          "minerals": 500,
           "gas": 0
         },
         "hire": {
@@ -76907,7 +76938,7 @@
         "radius": 0.375
       },
       "cost": {
-        "minerals": 1000,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -87106,7 +87137,7 @@
         "radius": 1
       },
       "cost": {
-        "minerals": 1000,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -100668,7 +100699,7 @@
         "radius": 0.25
       },
       "cost": {
-        "minerals": 1000,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 150
@@ -118634,7 +118665,7 @@
         "radius": 0.375
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 1000,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -124465,7 +124496,7 @@
                 {
                   "ref": "Unit,ChampionTalis,Speed",
                   "op": "Add",
-                  "value": 0.5
+                  "value": 0.3007
                 }
               ]
             }
@@ -126745,7 +126776,7 @@
                 {
                   "ref": "Unit,ChampionTalisPP,Speed",
                   "op": "Add",
-                  "value": 0.5
+                  "value": 0.3007
                 }
               ]
             }
@@ -133788,7 +133819,7 @@
         "radius": 1
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 1000,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -145411,7 +145442,7 @@
         "shieldArmor": 0,
         "hpRegen": 0,
         "shieldRegen": -2,
-        "energy": 2600,
+        "energy": 2950,
         "speed": 0,
         "creepSpeedMul": null,
         "sight": 2,
@@ -145950,8 +145981,8 @@
       ],
       "category": "troop",
       "stats": {
-        "hp": 675,
-        "shield": 225,
+        "hp": 225,
+        "shield": 75,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 10,
@@ -146016,13 +146047,12 @@
           "components": [
             {
               "effect": "BeybladeDriger@AttackDamage",
-              "amount": 90,
-              "bonus": {
-                "Structure": -45,
-                "Heroic": -45
-              },
+              "amount": 30,
               "armorReduction": 1,
-              "hits": 1.0
+              "hits": 1.0,
+              "attrFactor": {
+                "Heroic": -0.5
+              }
             }
           ],
           "unresolved": [],
@@ -146468,7 +146498,7 @@
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 9
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,AttributeBonus[Heroic]",
@@ -146493,7 +146523,7 @@
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 9
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,AttributeBonus[Heroic]",
@@ -146518,7 +146548,7 @@
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 9
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,AttributeBonus[Heroic]",
@@ -146543,7 +146573,7 @@
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 9
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,AttributeBonus[Heroic]",
@@ -146568,7 +146598,7 @@
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 9
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDriger@AttackDamage,AttributeBonus[Heroic]",
@@ -146634,8 +146664,8 @@
       ],
       "category": "troop",
       "stats": {
-        "hp": 675,
-        "shield": 225,
+        "hp": 225,
+        "shield": 75,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 10,
@@ -146700,13 +146730,12 @@
           "components": [
             {
               "effect": "BeybladeDraciel@AttackDamage",
-              "amount": 180,
-              "bonus": {
-                "Structure": -90,
-                "Heroic": -90
-              },
+              "amount": 60,
               "armorReduction": 1,
-              "hits": 1.0
+              "hits": 1.0,
+              "attrFactor": {
+                "Heroic": -0.5
+              }
             }
           ],
           "unresolved": [],
@@ -147152,7 +147181,7 @@
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 },
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,AttributeBonus[Heroic]",
@@ -147177,7 +147206,7 @@
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 },
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,AttributeBonus[Heroic]",
@@ -147202,7 +147231,7 @@
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 },
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,AttributeBonus[Heroic]",
@@ -147227,7 +147256,7 @@
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 },
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,AttributeBonus[Heroic]",
@@ -147252,7 +147281,7 @@
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 },
                 {
                   "ref": "Effect,BeybladeDraciel@AttackDamage,AttributeBonus[Heroic]",
@@ -147318,8 +147347,8 @@
       ],
       "category": "troop",
       "stats": {
-        "hp": 675,
-        "shield": 225,
+        "hp": 225,
+        "shield": 75,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 10,
@@ -147384,14 +147413,13 @@
           "components": [
             {
               "effect": "BeybladeDragoon@AttackDamage",
-              "amount": 75,
-              "bonus": {
-                "Structure": -37.5,
-                "Heroic": -37.5
-              },
+              "amount": 25,
               "armorReduction": 1,
               "hits": 1.0,
-              "kind": "Spell"
+              "kind": "Spell",
+              "attrFactor": {
+                "Heroic": -0.5
+              }
             }
           ],
           "unresolved": [],
@@ -147837,7 +147865,7 @@
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 7.5
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,AttributeBonus[Heroic]",
@@ -147862,7 +147890,7 @@
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 7.5
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,AttributeBonus[Heroic]",
@@ -147887,7 +147915,7 @@
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 7.5
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,AttributeBonus[Heroic]",
@@ -147912,7 +147940,7 @@
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 7.5
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,AttributeBonus[Heroic]",
@@ -147937,7 +147965,7 @@
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,Amount",
                   "op": "Add",
-                  "value": 7.5
+                  "value": 3
                 },
                 {
                   "ref": "Effect,BeybladeDragoon@AttackDamage,AttributeBonus[Heroic]",
@@ -150119,14 +150147,20 @@
               "amount": 15,
               "armorReduction": 1,
               "hits": 1.0,
-              "kind": "Ranged"
+              "kind": "Ranged",
+              "attrFactor": {
+                "Heroic": -0.6
+              }
             },
             {
               "effect": "Teaser@BeamDamage",
               "amount": 15,
               "armorReduction": 1,
               "hits": 1.0,
-              "kind": "Ranged"
+              "kind": "Ranged",
+              "attrFactor": {
+                "Heroic": -0.6
+              }
             }
           ],
           "unresolved": [],
@@ -155223,14 +155257,20 @@
               "amount": 45,
               "armorReduction": 1,
               "hits": 1.0,
-              "kind": "Ranged"
+              "kind": "Ranged",
+              "attrFactor": {
+                "Heroic": -0.6
+              }
             },
             {
               "effect": "TeaserTier2@BeamDamage",
               "amount": 45,
               "armorReduction": 1,
               "hits": 1.0,
-              "kind": "Ranged"
+              "kind": "Ranged",
+              "attrFactor": {
+                "Heroic": -0.6
+              }
             }
           ],
           "unresolved": [],
@@ -160498,14 +160538,20 @@
               "amount": 135,
               "armorReduction": 1,
               "hits": 1.0,
-              "kind": "Ranged"
+              "kind": "Ranged",
+              "attrFactor": {
+                "Heroic": -0.6
+              }
             },
             {
               "effect": "TeaserTier3@BeamDamage",
               "amount": 135,
               "armorReduction": 1,
               "hits": 1.0,
-              "kind": "Ranged"
+              "kind": "Ranged",
+              "attrFactor": {
+                "Heroic": -0.6
+              }
             }
           ],
           "unresolved": [],
@@ -163719,8 +163765,8 @@
       ],
       "category": "morph",
       "stats": {
-        "hp": 225,
-        "shield": 900,
+        "hp": 75,
+        "shield": 300,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 3,
@@ -163794,7 +163840,7 @@
           "components": [
             {
               "effect": "ProbeZapDamageHero",
-              "amount": 180,
+              "amount": 60,
               "armorReduction": 1,
               "hits": 1.0
             }
@@ -164241,7 +164287,7 @@
                 {
                   "ref": "Effect,ProbeZapDamageHero,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 }
               ]
             },
@@ -164256,7 +164302,7 @@
                 {
                   "ref": "Effect,ProbeZapDamageHero,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 }
               ]
             },
@@ -164271,7 +164317,7 @@
                 {
                   "ref": "Effect,ProbeZapDamageHero,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 }
               ]
             },
@@ -164286,7 +164332,7 @@
                 {
                   "ref": "Effect,ProbeZapDamageHero,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 }
               ]
             },
@@ -164301,7 +164347,7 @@
                 {
                   "ref": "Effect,ProbeZapDamageHero,Amount",
                   "op": "Add",
-                  "value": 18
+                  "value": 6
                 }
               ]
             }
@@ -164364,8 +164410,8 @@
       ],
       "category": "morph",
       "stats": {
-        "hp": 315,
-        "shield": 315,
+        "hp": 105,
+        "shield": 105,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 3,
@@ -164425,7 +164471,7 @@
         {
           "id": "DominatrixHero@AngryFace",
           "nameZh": "愤怒面孔",
-          "period": 2,
+          "period": 1,
           "range": 6,
           "minRange": null,
           "melee": false,
@@ -164439,7 +164485,7 @@
           "components": [
             {
               "effect": "DominatrixHero@AngryFaceDamage",
-              "amount": 69,
+              "amount": 23,
               "armorReduction": 1,
               "hits": 1.0
             }
@@ -164886,7 +164932,7 @@
                 {
                   "ref": "Effect,DominatrixHero@AngryFaceDamage,Amount",
                   "op": "Add",
-                  "value": 6.9
+                  "value": 2.3
                 }
               ]
             },
@@ -164901,7 +164947,7 @@
                 {
                   "ref": "Effect,DominatrixHero@AngryFaceDamage,Amount",
                   "op": "Add",
-                  "value": 6.9
+                  "value": 2.3
                 }
               ]
             },
@@ -164916,7 +164962,7 @@
                 {
                   "ref": "Effect,DominatrixHero@AngryFaceDamage,Amount",
                   "op": "Add",
-                  "value": 6.9
+                  "value": 2.3
                 }
               ]
             },
@@ -164931,7 +164977,7 @@
                 {
                   "ref": "Effect,DominatrixHero@AngryFaceDamage,Amount",
                   "op": "Add",
-                  "value": 6.9
+                  "value": 2.3
                 }
               ]
             },
@@ -164946,7 +164992,7 @@
                 {
                   "ref": "Effect,DominatrixHero@AngryFaceDamage,Amount",
                   "op": "Add",
-                  "value": 6.9
+                  "value": 2.3
                 }
               ]
             }
@@ -165014,8 +165060,8 @@
       ],
       "category": "morph",
       "stats": {
-        "hp": 225,
-        "shield": 225,
+        "hp": 75,
+        "shield": 75,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 3,
@@ -165089,14 +165135,14 @@
           "components": [
             {
               "effect": "TeaserHero@BeamDamage",
-              "amount": 135,
+              "amount": 45,
               "armorReduction": 1,
               "hits": 1.0,
               "kind": "Ranged"
             },
             {
               "effect": "TeaserHero@BeamDamage",
-              "amount": 135,
+              "amount": 45,
               "armorReduction": 1,
               "hits": 1.0,
               "kind": "Ranged"
@@ -165544,7 +165590,7 @@
                 {
                   "ref": "Effect,TeaserHero@BeamDamage,Amount",
                   "op": "Add",
-                  "value": 13.5
+                  "value": 4.5
                 }
               ]
             },
@@ -165559,7 +165605,7 @@
                 {
                   "ref": "Effect,TeaserHero@BeamDamage,Amount",
                   "op": "Add",
-                  "value": 13.5
+                  "value": 4.5
                 }
               ]
             },
@@ -165574,7 +165620,7 @@
                 {
                   "ref": "Effect,TeaserHero@BeamDamage,Amount",
                   "op": "Add",
-                  "value": 13.5
+                  "value": 4.5
                 }
               ]
             },
@@ -165589,7 +165635,7 @@
                 {
                   "ref": "Effect,TeaserHero@BeamDamage,Amount",
                   "op": "Add",
-                  "value": 13.5
+                  "value": 4.5
                 }
               ]
             },
@@ -165604,7 +165650,7 @@
                 {
                   "ref": "Effect,TeaserHero@BeamDamage,Amount",
                   "op": "Add",
-                  "value": 13.5
+                  "value": 4.5
                 }
               ]
             }
@@ -165667,8 +165713,8 @@
       ],
       "category": "morph",
       "stats": {
-        "hp": 225,
-        "shield": 225,
+        "hp": 75,
+        "shield": 75,
         "armor": 0,
         "shieldArmor": 0,
         "hpRegen": 3,
@@ -165729,7 +165775,7 @@
         {
           "id": "DischargerHero@Weapon",
           "nameZh": "释放者英雄 - 武器",
-          "period": 2.5,
+          "period": 1.5,
           "range": 7,
           "minRange": null,
           "melee": false,
@@ -165743,7 +165789,7 @@
           "components": [
             {
               "effect": "DischargerHero@WeaponDamage",
-              "amount": 81,
+              "amount": 27,
               "armorReduction": 1,
               "hits": 1.0,
               "kind": "Ranged"
@@ -166191,7 +166237,7 @@
                 {
                   "ref": "Effect,DischargerHero@WeaponDamage,Amount",
                   "op": "Add",
-                  "value": 8.1
+                  "value": 2.7
                 }
               ]
             },
@@ -166206,7 +166252,7 @@
                 {
                   "ref": "Effect,DischargerHero@WeaponDamage,Amount",
                   "op": "Add",
-                  "value": 8.1
+                  "value": 2.7
                 }
               ]
             },
@@ -166221,7 +166267,7 @@
                 {
                   "ref": "Effect,DischargerHero@WeaponDamage,Amount",
                   "op": "Add",
-                  "value": 8.1
+                  "value": 2.7
                 }
               ]
             },
@@ -166236,7 +166282,7 @@
                 {
                   "ref": "Effect,DischargerHero@WeaponDamage,Amount",
                   "op": "Add",
-                  "value": 8.1
+                  "value": 2.7
                 }
               ]
             },
@@ -166251,7 +166297,7 @@
                 {
                   "ref": "Effect,DischargerHero@WeaponDamage,Amount",
                   "op": "Add",
-                  "value": 8.1
+                  "value": 2.7
                 }
               ]
             }
@@ -169329,7 +169375,7 @@
         "radius": 1
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 1000,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -171179,7 +171225,7 @@
         "radius": 0.75
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 1000,
         "gas": 0,
         "food": 0,
         "supplyProvided": 15
@@ -181448,7 +181494,7 @@
         "radius": null
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 1000,
         "gas": 0,
         "food": 0,
         "supplyProvided": 100
@@ -187878,7 +187924,7 @@
         "radius": 0.75
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -204746,7 +204792,7 @@
         "radius": 0.375
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 1000,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -207679,10 +207725,10 @@
         "shield": 0,
         "armor": 1,
         "shieldArmor": 0,
-        "hpRegen": 2,
+        "hpRegen": 5,
         "shieldRegen": 0,
         "energy": 100,
-        "speed": 3.25,
+        "speed": 3.35,
         "creepSpeedMul": null,
         "sight": 9,
         "armorName": "OutlawArmor",
@@ -207691,7 +207737,7 @@
         "radius": null
       },
       "cost": {
-        "minerals": 0,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 200
@@ -207709,7 +207755,7 @@
       "weapons": [
         {
           "id": "JunkerNormalWeapon",
-          "nameZh": "拾荒者战狼炮",
+          "nameZh": "旧废铁",
           "period": 1,
           "range": 4,
           "minRange": null,
@@ -207723,8 +207769,8 @@
           "vitalDamage": null,
           "components": [
             {
-              "effect": "JunkerNormalDamage",
-              "amount": 30,
+              "effect": "JunkerOldGunDamage",
+              "amount": 5,
               "armorReduction": 1,
               "hits": 1.0,
               "kind": "Ranged"
@@ -207823,64 +207869,6 @@
               ]
             }
           ]
-        },
-        {
-          "family": "JunkerMarketArmy",
-          "nameZh": "部队武器（1级）",
-          "category": null,
-          "kind": "option",
-          "researchable": true,
-          "dimensions": [
-            "damage"
-          ],
-          "unmodeled": [],
-          "levels": [
-            {
-              "level": 1,
-              "upgrade": "JunkerMarketArmyLevel1",
-              "minerals": 500,
-              "gas": 0,
-              "time": 10,
-              "researchedBy": "JunkerMarketArmyResearch",
-              "effects": [
-                {
-                  "ref": "Effect,JunkerNormalDamage,Amount",
-                  "op": "Add",
-                  "value": 10
-                }
-              ]
-            },
-            {
-              "level": 2,
-              "upgrade": "JunkerMarketArmyLevel2",
-              "minerals": 2500,
-              "gas": 0,
-              "time": 10,
-              "researchedBy": "JunkerMarketArmyResearch",
-              "effects": [
-                {
-                  "ref": "Effect,JunkerNormalDamage,Amount",
-                  "op": "Add",
-                  "value": 5
-                }
-              ]
-            },
-            {
-              "level": 3,
-              "upgrade": "JunkerMarketArmyLevel3",
-              "minerals": 10000,
-              "gas": 0,
-              "time": 10,
-              "researchedBy": "JunkerMarketArmyResearch",
-              "effects": [
-                {
-                  "ref": "Effect,JunkerNormalDamage,Amount",
-                  "op": "Add",
-                  "value": 5
-                }
-              ]
-            }
-          ]
         }
       ],
       "produces": [
@@ -207966,7 +207954,7 @@
         "JunkerBlackMarket",
         "JunkerRescueHub",
         "ScientistWall",
-        "JunkerLightbulb"
+        "ScientistFlashlight"
       ],
       "iconCandidates": [
         "btn-unit-terran-scv.png"
@@ -208770,64 +208758,6 @@
       ],
       "iconCandidates": [
         "btn-building-hornerhan-starport.png"
-      ]
-    },
-    "JunkerLightbulb": {
-      "id": "JunkerLightbulb",
-      "nameZh": "探照灯",
-      "team": "Survivor",
-      "owners": [
-        "Junker"
-      ],
-      "category": "building",
-      "stats": {
-        "hp": 50,
-        "shield": 0,
-        "armor": 1,
-        "shieldArmor": 0,
-        "hpRegen": 0,
-        "shieldRegen": 0,
-        "energy": 0,
-        "speed": 0,
-        "creepSpeedMul": null,
-        "sight": 5,
-        "armorName": "TerranBuildingPlating",
-        "armorLevel": 0,
-        "shieldArmorLevel": 0,
-        "radius": 0.75
-      },
-      "cost": {
-        "minerals": 15,
-        "gas": 0,
-        "food": 0,
-        "supplyProvided": 0
-      },
-      "attributes": [
-        "Armored",
-        "Mechanical",
-        "Structure"
-      ],
-      "planes": [
-        "Ground"
-      ],
-      "flags": [],
-      "icon": "btn-building-terran-sensordome.png",
-      "weapons": [],
-      "upgrades": [],
-      "producedBy": [
-        {
-          "from": "JunkerSCV",
-          "abil": "JunkerSCVBuild",
-          "index": "Build7",
-          "kind": "build",
-          "time": 5
-        }
-      ],
-      "produces": [
-        "JunkerLightBeacon"
-      ],
-      "iconCandidates": [
-        "btn-building-terran-sensordome.png"
       ]
     },
     "JunkerScrapRecycler2": {
@@ -209992,86 +209922,6 @@
       "iconCandidates": [
         "btn-unit-collection-vikingassault-junker.png",
         "btn-unit-terran-vikingassault.png"
-      ]
-    },
-    "JunkerLightBeacon": {
-      "id": "JunkerLightBeacon",
-      "nameZh": "光明信标",
-      "team": "Survivor",
-      "owners": [
-        "Junker"
-      ],
-      "category": "building",
-      "stats": {
-        "hp": 50,
-        "shield": 0,
-        "armor": 1,
-        "shieldArmor": 0,
-        "hpRegen": 0,
-        "shieldRegen": 0,
-        "energy": 0,
-        "speed": 0,
-        "creepSpeedMul": null,
-        "sight": 8,
-        "armorName": "TerranBuildingPlating",
-        "armorLevel": 0,
-        "shieldArmorLevel": 0,
-        "radius": 0.75
-      },
-      "cost": {
-        "minerals": 115,
-        "gas": 0,
-        "food": 1,
-        "supplyProvided": 0,
-        "listed": {
-          "minerals": 100,
-          "gas": 0
-        },
-        "acquire": {
-          "minerals": 115,
-          "gas": 0,
-          "steps": [
-            {
-              "kind": "build",
-              "from": "JunkerSCV",
-              "to": "JunkerLightbulb",
-              "abil": "JunkerSCVBuild",
-              "minerals": 15,
-              "gas": 0
-            },
-            {
-              "kind": "morph",
-              "from": "JunkerLightbulb",
-              "to": "JunkerLightBeacon",
-              "abil": "JunkerUpgradeLightbulb",
-              "minerals": 100,
-              "gas": 0
-            }
-          ]
-        }
-      },
-      "attributes": [
-        "Armored",
-        "Mechanical",
-        "Structure"
-      ],
-      "planes": [
-        "Ground"
-      ],
-      "flags": [],
-      "icon": "btn-building-terran-sensordome.png",
-      "weapons": [],
-      "upgrades": [],
-      "producedBy": [
-        {
-          "from": "JunkerLightbulb",
-          "abil": "JunkerUpgradeLightbulb",
-          "kind": "morph",
-          "time": 5
-        }
-      ],
-      "iconCandidates": [
-        "btn-building-terran-sensordome.png"
       ]
     },
     "JunkerScrapRecycler4": {

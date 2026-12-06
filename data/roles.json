@@ -1580,7 +1580,7 @@
       "speed": 3.25,
       "armor": 1,
       "energy": 100,
-      "damage": 30,
+      "damage": 5,
       "attackSpeed": 1,
       "range": 4,
       "energyRegen": 0.5

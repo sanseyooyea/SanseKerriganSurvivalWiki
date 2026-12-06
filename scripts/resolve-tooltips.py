@@ -15,6 +15,13 @@ fields = {}
 flist = archive.read_file("(listfile)").decode("utf-8", errors="replace").split("\r\n")
 xml_files = [f for f in flist if f.endswith(".xml") and "GameData" in f]
 
+# SC2 enum positions for named array indices (vitals, resources).
+ENUM_INDEX = {
+    "Life": 0, "Shields": 1, "Energy": 2,
+    "Minerals": 0, "Vespene": 1, "Terrazine": 2, "Custom": 3,
+}
+
+
 def index_element(catalog_type, entry_id, elem, prefix=""):
     """Recursively index all fields in an XML element."""
     # Index attributes
@@ -45,6 +52,10 @@ def index_element(catalog_type, entry_id, elem, prefix=""):
             indexed_base_named = f"{base}[{index_attr}]"
         else:
             indexed_base_named = None
+        # Tooltips may address a named slot by its enum position, e.g.
+        # <VitalMaxArray index="Shields"> is referenced as VitalMaxArray[1].
+        enum_pos = ENUM_INDEX.get(index_attr)
+        enum_base = f"{base}[{enum_pos}]" if enum_pos is not None else None
 
         # If element has 'value' attribute, store it
         val = child.get("value")
@@ -62,6 +73,15 @@ def index_element(catalog_type, entry_id, elem, prefix=""):
             fields[f"{catalog_type}/{entry_id}/{indexed_base}.{attr}"] = aval
             if indexed_base_named:
                 fields[f"{catalog_type}/{entry_id}/{indexed_base_named}.{attr}"] = aval
+
+        # Enum-position alias is written last so it wins over the positional
+        # [idx] key (which counts siblings, not the enum slot).
+        if enum_base and enum_base != indexed_base_named:
+            if val is not None:
+                fields[f"{catalog_type}/{entry_id}/{enum_base}"] = val
+            for attr, aval in child.attrib.items():
+                if attr not in ("id", "value", "index"):
+                    fields[f"{catalog_type}/{entry_id}/{enum_base}.{attr}"] = aval
 
         # Recurse into children
         index_element(catalog_type, entry_id, child, base)
