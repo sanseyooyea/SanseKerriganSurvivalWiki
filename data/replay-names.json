@@ -4912,6 +4912,11 @@
 "icon":null,
 "iconCandidates":[]
 },
+"MalusEggWeapon":{
+"nameZh":"Malus Egg Weapon",
+"icon":null,
+"iconCandidates":[]
+},
 "MalusMaldus1":{
 "nameZh":"马吕斯网络",
 "icon":"btn-building-zerg-nydusnetwork.png",
@@ -4969,6 +4974,13 @@
 "icon":null,
 "iconCandidates":[]
 },
+"MalusSmallEgg":{
+"nameZh":"小虫卵",
+"icon":"btn-unit-zerg-egg.png",
+"iconCandidates":[
+"btn-unit-zerg-egg.png"
+]
+},
 "MechaChewbieAmmo":{
 "nameZh":"机甲秋伊小跟班弹药",
 "icon":null,
@@ -5001,6 +5013,35 @@
 "btn-building-terran-barracksmengsk.png"
 ],
 "static":"building"
+},
+"MengskDogsOfWarHydralisk":{
+"nameZh":"受奴役的刺蛇",
+"icon":null,
+"iconCandidates":[
+"btn-unit-zerg-hydralisk-rcz.png"
+]
+},
+"MengskDogsOfWarNydus":{
+"nameZh":"战争之犬坑道虫",
+"icon":"btn-building-zerg-nydusworm.png",
+"iconCandidates":[
+"btn-building-zerg-nydusworm.png"
+],
+"static":"building"
+},
+"MengskDogsOfWarOmegalisk":{
+"nameZh":"受奴役的欧米茄兽",
+"icon":"btn-unit-zerg-omegalisk.png",
+"iconCandidates":[
+"btn-unit-zerg-omegalisk.png"
+]
+},
+"MengskDogsOfWarZergling":{
+"nameZh":"受奴役的跳虫",
+"icon":null,
+"iconCandidates":[
+"btn-unit-zerg-zergling.png"
+]
 },
 "MengskFactory":{
 "nameZh":"重工厂",
@@ -16664,6 +16705,22 @@
 "btn-upgrade-terran-infantryarmorlevel1.png"
 ]
 },
+"SwannLifeLevel4":{
+"nameZh":"生命 等级 4",
+"icon":"btn-upgrade-tychus-armor-level4.png",
+"iconCandidates":[
+"btn-upgrade-tychus-armor-level4.png",
+"btn-upgrade-terran-infantryarmorlevel1.png"
+]
+},
+"SwannLifeLevel5":{
+"nameZh":"生命 等级 5",
+"icon":"btn-upgrade-tychus-armor-level5.png",
+"iconCandidates":[
+"btn-upgrade-tychus-armor-level5.png",
+"btn-upgrade-terran-infantryarmorlevel1.png"
+]
+},
 "SwannPreformulatedWallsLevel1":{
 "nameZh":"预制墙壁 等级1",
 "icon":"btn-upgrade-terran-vehicleplatinglevel1.png",
@@ -16722,10 +16779,17 @@
 },
 "SwannTurretWeaponLevel4":{
 "nameZh":"炮塔武器等级 4",
-"icon":"btn-upgrade-terran-infantryweaponslevel3.png",
+"icon":"btn-upgrade-tychus-weapons-level4.png",
 "iconCandidates":[
-"btn-upgrade-terran-infantryweaponslevel3.png",
-"btn-upgrade-terran-vehicleweaponslevel3.png",
+"btn-upgrade-tychus-weapons-level4.png",
+"btn-upgrade-terran-infantryweaponslevel1.png"
+]
+},
+"SwannTurretWeaponLevel5":{
+"nameZh":"武器等级 5",
+"icon":"btn-upgrade-tychus-weapons-level5.png",
+"iconCandidates":[
+"btn-upgrade-tychus-weapons-level5.png",
 "btn-upgrade-terran-infantryweaponslevel1.png"
 ]
 },

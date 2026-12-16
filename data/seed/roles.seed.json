@@ -1124,6 +1124,7 @@
     "abilities": [
       "MalusCorruptionBomb",
       "MalusOrdure",
+      "MalusCreateEggs",
       "DevourUnit",
       "PrimalDevour",
       "MalusScannerSweep"

@@ -656,6 +656,14 @@
   "b9a9bd027049ed8434ea9eae21700a6686bc2d4329b32ef5c0e2e5b232826410": {
    "terrain": "four_seasons",
    "seen": "2026-12-06"
+  },
+  "50904eec9d2962268d47cfb873e3f61aa01123528ef9121c31171836028f88b4": {
+   "terrain": "four_seasons",
+   "seen": "2026-12-07"
+  },
+  "63e6cda98f8eabe6a9919cb13ff929126a6638a5f13c65ca26631da868d36ed7": {
+   "terrain": "mar_sara_wastelands",
+   "seen": "2026-12-16"
   }
  }
 }

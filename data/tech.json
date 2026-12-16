@@ -3279,28 +3279,35 @@
         "levels": [
           {
             "level": 1,
-            "cost": 500,
+            "cost": 400,
             "gasCost": 0,
             "time": 10,
             "descZh": "增加斯旺炮塔的伤害。"
           },
           {
             "level": 2,
-            "cost": 2500,
+            "cost": 1250,
             "gasCost": 0,
             "time": 10,
             "descZh": "进一步增加斯旺炮塔的伤害。"
           },
           {
             "level": 3,
-            "cost": 10000,
+            "cost": 4000,
             "gasCost": 0,
             "time": 10,
             "descZh": "进一步增加斯旺炮塔的伤害。"
           },
           {
             "level": 4,
-            "cost": 25000,
+            "cost": 12500,
+            "gasCost": 0,
+            "time": 10,
+            "descZh": "进一步增加斯旺炮塔的伤害。"
+          },
+          {
+            "level": 5,
+            "cost": 40000,
             "gasCost": 0,
             "time": 10,
             "descZh": "将斯旺炮塔的伤害最大化。"
@@ -3315,21 +3322,35 @@
         "levels": [
           {
             "level": 1,
-            "cost": 500,
+            "cost": 400,
             "gasCost": 0,
             "time": 10,
             "descZh": "增加斯旺，卡琴斯基以及掠食者的生命值和护甲。"
           },
           {
             "level": 2,
-            "cost": 2000,
+            "cost": 1250,
             "gasCost": 0,
             "time": 10,
             "descZh": "增加斯旺，卡琴斯基以及掠食者的生命值和护甲。"
           },
           {
             "level": 3,
-            "cost": 7500,
+            "cost": 4000,
+            "gasCost": 0,
+            "time": 10,
+            "descZh": "增加斯旺，卡琴斯基以及掠食者的生命值和护甲。"
+          },
+          {
+            "level": 4,
+            "cost": 12500,
+            "gasCost": 0,
+            "time": 10,
+            "descZh": "增加斯旺，卡琴斯基以及掠食者的生命值和护甲。"
+          },
+          {
+            "level": 5,
+            "cost": 40000,
             "gasCost": 0,
             "time": 10,
             "descZh": "增加斯旺，卡琴斯基以及掠食者的生命值和护甲。"
@@ -12145,7 +12166,7 @@
             "cost": 6000,
             "gasCost": 35,
             "time": 5,
-            "descZh": "将空中舰队的持续时间乘以1.5。"
+            "descZh": "将空中舰队的持续时间乘以2。"
           }
         ]
       },
