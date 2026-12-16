@@ -188,10 +188,65 @@ def resolve_ref(ref_str):
     if not SAFE_EXPR_RE.match(expr):
         return None
     try:
-        result = eval(expr, {"__builtins__": {}}, {})  # safe: validated chars only
+        result = eval_left_to_right(expr)
         return format_num(float(result))
-    except (ZeroDivisionError, SyntaxError, ValueError, TypeError):
+    except (ZeroDivisionError, SyntaxError, ValueError, TypeError, IndexError):
         return None
+
+
+# SC2 evaluates <d ref> arithmetic strictly left to right (no * / precedence over + -);
+# only parentheses group. Map authors rely on it: `1-Behavior,X,MoveSpeedMultiplier*100`
+# means (1-x)*100, and `TimeScale-1*100` means (x-1)*100. Python precedence would turn a
+# 0.25 slow into "--24%" instead of "-75%".
+_TOKEN_RE = re.compile(r'\s*(\d+\.?\d*(?:[eE][+\-]?\d+)?|\.\d+|[+\-*/()])')
+
+
+def eval_left_to_right(expr):
+    tokens = _TOKEN_RE.findall(expr)
+    if ''.join(tokens) != re.sub(r'\s+', '', expr):
+        raise ValueError(expr)
+    pos = 0
+
+    def operand():
+        nonlocal pos
+        tok = tokens[pos]
+        if tok == '(':
+            pos += 1
+            val = sequence()
+            if tokens[pos] != ')':
+                raise SyntaxError(expr)
+            pos += 1
+            return val
+        if tok in '+-':
+            pos += 1
+            val = operand()
+            return -val if tok == '-' else val
+        pos += 1
+        return float(tok)
+
+    def sequence():
+        nonlocal pos
+        val = operand()
+        while pos < len(tokens) and tokens[pos] != ')':
+            op = tokens[pos]
+            pos += 1
+            rhs = operand()
+            if op == '+':
+                val += rhs
+            elif op == '-':
+                val -= rhs
+            elif op == '*':
+                val *= rhs
+            elif op == '/':
+                val /= rhs
+            else:
+                raise SyntaxError(expr)
+        return val
+
+    result = sequence()
+    if pos != len(tokens):
+        raise SyntaxError(expr)
+    return result
 
 
 def resolve_simple_ref(ref_str):

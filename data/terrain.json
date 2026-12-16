@@ -1,16 +1,16 @@
 {
-  "defaultMap": "four_seasons",
+  "defaultMap": "mar_sara_wastelands",
   "maps": [
     {
-      "key": "four_seasons",
-      "map": "FourSeasons",
-      "nameZh": "四季",
-      "tileset": "FourSeasonsTerrainType",
+      "key": "mar_sara_wastelands",
+      "map": "MarSaraWastelands",
+      "nameZh": "玛尔萨拉废土",
+      "tileset": "MarSaraEx1",
       "worldSize": 256,
-      "minimap": "/maps/four_seasons.png",
-      "rockModel": null,
+      "minimap": "/maps/mar_sara_wastelands.png",
+      "rockModel": "CommonRockBlackStones",
       "rockProbDefault": 0.5,
-      "candidateCount": 171,
+      "candidateCount": 149,
       "date": null
     },
     {
@@ -62,12 +62,12 @@
       "date": "2026-10-03"
     },
     {
-      "key": "mar_sara_wastelands",
+      "key": "mar_sara_wastelands_20260924",
       "map": "MarSaraWastelands",
-      "nameZh": "玛尔萨拉废土",
+      "nameZh": "鐜涘皵钀ㄦ媺搴熷湡",
       "tileset": "MarSaraEx1",
       "worldSize": 256,
-      "minimap": "/maps/mar_sara_wastelands.png",
+      "minimap": "/maps/mar_sara_wastelands_20260924.png",
       "rockModel": "CommonRockBlackStones",
       "rockProbDefault": 0.5,
       "candidateCount": 137,
@@ -347,6 +347,18 @@
       "rockModel": "CommonRockBlackStones",
       "rockProbDefault": 0.5,
       "candidateCount": 159,
+      "date": null
+    },
+    {
+      "key": "four_seasons",
+      "map": "FourSeasons",
+      "nameZh": "四季",
+      "tileset": "FourSeasonsTerrainType",
+      "worldSize": 256,
+      "minimap": "/maps/four_seasons.png",
+      "rockModel": null,
+      "rockProbDefault": 0.5,
+      "candidateCount": 171,
       "date": null
     },
     {
