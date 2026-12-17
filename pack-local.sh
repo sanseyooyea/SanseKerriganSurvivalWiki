@@ -29,6 +29,8 @@ tar -czhf "$TAR_NAME" \
   --exclude='data/wiki.db.bak.*' \
   --exclude='data/replays' \
   --exclude='data/uploader' \
+  --exclude='data/downloads' \
+  --exclude='data/uploader-release.json' \
   --exclude='scripts/replay/vendor/site' \
   --exclude='__pycache__' \
   .output package.runner.json Dockerfile.runner Dockerfile.runner.dockerignore docker-compose.runner.yml \

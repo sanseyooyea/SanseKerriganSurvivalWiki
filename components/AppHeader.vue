@@ -168,6 +168,7 @@ const NAV_GROUPS = [
       { to: '/skins', label: '皮肤模型', icon: '◈' },
       { to: '/terrain', label: '地图地形', icon: '⛰' },
       { to: '/replays', label: '录像回放', icon: '▶' },
+      { to: '/uploader', label: '录像上传器', icon: '⇪' },
       { to: '/wiki', label: 'Wiki', icon: '#' },
     ],
   },

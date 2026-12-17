@@ -29,6 +29,10 @@
         <NuxtLink to="/login?redirect=/replays" class="text-survivor-600 dark:text-survivor-400 hover:underline">登录</NuxtLink>
         后即可上传录像；浏览他人上传的录像无需登录。
       </div>
+      <p class="mt-2 text-xs text-gray-400">
+        想打完自动上传给 Lucy 计分？试试
+        <NuxtLink to="/uploader" class="text-survivor-600 dark:text-survivor-400 hover:underline">KS2 录像上传器</NuxtLink>。
+      </p>
       <p v-if="uploadError" class="mt-2 text-sm text-kerrigan-600 dark:text-kerrigan-400">{{ uploadError }}</p>
 
       <!-- 我的处理中/失败的录像 -->
