@@ -112,6 +112,8 @@ def precheck(path: str) -> dict:
     map_hash = handles[-1].hash.lower() if handles else None
     known = _known_map_hashes()
     return {
+        "title": title,
+        "loops": int(getattr(head, "frames", 0) or 0),
         "mapHash": map_hash,
         "mapKnown": bool(map_hash and map_hash in known),
         "dependencyCount": len(handles),
@@ -756,6 +758,8 @@ def main():
     ap.add_argument("--pretty", action="store_true")
     ap.add_argument("--summary", action="store_true",
                     help="单文件模式：解析成功后向 stdout 打印一行列表摘要 JSON（供服务端入库）")
+    ap.add_argument("--precheck", action="store_true",
+                    help="只做头部快速校验（~10ms，不解析事件流）：是 KS2 则打印一行校验信息 JSON，否则退出码 2")
     ap.add_argument("--max-mem-mb", type=int, default=0,
                     help="地址空间上限（MB，仅 Linux 生效）；0 = 不限")
     args = ap.parse_args()
@@ -765,6 +769,20 @@ def main():
         sys.stderr.reconfigure(encoding="utf-8")
     if args.max_mem_mb:
         _limit_memory(args.max_mem_mb)
+
+    if args.precheck:
+        try:
+            info = precheck(args.input)
+        except NotKS2Replay as ex:
+            print(str(ex), file=sys.stderr)
+            sys.exit(EXIT_NOT_KS2)
+        except MemoryError:
+            sys.exit(EXIT_NO_MEMORY)
+        except Exception as ex:
+            print(f"无法读取录像：{type(ex).__name__}: {ex}", file=sys.stderr)
+            sys.exit(EXIT_BAD_REPLAY)
+        print(json.dumps(info, ensure_ascii=False))
+        return
 
     wiki = WikiData()
     inp = Path(args.input)

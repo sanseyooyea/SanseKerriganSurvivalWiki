@@ -2,6 +2,7 @@ import { createHash } from 'crypto'
 import { writeFileSync } from 'fs'
 import { getDb } from '~/server/utils/db'
 import { requireUser } from '~/server/utils/auth'
+import { readCappedBody } from '~/server/utils/body'
 import {
   MAX_UPLOAD_BYTES, MAX_QUEUED, MAX_QUEUED_PER_USER, rawPath, kickQueue, prepareStorage, publicRow,
   type ReplayRow,
@@ -28,37 +29,6 @@ function within(map: Map<number, number[]>, id: number, max: number, commit: boo
 const MPQ_MAGIC = Buffer.from([0x4d, 0x50, 0x51, 0x1b])
 
 /**
- * 边读边计数的请求体读取：超过 limit 立即中止，内存占用 ≈ 文件本身大小。
- * 不用 readMultipartFormData：h3 的 multipart 解析逐字节压入 JS 数组，
- * 5MB 文件实测让 Node RSS 涨 ~200MB，在 768m 的容器里不可接受。
- * Content-Length 缺失（chunked）时同样受此上限约束。
- */
-function readCappedBody(event: Parameters<typeof requireUser>[0], limit: number): Promise<Buffer> {
-  const req = event.node.req
-  return new Promise((resolve, reject) => {
-    const chunks: Buffer[] = []
-    let total = 0
-    let done = false
-    const fail = (err: Error) => {
-      if (done) return
-      done = true
-      req.removeAllListeners('data')
-      req.resume() // 丢弃剩余数据，让连接能正常返回 413
-      reject(err)
-    }
-    req.on('data', (c: Buffer) => {
-      if (done) return
-      total += c.length
-      if (total > limit) return fail(createError({ statusCode: 413, message: '文件过大（上限 5MB）' }))
-      chunks.push(c)
-    })
-    req.on('end', () => { if (!done) { done = true; resolve(Buffer.concat(chunks, total)) } })
-    req.on('error', fail)
-    req.on('aborted', () => fail(createError({ statusCode: 400, message: '上传中断' })))
-  })
-}
-
-/**
  * 上传一个 .SC2Replay：请求体就是文件原始字节（Content-Type: application/octet-stream），
  * 文件名放在 X-File-Name 头（encodeURIComponent 编码）。
  * 立即返回排队状态；解析在后台单 worker 进行，前端轮询 GET /api/replays/:hash/status。
@@ -79,7 +49,7 @@ export default defineEventHandler(async (event) => {
     throw createError({ statusCode: 429, message: '上传过于频繁，请稍后再试（每小时 20 个）' })
   }
 
-  const data = await readCappedBody(event, MAX_UPLOAD_BYTES)
+  const data = await readCappedBody(event, MAX_UPLOAD_BYTES, '文件过大（上限 5MB）')
   if (!data.length) throw createError({ statusCode: 400, message: '请选择录像文件' })
   if (!data.subarray(0, 4).equals(MPQ_MAGIC)) {
     throw createError({ statusCode: 400, message: '不是有效的星际争霸 II 录像文件（.SC2Replay）' })
