@@ -5,6 +5,8 @@
  *  - 这里只管「送到 Lucy」：文件存 data/uploader/<hash>.SC2Replay，单 worker 依次转发；
  *  - 用户在客户端点「在 wiki 分析」时，才把文件复制进分析队列（见 enqueueAnalysis），
  *    不会因为批量上传把 2C2G 服务器的解析队列塞满。
+ *  - 客户端开了「上传后自动生成回放」时发的是自动请求（见 requestAutoAnalysis）：先记在本表，
+ *    只在解析队列完全空闲时一条条送进去（feedAutoAnalysis），永远排在网页手动上传和手动分析后面。
  *
  * Lucy 转发链路：POST LUCY_UPLOAD_URL（默认 replay.kerrigansurvival.com/upload，即原版上传器用的中转）
  *   → Discord webhook → Lucy 机器人解析计分。中转只认 User-Agent 以 kerrigan-survival-uploader/ 开头的请求，
@@ -45,6 +47,9 @@ const KEEP_DAYS = Number(process.env.UPLOADER_KEEP_DAYS || 7)
 const PRECHECK_TIMEOUT_MS = 30_000
 // 预检只读录像头（load_level=1），可能与录像解析子进程同时运行；容器总共 768m，这里单独限地址空间
 const PRECHECK_MEM_MB = Number(process.env.UPLOADER_PRECHECK_MEM_MB || 256)
+/** 自动生成回放：每人 24 小时内最多请求多少局、全站最多积压多少局 */
+const AUTO_PER_USER_DAY = Number(process.env.UPLOADER_AUTO_ANALYZE_PER_DAY || 30)
+const AUTO_MAX_WAITING = Number(process.env.UPLOADER_AUTO_ANALYZE_MAX_WAITING || 300)
 
 export type LucyStatus = 'pending' | 'sending' | 'sent' | 'rejected' | 'failed'
 
@@ -62,6 +67,9 @@ export interface SubmissionRow {
   precheck: string | null
   created_at: string
   sent_at: string | null
+  auto_analyze: number
+  auto_analyze_by: number | null
+  auto_analyze_at: number
 }
 
 export const uploadPath = (hash: string) => join(UPLOADER_DIR, `${hash}.SC2Replay`)
@@ -102,7 +110,7 @@ export function getSubmissions(hashes: string[], meId = 0) {
   const an = db.prepare(`SELECT hash, status FROM replays WHERE hash IN (${ph})`).all(...hashes) as { hash: string; status: string }[]
   const anMap = new Map(an.map(a => [a.hash, a.status]))
   const out: Record<string, ReturnType<typeof publicSubmission>> = {}
-  for (const r of rows) out[r.hash] = publicSubmission(r, anMap.get(r.hash), meId)
+  for (const r of rows) out[r.hash] = publicSubmission(r, anMap.get(r.hash) ?? (r.auto_analyze === 1 ? 'waiting' : null), meId)
   return out
 }
 
@@ -301,8 +309,7 @@ export function enqueueAnalysis(hash: string, userId: number, isAdmin: boolean):
   const src = uploadPath(hash)
   if (!existsSync(src)) return { ok: false, statusCode: 410, message: '服务器上的录像文件已过保留期，请在客户端重新上传' }
 
-  const queued = (db.prepare(`SELECT COUNT(*) AS n FROM replays WHERE status IN ('queued', 'processing')`).get() as { n: number }).n
-  if (queued >= MAX_QUEUED) return { ok: false, statusCode: 503, message: '解析队列已满，请稍后再试' }
+  if (analysisBusy() >= MAX_QUEUED) return { ok: false, statusCode: 503, message: '解析队列已满，请稍后再试' }
   if (!isAdmin) {
     const mine = (db.prepare(`SELECT COUNT(*) AS n FROM replays WHERE uploader_id = ? AND status IN ('queued', 'processing')`)
       .get(userId) as { n: number }).n
@@ -311,9 +318,19 @@ export function enqueueAnalysis(hash: string, userId: number, isAdmin: boolean):
     }
   }
 
+  insertAnalysis(hash, userId, sub)
+  return { ok: true, status: 'queued' }
+}
+
+function analysisBusy(): number {
+  return (getDb().prepare(`SELECT COUNT(*) AS n FROM replays WHERE status IN ('queued', 'processing')`).get() as { n: number }).n
+}
+
+/** 把暂存的录像复制进分析队列（调用方已确认文件存在、未被拒收） */
+function insertAnalysis(hash: string, userId: number | null, sub: SubmissionRow) {
   prepareStorage()
-  copyFileSync(src, rawPath(hash))
-  db.prepare(`
+  copyFileSync(uploadPath(hash), rawPath(hash))
+  getDb().prepare(`
     INSERT INTO replays (hash, status, error, uploader_id, file_name, size, json_size, summary, created_at, parsed_at)
     VALUES (?, 'queued', '', ?, ?, ?, 0, NULL, datetime('now'), NULL)
     ON CONFLICT(hash) DO UPDATE SET status = 'queued', error = '', uploader_id = excluded.uploader_id,
@@ -321,5 +338,63 @@ export function enqueueAnalysis(hash: string, userId: number, isAdmin: boolean):
       created_at = datetime('now'), parsed_at = NULL
   `).run(hash, userId, sub.file_name, sub.size)
   kickQueue()
-  return { ok: true, status: 'queued' }
+}
+
+/**
+ * 客户端「上传后自动生成回放」：只登记，等解析队列空闲时由 feedAutoAnalysis 送入。
+ * 返回 waiting（已登记）或分析器里已有的状态。
+ */
+export function requestAutoAnalysis(hash: string, userId: number):
+  { ok: true; status: string } | { ok: false; statusCode: number; message: string } {
+  const db = getDb()
+  const existing = db.prepare(`SELECT status FROM replays WHERE hash = ?`).get(hash) as { status: string } | undefined
+  if (existing && existing.status !== 'failed') return { ok: true, status: existing.status }
+
+  const sub = db.prepare(`SELECT * FROM uploader_submissions WHERE hash = ?`).get(hash) as SubmissionRow | undefined
+  if (!sub) return { ok: false, statusCode: 404, message: '服务器上没有这个录像，请先上传' }
+  if (sub.lucy_status === 'rejected') return { ok: false, statusCode: 400, message: sub.lucy_error || '这个录像未通过校验' }
+  if (!existsSync(uploadPath(hash))) return { ok: false, statusCode: 410, message: '服务器上的录像文件已过保留期' }
+  if (sub.auto_analyze === 1) return { ok: true, status: 'waiting' }
+  // 之前自动分析失败过的不再自动重试，要重试请手动点
+  if (existing) return { ok: true, status: existing.status }
+
+  const now = Date.now()
+  const mine = (db.prepare(`SELECT COUNT(*) AS n FROM uploader_submissions WHERE auto_analyze_by = ? AND auto_analyze_at > ?`)
+    .get(userId, now - 24 * 3600 * 1000) as { n: number }).n
+  if (mine >= AUTO_PER_USER_DAY) {
+    return { ok: false, statusCode: 429, message: `24 小时内最多自动生成 ${AUTO_PER_USER_DAY} 局回放，其余可以手动点「wiki 分析」` }
+  }
+  const waiting = (db.prepare(`SELECT COUNT(*) AS n FROM uploader_submissions WHERE auto_analyze = 1`).get() as { n: number }).n
+  if (waiting >= AUTO_MAX_WAITING) return { ok: false, statusCode: 503, message: '自动生成回放排队已满' }
+
+  db.prepare(`UPDATE uploader_submissions SET auto_analyze = 1, auto_analyze_by = ?, auto_analyze_at = ? WHERE hash = ?`)
+    .run(userId, now, hash)
+  setImmediate(feedAutoAnalysis)
+  return { ok: true, status: 'waiting' }
+}
+
+/** 解析队列完全空闲时，送一条最早的自动请求进去（定时调用；一次只送一条，保证手动请求优先） */
+export function feedAutoAnalysis() {
+  const db = getDb()
+  if (analysisBusy() > 0) return
+  for (;;) {
+    const sub = db.prepare(`SELECT * FROM uploader_submissions WHERE auto_analyze = 1 ORDER BY auto_analyze_at LIMIT 1`)
+      .get() as SubmissionRow | undefined
+    if (!sub) return
+    const existing = db.prepare(`SELECT status FROM replays WHERE hash = ?`).get(sub.hash) as { status: string } | undefined
+    const fileOk = existsSync(uploadPath(sub.hash))
+    if ((existing && existing.status !== 'failed') || !fileOk || sub.lucy_status === 'rejected') {
+      // 已经有人手动分析过，或文件过期 / 未通过校验：不用再送
+      db.prepare(`UPDATE uploader_submissions SET auto_analyze = ? WHERE hash = ?`).run(existing && existing.status !== 'failed' ? 2 : 3, sub.hash)
+      continue
+    }
+    try {
+      insertAnalysis(sub.hash, sub.auto_analyze_by ?? sub.user_id, sub)
+      db.prepare(`UPDATE uploader_submissions SET auto_analyze = 2 WHERE hash = ?`).run(sub.hash)
+    } catch (e) {
+      console.error('[uploader] 自动生成回放失败', sub.hash, e)
+      db.prepare(`UPDATE uploader_submissions SET auto_analyze = 3 WHERE hash = ?`).run(sub.hash)
+    }
+    return
+  }
 }
