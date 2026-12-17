@@ -207,4 +207,9 @@ function initSchema(db: Database.Database) {
   try { db.exec(`CREATE UNIQUE INDEX idx_users_email ON users(email) WHERE email != ''`) } catch {}
   // 录像解析尝试次数：进程崩溃后重启不会对同一录像无限重试（见 server/utils/replays.ts）
   try { db.exec(`ALTER TABLE replays ADD COLUMN attempts INTEGER NOT NULL DEFAULT 0`) } catch {}
+  // 上传器「自动生成回放」：0 无 / 1 等待解析队列空闲 / 2 已交给解析队列 / 3 放弃（文件过期或未通过校验）
+  try { db.exec(`ALTER TABLE uploader_submissions ADD COLUMN auto_analyze INTEGER NOT NULL DEFAULT 0`) } catch {}
+  try { db.exec(`ALTER TABLE uploader_submissions ADD COLUMN auto_analyze_by INTEGER`) } catch {}
+  try { db.exec(`ALTER TABLE uploader_submissions ADD COLUMN auto_analyze_at INTEGER NOT NULL DEFAULT 0`) } catch {}
+  try { db.exec(`CREATE INDEX IF NOT EXISTS idx_us_auto ON uploader_submissions(auto_analyze, auto_analyze_at)`) } catch {}
 }
