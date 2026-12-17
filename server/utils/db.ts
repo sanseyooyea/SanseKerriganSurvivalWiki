@@ -177,6 +177,28 @@ function initSchema(db: Database.Database) {
       PRIMARY KEY (hash, pid)
     );
     CREATE INDEX IF NOT EXISTS idx_rp_handle ON replay_players(handle COLLATE NOCASE, played_at);
+
+    -- 录像上传器（KS2ReplayUploader）提交的录像：hash = 文件 MD5，与 replays.hash 同一命名空间。
+    -- lucy_status(pending待转发/sending转发中/sent已送达Lucy/rejected拒收/failed放弃)，见 server/utils/uploader.ts。
+    -- source：wiki = 经 wiki 转发；direct = 客户端在 wiki 不可用时直连 Lucy，事后补报。
+    -- 文件在 data/uploader/<hash>.SC2Replay，送达后保留 UPLOADER_KEEP_DAYS 天供「在 wiki 分析」。
+    CREATE TABLE IF NOT EXISTS uploader_submissions (
+      hash TEXT PRIMARY KEY,
+      user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+      file_name TEXT NOT NULL DEFAULT '',
+      size INTEGER NOT NULL DEFAULT 0,
+      played_at TEXT,
+      lucy_status TEXT NOT NULL DEFAULT 'pending',
+      lucy_error TEXT NOT NULL DEFAULT '',
+      lucy_attempts INTEGER NOT NULL DEFAULT 0,
+      next_attempt_at INTEGER NOT NULL DEFAULT 0,
+      source TEXT NOT NULL DEFAULT 'wiki',
+      precheck TEXT,
+      created_at TEXT DEFAULT (datetime('now')),
+      sent_at TEXT
+    );
+    CREATE INDEX IF NOT EXISTS idx_us_status ON uploader_submissions(lucy_status, next_attempt_at);
+    CREATE INDEX IF NOT EXISTS idx_us_user ON uploader_submissions(user_id, created_at);
   `)
 
   // ---- 增量列迁移（ALTER TABLE 不支持 IF NOT EXISTS，用 try/catch 保证幂等）----
