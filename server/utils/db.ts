@@ -212,4 +212,28 @@ function initSchema(db: Database.Database) {
   try { db.exec(`ALTER TABLE uploader_submissions ADD COLUMN auto_analyze_by INTEGER`) } catch {}
   try { db.exec(`ALTER TABLE uploader_submissions ADD COLUMN auto_analyze_at INTEGER NOT NULL DEFAULT 0`) } catch {}
   try { db.exec(`CREATE INDEX IF NOT EXISTS idx_us_auto ON uploader_submissions(auto_analyze, auto_analyze_at)`) } catch {}
+
+  // 上传器研究留存（见 server/utils/research.ts）：当前同意状态、变更记录、留存的录像（每人每局一条）
+  db.exec(`
+    CREATE TABLE IF NOT EXISTS research_consent (
+      user_id INTEGER PRIMARY KEY REFERENCES users(id) ON DELETE CASCADE,
+      consent INTEGER NOT NULL,
+      version INTEGER NOT NULL,
+      updated_at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE TABLE IF NOT EXISTS research_consent_log (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,
+      consent INTEGER NOT NULL,
+      version INTEGER NOT NULL,
+      at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE TABLE IF NOT EXISTS research_replays (
+      hash TEXT NOT NULL,
+      user_id INTEGER NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+      created_at TEXT DEFAULT (datetime('now')),
+      PRIMARY KEY (hash, user_id)
+    );
+    CREATE INDEX IF NOT EXISTS idx_rr_user ON research_replays(user_id);
+  `)
 }

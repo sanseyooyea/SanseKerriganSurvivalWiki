@@ -20,6 +20,7 @@ data/replays
 # 上传器暂存的录像、发布的 exe：同样走 bind mount
 data/uploader
 data/downloads
+data/research
 # 本地开发产物
 .replay-tmp
 scripts/replay/vendor/site

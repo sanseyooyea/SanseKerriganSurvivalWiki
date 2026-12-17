@@ -54,4 +54,5 @@ tmp_*
 data/replays/
 data/uploader/
 data/downloads/
+data/research/
 data/uploader-release.json

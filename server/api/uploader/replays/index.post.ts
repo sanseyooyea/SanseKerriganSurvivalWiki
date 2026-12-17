@@ -3,6 +3,7 @@ import { writeFileSync } from 'fs'
 import { getDb } from '~/server/utils/db'
 import { requireUser } from '~/server/utils/auth'
 import { readCappedBody, createRateWindow } from '~/server/utils/body'
+import { retainForResearch } from '~/server/utils/research'
 import {
   UPLOADER_MAX_BYTES, UPLOADER_MAX_PENDING, UPLOADER_MAX_PENDING_PER_USER,
   uploadPath, prepareUploaderStorage, kickForwarder, getSubmissions, type SubmissionRow,
@@ -52,6 +53,8 @@ export default defineEventHandler(async (event) => {
   if (claimed && claimed !== hash) throw createError({ statusCode: 400, message: '文件校验不一致，传输可能出错，请重试' })
 
   const direct = getHeader(event, 'x-lucy-sent') === '1'
+  // 客户端声明本人同意研究留存（还要服务器记录的同意有效，见 server/utils/research.ts）
+  const researchConsent = getHeader(event, 'x-research-consent') === '1'
   let fileName = 'replay.SC2Replay'
   try { fileName = decodeURIComponent(getHeader(event, 'x-file-name') || '') || fileName } catch {}
   fileName = fileName.replace(/[\u0000-\u001f]/g, '').slice(0, 120)
@@ -67,6 +70,7 @@ export default defineEventHandler(async (event) => {
       db.prepare(`UPDATE uploader_submissions SET lucy_status = 'sent', source = 'direct', lucy_error = '',
         sent_at = datetime('now') WHERE hash = ?`).run(hash)
     }
+    if (existing.lucy_status !== 'rejected') retainForResearch(hash, user.id, data, researchConsent)
     return { submission: getSubmissions([hash], user.id)[hash], duplicate: true }
   }
 
@@ -95,6 +99,7 @@ export default defineEventHandler(async (event) => {
   `).run(hash, user.id, fileName, data.length, playedAt,
     direct ? 'sent' : 'pending', direct ? 'direct' : 'wiki', direct ? new Date().toISOString().replace('T', ' ').slice(0, 19) : null)
 
+  retainForResearch(hash, user.id, data, researchConsent)
   if (!isAdmin) queued(user.id, QUEUE_MAX, true)
   if (!direct) kickForwarder()
 
