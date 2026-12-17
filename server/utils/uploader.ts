@@ -21,6 +21,7 @@ import { spawn } from 'child_process'
 import { join } from 'path'
 import { existsSync, mkdirSync, readFileSync, unlinkSync, copyFileSync, readdirSync, statSync } from 'fs'
 import { getDb } from '~/server/utils/db'
+import { dropResearch } from '~/server/utils/research'
 import { rawPath, prepareStorage, kickQueue, MAX_QUEUED, MAX_QUEUED_PER_USER, type ReplayRow } from '~/server/utils/replays'
 
 export const UPLOADER_DIR = join(process.cwd(), 'data', 'uploader')
@@ -240,6 +241,8 @@ function retryLater(job: SubmissionRow, error: string) {
 
 function finish(hash: string, status: LucyStatus, error: string) {
   getDb().prepare(`UPDATE uploader_submissions SET lucy_status = ?, lucy_error = ? WHERE hash = ?`).run(status, error, hash)
+  // 未通过校验的（不是 KS2 等）不留作研究
+  if (status === 'rejected') dropResearch(hash)
 }
 
 function runPrecheck(file: string): Promise<{ ok: true; json: string } | { ok: false; retry: boolean; error: string }> {

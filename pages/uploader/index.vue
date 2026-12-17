@@ -67,7 +67,7 @@
       <h2 class="text-lg font-semibold text-gray-900 dark:text-gray-100 mb-3">使用步骤</h2>
       <ol class="space-y-3">
         <li v-for="(s, i) in STEPS" :key="i" class="flex gap-3">
-          <span class="shrink-0 w-6 h-6 rounded-full bg-survivor-50 dark:bg-survivor-900/30 text-survivor-600 dark:text-survivor-400 text-xs font-semibold flex items-center justify-center">{{ i + 1 }}</span>
+          <span class="shrink-0 w-6 h-6 rounded-full bg-survivor-50 dark:bg-gray-700 text-survivor-600 dark:text-gray-100 text-xs font-semibold flex items-center justify-center">{{ i + 1 }}</span>
           <div class="text-sm text-gray-700 dark:text-gray-300 leading-relaxed pt-0.5">
             <span class="font-medium">{{ s.title }}</span>
             <span class="text-gray-500 dark:text-gray-400">　{{ s.text }}</span>
@@ -114,6 +114,10 @@
           <p class="mt-2 text-sm text-gray-500 dark:text-gray-400 leading-relaxed whitespace-pre-line">{{ q.a }}</p>
         </details>
       </div>
+      <p class="mt-4 text-xs text-gray-400">
+        上传的录像在本站如何保存、能否用于研究，见
+        <NuxtLink to="/uploader/privacy" class="text-survivor-600 dark:text-survivor-400 hover:underline">《录像研究数据留存声明》</NuxtLink>。
+      </p>
     </section>
   </div>
 </template>
@@ -176,6 +180,10 @@ const FAQ = [
   {
     q: '账号和隐私安全吗？',
     a: '上传器只读取 Accounts 下各账号 Replays\\Multiplayer 文件夹里的录像，不读取其他文件。\n密码只在登录时使用一次，之后用登录令牌，令牌经 Windows 加密保存在本机。',
+  },
+  {
+    q: '上传的录像会被拿去做研究吗？',
+    a: '默认不会。第一次登录时上传器会询问你是否同意本站留存录像用于研究（经济点位统计、模型训练等），默认不同意。\n同意后，之后上传的录像会被长期保存一份，原始录像不公开；随时可以在设置里撤回，撤回后由你同意留存的录像会被删除。详见页面底部的声明。',
   },
 ]
 

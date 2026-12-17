@@ -1,4 +1,5 @@
 import { kickForwarder, cleanupFiles, feedAutoAnalysis } from '~/server/utils/uploader'
+import { removeOrphanFiles } from '~/server/utils/research'
 
 /**
  * 服务启动后唤醒上传器转发队列（处理上次没转发完的），并每小时清理一次过期文件。
@@ -10,7 +11,7 @@ export default defineNitroPlugin(() => {
     try { kickForwarder() } catch (e) { console.error('[uploader] 启动转发队列失败', e) }
   }, 5000).unref?.()
   setInterval(() => {
-    try { cleanupFiles(); kickForwarder() } catch (e) { console.error('[uploader] 定时任务失败', e) }
+    try { cleanupFiles(); removeOrphanFiles(); kickForwarder() } catch (e) { console.error('[uploader] 定时任务失败', e) }
   }, 60 * 60 * 1000).unref?.()
   setInterval(() => {
     try { feedAutoAnalysis() } catch (e) { console.error('[uploader] 自动生成回放调度失败', e) }

@@ -30,6 +30,7 @@ tar -czhf "$TAR_NAME" \
   --exclude='data/replays' \
   --exclude='data/uploader' \
   --exclude='data/downloads' \
+  --exclude='data/research' \
   --exclude='data/uploader-release.json' \
   --exclude='scripts/replay/vendor/site' \
   --exclude='__pycache__' \
