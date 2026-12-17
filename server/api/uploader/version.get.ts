@@ -1,22 +1,21 @@
-import { readFileSync } from 'fs'
-import { join } from 'path'
+import { getUploaderRelease } from '~/server/utils/uploaderRelease'
 
 /**
- * 上传器检查更新（匿名）。发布新版时改 data/uploader-release.json：
- *   { "latest": "2.0.1", "min": "2.0.0", "url": "https://.../KS2ReplayUploader.exe", "notes": "…" }
- * latest：最新版本；min：低于它的客户端必须更新才能继续上传（协议不兼容时用）。
- * 文件缺失时用环境变量 UPLOADER_LATEST / UPLOADER_MIN / UPLOADER_URL。
+ * 上传器版本信息（匿名）。客户端用 latest / min / url 检查更新，下载页用其余字段。
+ * 发布新版见 server/utils/uploaderRelease.ts 顶部说明。
  */
-const FILE = join(process.cwd(), 'data', 'uploader-release.json')
-
-export default defineEventHandler((event) => {
+export default defineEventHandler(async (event) => {
   setHeader(event, 'Cache-Control', 'public, max-age=300')
-  let rel: Record<string, unknown> = {}
-  try { rel = JSON.parse(readFileSync(FILE, 'utf-8')) } catch {}
+  const rel = await getUploaderRelease()
   return {
-    latest: String(rel.latest || process.env.UPLOADER_LATEST || '2.0.0'),
-    min: String(rel.min || process.env.UPLOADER_MIN || '2.0.0'),
-    url: String(rel.url || process.env.UPLOADER_URL || 'https://wiki.ks2.top/uploader'),
-    notes: String(rel.notes || ''),
+    latest: rel.latest,
+    min: rel.min,
+    url: rel.url,
+    notes: rel.notes,
+    publishedAt: rel.publishedAt,
+    github: rel.github,
+    download: rel.download
+      ? { url: '/api/uploader/download', name: rel.download.name, size: rel.download.size, sha256: rel.download.sha256 }
+      : null,
   }
 })
