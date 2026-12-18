@@ -1,6 +1,7 @@
 import { getDb } from '~/server/utils/db'
 import { requireUser } from '~/server/utils/auth'
 import { isValidHash, deleteReplay } from '~/server/utils/replays'
+import { audit } from '~/server/utils/audit'
 
 /** 删除录像：上传者本人或管理员；正在解析中的不能删（子进程正在写文件） */
 export default defineEventHandler((event) => {
@@ -17,5 +18,6 @@ export default defineEventHandler((event) => {
     throw createError({ statusCode: 409, message: '正在解析中，请稍后再删除' })
   }
   deleteReplay(hash)
+  if (user.role === 'admin' && row.uploader_id !== user.id) audit(user.id, 'replay.delete', 'replay', hash, { status: row.status })
   return { ok: true }
 })

@@ -1,5 +1,6 @@
 import { getDb } from '~/server/utils/db'
 import { requireRole } from '~/server/utils/auth'
+import { audit } from '~/server/utils/audit'
 
 // 管理员审批待审编辑：通过则应用到 wiki_pages（署名归投稿人），驳回则记备注。
 export default defineEventHandler(async (event) => {
@@ -31,6 +32,7 @@ export default defineEventHandler(async (event) => {
           reviewed_by = ?, updated_at = datetime('now')
       WHERE id = ?
     `).run(note, admin.id, id)
+    audit(admin.id, 'review.reject', 'review', id, { slug: review.slug, title: review.title, note })
     return { success: true }
   }
 
@@ -58,6 +60,7 @@ export default defineEventHandler(async (event) => {
     `).run(note, admin.id, id)
   })
   apply()
+  audit(admin.id, 'review.approve', 'review', id, { slug: review.slug, title: review.title, note })
 
   return { success: true, published: true, slug: review.slug }
 })

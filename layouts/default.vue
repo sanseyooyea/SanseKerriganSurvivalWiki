@@ -21,6 +21,8 @@
         </a>
       </p>
     </footer>
+    <AppToasts />
+    <AdminConfirm />
     <Transition name="fade">
       <button v-if="showTop" @click="scrollToTop"
         class="fixed bottom-6 right-6 w-10 h-10 rounded-full bg-white dark:bg-gray-800 border border-surface-200 dark:border-gray-700 shadow-elevated flex items-center justify-center text-gray-500 dark:text-gray-400 hover:text-gray-900 dark:hover:text-gray-100 hover:shadow-card-hover transition-all z-40">

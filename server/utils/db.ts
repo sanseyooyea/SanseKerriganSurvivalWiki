@@ -213,6 +213,44 @@ function initSchema(db: Database.Database) {
   try { db.exec(`ALTER TABLE uploader_submissions ADD COLUMN auto_analyze_at INTEGER NOT NULL DEFAULT 0`) } catch {}
   try { db.exec(`CREATE INDEX IF NOT EXISTS idx_us_auto ON uploader_submissions(auto_analyze, auto_analyze_at)`) } catch {}
 
+  // 封禁：banned_until 为 UTC datetime 文本，'' = 未封禁；'9999-12-31 00:00:00' = 永久。
+  // 被封禁用户仍可登录浏览，但一切写操作被 requireUser 拦下（见 server/utils/auth.ts）。
+  try { db.exec(`ALTER TABLE users ADD COLUMN banned_until TEXT NOT NULL DEFAULT ''`) } catch {}
+  try { db.exec(`ALTER TABLE users ADD COLUMN ban_reason TEXT NOT NULL DEFAULT ''`) } catch {}
+  // 最近活跃（带 token 的请求，节流 10 分钟写一次）
+  try { db.exec(`ALTER TABLE users ADD COLUMN last_seen_at TEXT`) } catch {}
+  // 反馈合并：status = 'duplicate' 时指向保留的那条
+  try { db.exec(`ALTER TABLE feedback ADD COLUMN duplicate_of INTEGER`) } catch {}
+  // 讨论串最近活动时间，用于「最近更新」排序
+  try { db.exec(`ALTER TABLE feedback ADD COLUMN last_activity_at TEXT`) } catch {}
+
+  db.exec(`
+    -- 反馈讨论串：kind = comment 普通回复 / status 状态变更事件（meta 存 {"from","to"}）/ merge 合并事件
+    CREATE TABLE IF NOT EXISTS feedback_replies (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      feedback_id INTEGER NOT NULL REFERENCES feedback(id) ON DELETE CASCADE,
+      user_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+      kind TEXT NOT NULL DEFAULT 'comment',
+      content TEXT NOT NULL DEFAULT '',
+      meta TEXT NOT NULL DEFAULT '',
+      created_at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE INDEX IF NOT EXISTS idx_fr_feedback ON feedback_replies(feedback_id, created_at);
+
+    -- 管理操作日志：谁在何时对什么做了什么。detail 为 JSON 文本。
+    CREATE TABLE IF NOT EXISTS admin_audit_log (
+      id INTEGER PRIMARY KEY AUTOINCREMENT,
+      admin_id INTEGER REFERENCES users(id) ON DELETE SET NULL,
+      action TEXT NOT NULL,
+      target_type TEXT NOT NULL DEFAULT '',
+      target_id TEXT NOT NULL DEFAULT '',
+      detail TEXT NOT NULL DEFAULT '',
+      created_at TEXT DEFAULT (datetime('now'))
+    );
+    CREATE INDEX IF NOT EXISTS idx_audit_time ON admin_audit_log(created_at);
+    CREATE INDEX IF NOT EXISTS idx_comments_slug ON comments(page_slug, created_at);
+  `)
+
   // 上传器研究留存（见 server/utils/research.ts）：当前同意状态、变更记录、留存的录像（每人每局一条）
   db.exec(`
     CREATE TABLE IF NOT EXISTS research_consent (

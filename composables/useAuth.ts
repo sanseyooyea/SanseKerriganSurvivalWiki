@@ -4,11 +4,15 @@ export interface User {
   role: 'admin' | 'editor' | 'user'
   handle?: string
   email?: string
+  banned_until?: string
+  ban_reason?: string
 }
 
 export function useAuth() {
   const user = useState<User | null>('auth-user', () => null)
   const token = useState<string | null>('auth-token', () => null)
+  // 客户端 init 完成（无论是否登录）后置 true；需要登录态的页面据此决定何时发请求
+  const ready = useState<boolean>('auth-ready', () => false)
 
   const isLoggedIn = computed(() => !!user.value)
   const isAdmin = computed(() => user.value?.role === 'admin')
@@ -33,7 +37,7 @@ export function useAuth() {
   const init = async () => {
     if (!import.meta.client) return
     const saved = localStorage.getItem('auth-token')
-    if (!saved) return
+    if (!saved) { ready.value = true; return }
     token.value = saved
     try {
       const res = await $fetch<{ user: User }>('/api/auth/me', {
@@ -42,6 +46,8 @@ export function useAuth() {
       user.value = res.user
     } catch {
       logout()
+    } finally {
+      ready.value = true
     }
   }
 
@@ -49,5 +55,5 @@ export function useAuth() {
     token.value ? { Authorization: `Bearer ${token.value}` } : {}
   )
 
-  return { user, token, isLoggedIn, isAdmin, canEdit, setAuth, logout, init, authHeaders }
+  return { user, token, ready, isLoggedIn, isAdmin, canEdit, setAuth, logout, init, authHeaders }
 }
