@@ -108343,7 +108343,6 @@
           "kind": "combat",
           "researchable": true,
           "dimensions": [
-            "bonus",
             "damage"
           ],
           "unmodeled": [],
@@ -108360,16 +108359,6 @@
                   "ref": "Effect,SmallLaserTowerDamage,Amount",
                   "op": "Add",
                   "value": 4
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1
                 }
               ]
             },
@@ -108385,16 +108374,6 @@
                   "ref": "Effect,SmallLaserTowerDamage,Amount",
                   "op": "Add",
                   "value": 4
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1
                 }
               ]
             },
@@ -108410,16 +108389,6 @@
                   "ref": "Effect,SmallLaserTowerDamage,Amount",
                   "op": "Add",
                   "value": 4
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1
                 }
               ]
             },
@@ -108435,16 +108404,6 @@
                   "ref": "Effect,SmallLaserTowerDamage,Amount",
                   "op": "Add",
                   "value": 4
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1
                 }
               ]
             },
@@ -108460,16 +108419,6 @@
                   "ref": "Effect,SmallLaserTowerDamage,Amount",
                   "op": "Add",
                   "value": 4
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1
-                },
-                {
-                  "ref": "Effect,SmallLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1
                 }
               ]
             }
@@ -110200,14 +110149,12 @@
           "components": [
             {
               "effect": "LaserTowerDamage",
-              "amount": 35,
-              "bonus": {
-                "Light": -7,
-                "Armored": 7
-              },
+              "amount": 30,
               "armorReduction": 1,
               "hits": 1.0,
               "attrFactor": {
+                "Light": -0.2,
+                "Armored": 0.2,
                 "Heroic": -0.5
               }
             }
@@ -110451,7 +110398,6 @@
           "kind": "combat",
           "researchable": true,
           "dimensions": [
-            "bonus",
             "damage"
           ],
           "unmodeled": [],
@@ -110467,17 +110413,7 @@
                 {
                   "ref": "Effect,LaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.4
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.4
+                  "value": 6
                 }
               ]
             },
@@ -110492,17 +110428,7 @@
                 {
                   "ref": "Effect,LaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.4
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.4
+                  "value": 6
                 }
               ]
             },
@@ -110517,17 +110443,7 @@
                 {
                   "ref": "Effect,LaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.4
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.4
+                  "value": 6
                 }
               ]
             },
@@ -110542,17 +110458,7 @@
                 {
                   "ref": "Effect,LaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.4
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.4
+                  "value": 6
                 }
               ]
             },
@@ -110567,17 +110473,7 @@
                 {
                   "ref": "Effect,LaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.4
-                },
-                {
-                  "ref": "Effect,LaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.4
+                  "value": 6
                 }
               ]
             }
@@ -112962,7 +112858,7 @@
         "energy": 0,
         "speed": 0,
         "creepSpeedMul": null,
-        "sight": 11,
+        "sight": 10,
         "armorName": "TerranBuildingPlating",
         "armorLevel": 0,
         "shieldArmorLevel": 0,
@@ -113052,16 +112948,16 @@
         "radius": 1
       },
       "cost": {
-        "minerals": 375,
+        "minerals": 500,
         "gas": 0,
         "food": 0,
         "supplyProvided": 0,
         "listed": {
-          "minerals": 750,
+          "minerals": 500,
           "gas": 0
         },
         "acquire": {
-          "minerals": 375,
+          "minerals": 500,
           "gas": 0,
           "steps": [
             {
@@ -113077,7 +112973,7 @@
               "from": "TechnicianAccumulatorx2",
               "to": "TechnicianAccumulatorx3",
               "abil": "TechnicianUpgradeToAccumulatorx3",
-              "minerals": 250,
+              "minerals": 375,
               "gas": 0
             }
           ]
@@ -113155,7 +113051,7 @@
         {
           "id": "SuperiorLaserEmitter",
           "nameZh": "卓越激光发射器",
-          "period": 0.33,
+          "period": 0.4,
           "range": 11,
           "minRange": null,
           "melee": false,
@@ -113169,14 +113065,12 @@
           "components": [
             {
               "effect": "SuperiorLaserTowerDamage",
-              "amount": 55,
-              "bonus": {
-                "Light": -11,
-                "Armored": 11
-              },
+              "amount": 50,
               "armorReduction": 1,
               "hits": 1.0,
               "attrFactor": {
+                "Light": -0.2,
+                "Armored": 0.2,
                 "Heroic": -0.5
               }
             }
@@ -113420,7 +113314,6 @@
           "kind": "combat",
           "researchable": true,
           "dimensions": [
-            "bonus",
             "damage"
           ],
           "unmodeled": [],
@@ -113436,17 +113329,7 @@
                 {
                   "ref": "Effect,SuperiorLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 11
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -2.2
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 2.2
+                  "value": 10
                 }
               ]
             },
@@ -113461,17 +113344,7 @@
                 {
                   "ref": "Effect,SuperiorLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 11
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -2.2
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 2.2
+                  "value": 10
                 }
               ]
             },
@@ -113486,17 +113359,7 @@
                 {
                   "ref": "Effect,SuperiorLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 11
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -2.2
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 2.2
+                  "value": 10
                 }
               ]
             },
@@ -113511,17 +113374,7 @@
                 {
                   "ref": "Effect,SuperiorLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 11
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -2.2
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 2.2
+                  "value": 10
                 }
               ]
             },
@@ -113536,17 +113389,7 @@
                 {
                   "ref": "Effect,SuperiorLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 11
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -2.2
-                },
-                {
-                  "ref": "Effect,SuperiorLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 2.2
+                  "value": 10
                 }
               ]
             }
@@ -115533,7 +115376,7 @@
         "energy": 0,
         "speed": 0,
         "creepSpeedMul": null,
-        "sight": 20,
+        "sight": 18,
         "armorName": "TerranBuildingPlating",
         "armorLevel": 0,
         "shieldArmorLevel": 0,
@@ -115600,44 +115443,10 @@
         "radius": 1
       },
       "cost": {
-        "minerals": 875,
+        "minerals": 1625,
         "gas": 0,
         "food": 0,
-        "supplyProvided": 0,
-        "listed": {
-          "minerals": 1500,
-          "gas": 0
-        },
-        "acquire": {
-          "minerals": 875,
-          "gas": 0,
-          "steps": [
-            {
-              "kind": "build",
-              "from": "TechnicianTechnician",
-              "to": "TechnicianAccumulatorx2",
-              "abil": "TechnicianBuild",
-              "minerals": 125,
-              "gas": 0
-            },
-            {
-              "kind": "morph",
-              "from": "TechnicianAccumulatorx2",
-              "to": "TechnicianAccumulatorx3",
-              "abil": "TechnicianUpgradeToAccumulatorx3",
-              "minerals": 250,
-              "gas": 0
-            },
-            {
-              "kind": "morph",
-              "from": "TechnicianAccumulatorx3",
-              "to": "TechnicianAccumulatorx4",
-              "abil": "TechnicianUpgradeToAccumulatorx4",
-              "minerals": 500,
-              "gas": 0
-            }
-          ]
-        }
+        "supplyProvided": 0
       },
       "attributes": [
         "Armored",
@@ -115748,7 +115557,7 @@
         {
           "id": "AdvancedLaserEmitter",
           "nameZh": "先进激光发射器",
-          "period": 0.4,
+          "period": 0.45,
           "range": 9,
           "minRange": null,
           "melee": false,
@@ -115762,14 +115571,12 @@
           "components": [
             {
               "effect": "AdvancedLaserTowerDamage",
-              "amount": 45,
-              "bonus": {
-                "Light": -9,
-                "Armored": 9
-              },
+              "amount": 40,
               "armorReduction": 1,
               "hits": 1.0,
               "attrFactor": {
+                "Light": -0.2,
+                "Armored": 0.2,
                 "Heroic": -0.5
               }
             }
@@ -116013,7 +115820,6 @@
           "kind": "combat",
           "researchable": true,
           "dimensions": [
-            "bonus",
             "damage"
           ],
           "unmodeled": [],
@@ -116029,17 +115835,7 @@
                 {
                   "ref": "Effect,AdvancedLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 9
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.8
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.8
+                  "value": 8
                 }
               ]
             },
@@ -116054,17 +115850,7 @@
                 {
                   "ref": "Effect,AdvancedLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 9
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.8
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.8
+                  "value": 8
                 }
               ]
             },
@@ -116079,17 +115865,7 @@
                 {
                   "ref": "Effect,AdvancedLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 9
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.8
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.8
+                  "value": 8
                 }
               ]
             },
@@ -116104,17 +115880,7 @@
                 {
                   "ref": "Effect,AdvancedLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 9
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.8
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.8
+                  "value": 8
                 }
               ]
             },
@@ -116129,17 +115895,7 @@
                 {
                   "ref": "Effect,AdvancedLaserTowerDamage,Amount",
                   "op": "Add",
-                  "value": 9
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Light]",
-                  "op": "Add",
-                  "value": -1.8
-                },
-                {
-                  "ref": "Effect,AdvancedLaserTowerDamage,AttributeBonus[Armored]",
-                  "op": "Add",
-                  "value": 1.8
+                  "value": 8
                 }
               ]
             }
@@ -118034,12 +117790,12 @@
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 },
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamageEco,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 }
               ]
             },
@@ -118054,12 +117810,12 @@
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 },
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamageEco,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 }
               ]
             },
@@ -118074,12 +117830,12 @@
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 },
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamageEco,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 }
               ]
             },
@@ -118094,12 +117850,12 @@
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 },
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamageEco,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 }
               ]
             },
@@ -118114,12 +117870,12 @@
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamage,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 },
                 {
                   "ref": "Effect,AdvancedSiegeTowerDamageEco,Amount",
                   "op": "Add",
-                  "value": 7
+                  "value": 8
                 }
               ]
             }
@@ -118337,7 +118093,7 @@
         "energy": 0,
         "speed": 0,
         "creepSpeedMul": null,
-        "sight": 15,
+        "sight": 14,
         "armorName": "TerranBuildingPlating",
         "armorLevel": 0,
         "shieldArmorLevel": 0,

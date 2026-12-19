@@ -664,6 +664,10 @@
   "63e6cda98f8eabe6a9919cb13ff929126a6638a5f13c65ca26631da868d36ed7": {
    "terrain": "mar_sara_wastelands",
    "seen": "2026-12-16"
+  },
+  "a961cc4f3c5548abf7e4e5a3142ba0d74bbb7ae41021dc29bfa13301f1e19102": {
+   "terrain": "last_sanctuary",
+   "seen": "2026-12-19"
   }
  }
 }

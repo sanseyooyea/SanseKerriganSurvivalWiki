@@ -549,7 +549,7 @@
   "FixEverything": {
     "nameZh": "修复一切",
     "nameEn": "FixEverything",
-    "tooltip": "技术员为附近所有友方单位提供快速再生，直到取消或能量耗尽<n/>技术员的建筑也获得<c val=\"E6E6E6\">30%</c>远程伤害减免<n/><c val=\"FF0000\">禁用所有其他行动，5秒后才能取消</c><n/><c val=\"E6E6E6\">每秒消耗5能量</c><n/><c val=\"E6E6E6\">半径</c>：<c val=\"E6E6E6\">4/5/6/7/8<n/></c><c val=\"00FF7F\">治疗</c>：<c val=\"00FF7F\">10/20/30/40/50</c></s>每秒。",
+    "tooltip": "技术员为附近所有友方单位提供快速再生，直到取消或能量耗尽<n/>技术员的建筑也获得<c val=\"E6E6E6\">30%</c>远程伤害减免<n/><c val=\"FF0000\">禁用所有其他行动，5秒后才能取消</c><n/><c val=\"E6E6E6\">每秒消耗10%能量</c><n/><c val=\"E6E6E6\">半径</c>：<c val=\"E6E6E6\">4/5/6/7/8<n/></c><c val=\"00FF7F\">治疗</c>：<c val=\"00FF7F\">10/20/30/40/50</c></s>每秒。",
     "icon": "btn-upgrade-swann-improvednanorepair.png"
   },
   "RestructuredIntegrity": {
