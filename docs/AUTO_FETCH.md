@@ -132,7 +132,12 @@ schtasks /Delete /TN KS2WikiFetchDump /F
 
 ## 排错
 
-- **`rclone lsjson failed` / 列不出文件**：远程没配好或授权过期。重跑授权：
+- **网络抖动自动重试**：经本地代理连 Google 偶尔超时（rclone 退出码 5）。`fetch_dump.py` 对
+  `lsjson` / `copyto` 都会整条重试（失败后等 30s / 90s / 180s，最多 4 次），每次有超时上限
+  （列目录 180s、下载 30 分钟），rclone 自身也带 `--retries 3 --low-level-retries 10 --contimeout 30s`。
+  日志里出现 `WARN: rclone ... failed (attempt n/4 ...)` 但随后继续，属正常。
+- **`rclone lsjson failed after retries` / 列不出文件**：4 次都失败才会报这条。先确认代理
+  （默认 `127.0.0.1:7890`）开着；再排查远程没配好或授权过期，重跑授权：
   `D:\starcraft2\tools\rclone\rclone.exe config reconnect gdrive:`
 - **OAuth token 过期**：若 Google 项目处于「测试」发布状态，refresh token 约 7 天失效。
   现象是定时任务突然开始失败、日志报授权错误。处理同上 `config reconnect`。

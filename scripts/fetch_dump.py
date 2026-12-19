@@ -30,6 +30,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 
 # ---- configuration ---------------------------------------------------------
@@ -77,23 +78,41 @@ def run(cmd, **kw):
     return subprocess.run(cmd, check=True, text=True, **kw)
 
 
-def rclone(*args, capture=False):
-    cmd = [RCLONE, *args, '--drive-root-folder-id', FOLDER_ID]
+# 经本地代理连 Google 偶尔超时（rclone 退出码 5 = 临时错误），曾连续多天让计划任务失败。
+# 所以整条命令失败后按退避间隔重试；rclone 自身也带低层重试与连接超时，避免一次卡 100 秒。
+RETRY_DELAYS = (30, 90, 180)   # 第 1 次失败后等 30s，再 90s，再 180s；共 4 次尝试
+
+
+def rclone(*args, capture=False, timeout=None):
+    cmd = [RCLONE, *args, '--drive-root-folder-id', FOLDER_ID,
+           '--retries', '3', '--low-level-retries', '10', '--contimeout', '30s']
     # rclone reaches Google directly, so it needs the local proxy (the browser's
     # system proxy isn't inherited by a CLI / headless scheduled task).
     env = os.environ.copy()
     if PROXY:
         env['HTTPS_PROXY'] = PROXY
         env['HTTP_PROXY'] = PROXY
-    if capture:
-        r = subprocess.run(cmd, check=True, text=True, capture_output=True, env=env)
-        return r.stdout
-    return run(cmd, env=env)
+    for attempt in range(len(RETRY_DELAYS) + 1):
+        try:
+            if capture:
+                r = subprocess.run(cmd, check=True, text=True, capture_output=True, env=env, timeout=timeout)
+                return r.stdout
+            return run(cmd, env=env, timeout=timeout)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
+            if attempt >= len(RETRY_DELAYS):
+                raise
+            detail = ''
+            if isinstance(e, subprocess.CalledProcessError) and e.stderr:
+                detail = ' — ' + e.stderr.strip().splitlines()[-1][:200]
+            wait = RETRY_DELAYS[attempt]
+            log(f'WARN: rclone {args[0]} failed (attempt {attempt + 1}/{len(RETRY_DELAYS) + 1}: '
+                f'{type(e).__name__}{detail}); retrying in {wait}s')
+            time.sleep(wait)
 
 
 def newest_dump():
     """Return the newest *.sql.gz entry in the Drive folder, or None."""
-    out = rclone('lsjson', REMOTE, '--files-only', capture=True)
+    out = rclone('lsjson', REMOTE, '--files-only', capture=True, timeout=180)
     items = json.loads(out)
     dumps = [it for it in items if it.get('Name', '').lower().endswith('.sql.gz')]
     if not dumps:
@@ -180,8 +199,8 @@ def main():
     log('checking Drive folder for newest dump...')
     try:
         entry = newest_dump()
-    except subprocess.CalledProcessError as e:
-        log(f'ERROR: rclone lsjson failed ({e}). Is the "gdrive" remote configured? '
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
+        log(f'ERROR: rclone lsjson failed after retries ({e}). Is the "gdrive" remote configured? '
             f'See docs/AUTO_FETCH.md.')
         return 1
 
@@ -199,9 +218,9 @@ def main():
     log(f'downloading {entry["Name"]} ({int(entry.get("Size", 0))/1e6:.1f} MB, '
         f'mtime {entry.get("ModTime")})...')
     try:
-        rclone('copyto', f'{REMOTE}{entry["Name"]}', DEST, '--progress')
-    except subprocess.CalledProcessError as e:
-        log(f'ERROR: download failed ({e})')
+        rclone('copyto', f'{REMOTE}{entry["Name"]}', DEST, '--progress', timeout=1800)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired) as e:
+        log(f'ERROR: download failed after retries ({e})')
         return 1
 
     if not os.path.exists(DEST):
