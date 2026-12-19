@@ -1,16 +1,16 @@
 {
-  "defaultMap": "mar_sara_wastelands",
+  "defaultMap": "last_sanctuary",
   "maps": [
     {
-      "key": "mar_sara_wastelands",
-      "map": "MarSaraWastelands",
-      "nameZh": "玛尔萨拉废土",
-      "tileset": "MarSaraEx1",
+      "key": "last_sanctuary",
+      "map": "LastSanctuary",
+      "nameZh": "最后的庇护所",
+      "tileset": "LastSanctuaryTerrainType",
       "worldSize": 256,
-      "minimap": "/maps/mar_sara_wastelands.png",
+      "minimap": "/maps/last_sanctuary.png",
       "rockModel": "CommonRockBlackStones",
       "rockProbDefault": 0.5,
-      "candidateCount": 149,
+      "candidateCount": 176,
       "date": null
     },
     {
@@ -134,12 +134,12 @@
       "date": "2026-08-13"
     },
     {
-      "key": "last_sanctuary",
+      "key": "last_sanctuary_20260811",
       "map": "LastSanctuary",
       "nameZh": "最后的庇护所",
       "tileset": "LastSanctuaryTerrainType",
       "worldSize": 256,
-      "minimap": "/maps/last_sanctuary.png",
+      "minimap": "/maps/last_sanctuary_20260811.png",
       "rockModel": "CommonRockBlackStones",
       "rockProbDefault": 0.5,
       "candidateCount": 186,
@@ -359,6 +359,18 @@
       "rockModel": null,
       "rockProbDefault": 0.5,
       "candidateCount": 171,
+      "date": null
+    },
+    {
+      "key": "mar_sara_wastelands",
+      "map": "MarSaraWastelands",
+      "nameZh": "玛尔萨拉废土",
+      "tileset": "MarSaraEx1",
+      "worldSize": 256,
+      "minimap": "/maps/mar_sara_wastelands.png",
+      "rockModel": "CommonRockBlackStones",
+      "rockProbDefault": 0.5,
+      "candidateCount": 149,
       "date": null
     },
     {
